@@ -12,7 +12,7 @@ Armas sem proficiência impõem –5 no teste de ataque.
 |:--:|:--:|:--:|:--:|:--:|
 | 1d4 | 19 | Curto | Corte (C) | Leve |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Lâmina curta de uma mão, usada tanto como ferramenta quanto como arma. <!-- substituir pela descrição original -->
 
 **Regras.** Arma simples, corpo a corpo, leve e ágil. Pode ser arremessada em
 alcance curto.
@@ -25,7 +25,7 @@ alcance curto.
 |:--:|:--:|:--:|:--:|:--:|
 | 2d8 | 19/x2 | Corpo a corpo (arremesso curto) | Corte (C) | Duas mãos |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Rastelo convertido em arma, decorado com penas escuras e enfeites coloridos. <!-- substituir pela descrição original -->
 
 **Regras.**
 

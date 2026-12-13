@@ -27,7 +27,7 @@ acessórios, e itens amaldiçoados especiais, cada um com regras próprias.
 |:--|:--:|:--|
 | Armas | Primeira +II, seguintes +I | +1d8 de dano de Sangue |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** A arma abre ferimentos que sangram além do corte. <!-- substituir pela descrição original -->
 
 **Regras.** O dado extra é multiplicado em acertos críticos: em uma arma com
 crítico x3, o bônus vira +3d8.
@@ -40,7 +40,7 @@ crítico x3, o bônus vira +3d8.
 |:--|:--:|:--|
 | Proteções | Primeira +II, seguintes +I | Resistência a Sangue 10 e cura por PE |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** A proteção acelera a recuperação de quem a veste. <!-- substituir pela descrição original -->
 
 **Regras.** Você recebe resistência a Sangue 10 e pode gastar uma ação de
 movimento e 1 PE para recuperar 1d12 pontos de vida.
@@ -55,7 +55,7 @@ movimento e 1 PE para recuperar 1d12 pontos de vida.
 |:--|:--:|:--|
 | Reação, empunhando o item | — | Teste de Fortitude ao usar |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Coração banhado em Sangue que pulsa como se ainda estivesse vivo. <!-- substituir pela descrição original -->
 
 **Regras.** Ao sofrer dano, gaste uma reação para reduzir o dano pela metade.
 Cada uso exige um teste de Fortitude (DT 15 + 5 por uso adicional no mesmo dia);

@@ -11,7 +11,7 @@ Armas de disparo e de fogo só funcionam com a munição correta.
 |:--|:--|
 | Armas de fogo que usam balas curtas | Uma cena |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Munição padrão de pistolas e armas de fogo leves. <!-- substituir pela descrição original -->
 
 ## Balas longas
 
@@ -21,7 +21,7 @@ Armas de disparo e de fogo só funcionam com a munição correta.
 |:--|:--|
 | Armas de fogo que usam balas longas | Uma cena |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Munição de fuzis e de outras armas de fogo de maior calibre. <!-- substituir pela descrição original -->
 
 ## Cartuchos
 
@@ -31,4 +31,4 @@ Armas de disparo e de fogo só funcionam com a munição correta.
 |:--|:--|
 | Espingardas | Uma cena |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Munição de espingardas. <!-- substituir pela descrição original -->

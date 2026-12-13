@@ -11,7 +11,7 @@ podem receber modificações e maldições.
 |:--:|:--:|
 | +5 | — |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Proteção que cobre o tronco sem limitar os movimentos. <!-- substituir pela descrição original -->
 
 **Regras.** Pode receber modificações de proteção. Vestir ou despir uma
 proteção exige uma ação completa.
@@ -24,7 +24,7 @@ proteção exige uma ação completa.
 |:--:|:--:|
 | +10 | — |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Proteção de placas, feita para quem espera trocar tiros. <!-- substituir pela descrição original -->
 
 **Regras.** Exige proficiência com proteções pesadas. Pode receber
 modificações e maldições de proteção.
@@ -37,4 +37,4 @@ modificações e maldições de proteção.
 |:--:|:--:|
 | +2 | — |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Escudo que aumenta a Defesa enquanto é empunhado. <!-- substituir pela descrição original -->

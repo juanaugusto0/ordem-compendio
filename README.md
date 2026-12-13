@@ -16,7 +16,12 @@ docs/regras/nome-da-regra.md
 
 O Zensical inclui automaticamente novas paginas na navegacao, em ordem
 alfabetica. Os arquivos `index.md` de cada pasta servem como pagina inicial
-daquela secao. O formato dos conteudos pode ser definido depois.
+daquela secao.
+
+A secao de itens esta separada por tipo de item (`armas`, `protecoes`,
+`municoes`, `equipamento-geral`, `itens-paranormais`, `itens-amaldicoados`).
+O padrao de ficha de cada tipo esta em `docs/referencias/modelos.md`, e o
+registro de mudancas do compendio em `docs/modificacoes.md`.
 Nao ha uma secao geral de homebrew: quando houver uma versao homebrew, ela
 fica na pagina do assunto correspondente.
 

@@ -12,7 +12,7 @@ ativados para funcionar.
 |:--:|:--|:--|
 | — | Ação padrão, empunhando o item | 2 PE |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Crânio tomado pela podridão, ainda preso às correntes que o aprisionaram. <!-- substituir pela descrição original -->
 
 **Regras.** Invoca correntes que envolvem até dois alvos em alcance curto. Os
 alvos ficam paralisados (Reflexos DT Pre evita) e só se libertam rompendo a

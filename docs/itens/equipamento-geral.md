@@ -14,7 +14,7 @@ itens não são cumulativos entre si.
 |:--|:--|
 | Ferramentas para uma perícia específica | Empunhar |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Conjunto de ferramentas exigido por certas perícias. <!-- substituir pela descrição original -->
 
 **Regras.** Sem o kit, você sofre –5 no teste da perícia correspondente. Existe
 um kit para cada perícia que exige este item.
@@ -27,7 +27,7 @@ um kit para cada perícia que exige este item.
 |:--|:--|
 | +2 em uma perícia (exceto Luta e Pontaria) | Empunhar |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Item comum com utilidade específica, como uma lupa ou um notebook. <!-- substituir pela descrição original -->
 
 **Regras.** Precisa ser empunhado para conceder o bônus. O mestre decide se o
 utensílio é apropriado para a perícia escolhida.
@@ -42,7 +42,7 @@ utensílio é apropriado para a perícia escolhida.
 |:--|:--:|:--|:--|
 | Médio (arremesso) | 6 m | 8d6 de perfuração | Reflexos DT Agi reduz à metade |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Granada que espalha fragmentos perfurantes na área. <!-- substituir pela descrição original -->
 
 ## Itens operacionais
 
@@ -54,7 +54,7 @@ utensílio é apropriado para a perícia escolhida.
 |:--|:--|
 | Conta como prato rápido | Comer |
 
-**Descrição.** <!-- transcrever o texto original da fonte -->
+**Descrição.** Doce de amendoim típico das festas juninas. <!-- substituir pela descrição original -->
 
 **Regras.** Uma vez por dia, ao comer a paçoca, o personagem recupera 1d8+1 PV,
 PE e SAN.
