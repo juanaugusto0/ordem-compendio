@@ -82,7 +82,8 @@ secret `SENHA` definido, ninguem entra).
 
 Para publicar pelo GitHub, cadastre em **Settings > Secrets and variables >
 Actions** os secrets `CLOUDFLARE_API_TOKEN` (token com permissao **Account >
-Workers Scripts > Edit**) e `CLOUDFLARE_ACCOUNT_ID`. A partir dai, cada push na
+Workers Scripts > Edit**) e `CLOUDFLARE_ACCOUNT_ID` (o desta conta e
+`3eddf88584aa46493def4ed5c066a90e`). A partir dai, cada push na
 `main` publica sozinho. Enquanto esses secrets nao existirem, o workflow falha
 e a publicacao precisa ser feita na mao, com `npx wrangler deploy`.
 
