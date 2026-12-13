@@ -5,9 +5,12 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
-| 2026-12-13 | Criadas as páginas de itens: armas, proteções, munições, equipamento geral, itens paranormais e itens amaldiçoados. Cada uma com exemplos de ficha. |
-| 2026-12-13 | Criado o guia [Modelos de formatação](referencias/modelos.md) com o padrão de ficha de cada tipo de item. |
-| 2026-12-13 | Publicado o site em <https://juanaugusto0.github.io/ordem-compendio/> com publicação automática a cada push em `main`. |
+| 2026-12-13 | Itens reorganizados em subseções por categoria em todas as páginas. |
+| 2026-12-13 | Armas, proteções, equipamento geral, itens paranormais e itens amaldiçoados passaram a usar a descrição transcrita do livro antes da tabela. |
+| 2026-12-13 | Removida a seção de regras de armas, proteções, itens paranormais e itens amaldiçoados. |
+| 2026-12-13 | Página de munições removida; o conteúdo passou a ser um adendo no fim da página de armas. |
+| 2026-12-13 | Tabelas removidas de itens paranormais e itens amaldiçoados. |
+| 2026-12-13 | Criado o guia [Modelos de formatação](referencias/modelos.md) com o padrão de cada tipo de item. |
 
 ## Como registrar
 

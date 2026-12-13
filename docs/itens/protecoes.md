@@ -1,40 +1,35 @@
 # Proteções
 
-Proteções leves e pesadas aumentam a Defesa, ocupam espaços no inventário e
-podem receber modificações e maldições.
+Proteções leves, pesadas e escudos, com a descrição original e os valores de Defesa, categoria e espaços.
 
-## Proteção leve
+### Proteção leve
 
-`OPRPG · p. 62` · `Proteção leve` · `Categoria I` · `2 espaços`
+`OPRPG · p. 62`
 
-| Defesa | Penalidade em testes |
-|:--:|:--:|
-| +5 | — |
+Jaqueta de couro pesada ou um colete de kevlar. Essa proteção é tipicamente usada por seguranças e policiais.
 
-**Descrição.** Proteção que cobre o tronco sem limitar os movimentos. <!-- substituir pela descrição original -->
+| Defesa | Categoria | Espaços |
+|:--:|:--:|:--:|
+| +5 | I | 2 |
 
-**Regras.** Pode receber modificações de proteção. Vestir ou despir uma
-proteção exige uma ação completa.
 
-## Proteção pesada
+### Proteção pesada
 
-`OPRPG · p. 62` · `Proteção pesada` · `Categoria II` · `5 espaços`
+`OPRPG · p. 62`
 
-| Defesa | Penalidade em testes |
-|:--:|:--:|
-| +10 | — |
+Equipamento usado por forças especiais da polícia e pelo exército. Consiste de capacete, ombreiras, joelheiras e caneleiras, além de um colete com várias camadas de kevlar. Fornece resistência a balístico, corte, impacto e perfuração 2. No entanto, por ser desconfortável e volumosa, impõe –5 em testes de perícias que sofrem penalidade de carga.
 
-**Descrição.** Proteção de placas, feita para quem espera trocar tiros. <!-- substituir pela descrição original -->
+| Defesa | Categoria | Espaços |
+|:--:|:--:|:--:|
+| +10 | II | 5 |
 
-**Regras.** Exige proficiência com proteções pesadas. Pode receber
-modificações e maldições de proteção.
 
-## Escudo
+### Escudo
 
-`OPRPG · p. 62` · `Escudo` · `Categoria I` · `2 espaços`
+`OPRPG · p. 62`
 
-| Defesa | Penalidade em testes |
-|:--:|:--:|
-| +2 | — |
+Um escudo medieval ou moderno, como aqueles usados por tropas de choque. Precisa ser empunhado em uma mão e fornece Defesa +2. Bônus na Defesa fornecido por um escudo acumula com o de uma proteção. Para efeitos de proficiência e penalidade por não proficiência, escudos contam como proteção pesada.
 
-**Descrição.** Escudo que aumenta a Defesa enquanto é empunhado. <!-- substituir pela descrição original -->
+| Defesa | Categoria | Espaços |
+|:--:|:--:|:--:|
+| +2 | I | 2 |

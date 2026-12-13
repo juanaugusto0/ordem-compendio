@@ -1,63 +1,135 @@
 # Itens amaldiçoados
 
-Objetos que carregam a influência do Outro Lado. Dividem-se em duas famílias:
-maldições, que funcionam como modificações aplicadas a armas, proteções e
-acessórios, e itens amaldiçoados especiais, cada um com regras próprias.
+Maldições aplicáveis a armas, proteções e acessórios, e itens amaldiçoados especiais com regras próprias.
 
-## Como funcionam
+## Maldições para armas — Conhecimento
 
-- A primeira maldição de um item aumenta sua categoria em II; as seguintes
-  aumentam em I.
-- Maldições iguais não se acumulam, e um item não pode ter maldições de
-  elementos opressores.
-- O item pode ter modificações e maldições ao mesmo tempo; os bônus se
-  acumulam, assim como os ajustes de categoria.
-- Salvo indicação contrária, itens amaldiçoados especiais são categoria II,
-  ocupam 1 espaço e contam como tendo uma maldição.
-- Itens amaldiçoados são liberados apenas para agentes especiais, oficiais de
-  operações e agentes de elite.
+### Antielemento
 
-## Maldições
+`OPRPG · pp. 145-146`
+
+A arma é letal contra criaturas de um elemento. Quando ataca uma criatura desse elemento, você pode gastar 2 PE. Se fizer isso e acertar o ataque, causa +4d8 pontos de dano. Para determinar o elemento aleatoriamente, role 1d4: 1) Conhecimento; 2) Energia; 3) Morte; 4) Sangue.
+
+
+### Ritualística
+
+`OPRPG · pp. 145-146`
+
+Você pode armazenar na arma um ritual que tenha como alvo um ser ou que afete uma área, gastando os PE como se tivesse conjurado o ritual normalmente. O ritual não gera efeito na hora; em vez disso, fica guardado no item. Quando acerta um ataque com a arma, você pode descarregar o ritual armazenado como uma ação livre. O alvo do ritual, ou o centro da área dele, é o ser atingido. Uma vez que o ritual seja descarregado, outro pode ser armazenado.
+
+
+### Senciente
+
+`OPRPG · pp. 145-146`
+
+Você pode gastar uma ação de movimento e 2 PE para imbuir a arma com uma fagulha de sua consciência. A arma flutua ao seu lado e, uma vez por rodada, ataca um ser em alcance curto (ou no alcance da arma, o que for maior) a sua escolha, com as mesmas estatísticas que teria se você a estivesse empunhando. Você pode gastar 1 PE no início de cada um de seus turnos para manter esse efeito. Se não o fizer, a arma cai no chão. Você pode usar uma ação de movimento para apanhar a arma no ar caso precise. Soltar a arma para que volte a flutuar para ativar a maldição é uma ação livre.
+
+
+## Maldições para armas — Energia
+
+### Empuxo
+
+`OPRPG · pp. 145-146`
+
+Com a capacidade de gerar uma descarga momentânea de Energia, a arma ganha a capacidade de ser arremessada em alcance curto (se já podia ser arremessada, seu alcance aumenta em uma categoria) e causa mais um dado de dano do mesmo tipo quando usada dessa forma. Após efetuar um ataque à distância com a arma, ela volta voando para você no mesmo turno. Pegar a arma é uma reação. Somente armas corpo a corpo podem receber essa maldição.
+
+
+### Energética
+
+`OPRPG · pp. 145-146`
+
+Você pode gastar 2 PE por ataque para transformar a arma (exceto seu cabo ou empunhadura) ou a munição disparada pela arma em Energia pura. Durante este ataque, a arma fornece +5 em testes de ataque, ignora resistência a dano e converte todo o dano causado para Energia. Armas corpo a corpo emanam luz como uma lâmpada; munição toma uma forma plasmática iluminada como feixes de luz.
+
+
+### Vibrante
+
+`OPRPG · pp. 145-146`
+
+A arma vibra constantemente com um fluxo de Energia. Você recebe a habilidade Ataque Extra da trilha operações especiais do combatente. Se já a possui, em vez disso o custo para usá-la diminui em –1 PE.
+
+
+## Maldições para armas — Morte
+
+### Consumidora
+
+`OPRPG · pp. 145-146`
+
+A arma drena a entropia de seres, deixando alvos atingidos lentos até o final da cena. Quando ataca, você pode gastar 2 PE. Se fizer isso e acertar o ataque, o alvo fica imóvel por uma rodada.
+
+
+### Erosiva
+
+`OPRPG · pp. 145-146`
+
+A arma acelera o envelhecimento dos alvos, causando +1d8 pontos de dano de Morte. Quando ataca, você pode gastar 2 PE. Se fizer isso e acertar o ataque, a vítima sofre 2d4 pontos de dano de Morte no início de seus turnos pelas próximas duas rodadas.
+
+
+### Repulsora
+
+`OPRPG · pp. 145-146`
+
+A arma gera uma aura similar a uma fumaça espiralada que desacelera ataques vindos em sua direção, fornecendo +2 de Defesa enquanto estiver empunhada. Quando você faz um bloqueio, pode gastar 2 PE. Se fizer isso, recebe um bônus adicional de +5 na Defesa.
+
+
+## Maldições para armas — Sangue
 
 ### Lancinante
 
-`OPRPG · p. 145` · `Maldição de arma` · `Sangue` · `+I categoria`
+`OPRPG · pp. 145-146`
 
-| Aplicável a | Custo de categoria | Efeito |
-|:--|:--:|:--|
-| Armas | Primeira +II, seguintes +I | +1d8 de dano de Sangue |
+A arma inflige ferimentos terríveis, causando +1d8 de dano de Sangue. Este dado é multiplicado em acertos críticos. Por exemplo, se a arma possuir crítico x3, em um acerto crítico o dano adicional de lancinante vira +3d8.
 
-**Descrição.** A arma abre ferimentos que sangram além do corte. <!-- substituir pela descrição original -->
 
-**Regras.** O dado extra é multiplicado em acertos críticos: em uma arma com
-crítico x3, o bônus vira +3d8.
+### Predadora
 
-### Regenerativa
+`OPRPG · pp. 145-146`
 
-`OPRPG · p. 146` · `Maldição de proteção` · `Sangue` · `+I categoria`
+A arma tem sede de sangue e persegue seus alvos, anulando penalidades por camuflagem e cobertura leves. Caso a arma seja de ataque à distância, seu alcance também aumenta em uma categoria. Além disso, a margem de ameaça da arma duplica. Por exemplo, um fuzil de caça predador tem margem de ameaça 17. Efeitos que duplicam a margem de ameaça são aplicados antes de quaisquer efeitos que a aumentem.
 
-| Aplicável a | Custo de categoria | Efeito |
-|:--|:--:|:--|
-| Proteções | Primeira +II, seguintes +I | Resistência a Sangue 10 e cura por PE |
 
-**Descrição.** A proteção acelera a recuperação de quem a veste. <!-- substituir pela descrição original -->
+### Sanguinária
 
-**Regras.** Você recebe resistência a Sangue 10 e pode gastar uma ação de
-movimento e 1 PE para recuperar 1d12 pontos de vida.
+`OPRPG · pp. 145-146`
+
+Os ferimentos causados pela arma se rasgam além da área acertada. Um ser atingido fica sangrando. Sangramento causado pela arma é cumulativo — um ser atingido duas vezes perde 2d6 pontos de dano de sangramento por rodada. Além disso, quando você faz um acerto crítico com a arma ela drena o sangue derramado, o que deixa o alvo fraco e concede a você 2d10 pontos de vida temporários.
+
 
 ## Itens amaldiçoados especiais
 
+Objetos variados, cada um com suas próprias regras. Exceto quando indicado o contrário, contam como itens de categoria II e ocupam 1 espaço. Para efeitos relacionados à sua quantidade de maldições (como pontos de vida e preço da maldição), contam como possuindo uma maldição.
+
 ### Coração Pulsante
 
-`OPRPG · p. 147` · `Item amaldiçoado especial` · `Sangue` · `Categoria II` · `1 espaço`
+`OPRPG · p. 147`
 
-| Ativação | Custo | Preço da maldição |
-|:--|:--:|:--|
-| Reação, empunhando o item | — | Teste de Fortitude ao usar |
+Um coração humano banhado em Sangue, pulsando como se ainda estivesse dentro de um corpo. Se estiver empunhando o coração pulsante e sofrer dano, você pode gastar uma reação para espremer o item e reduzir esse dano pela metade. Sempre que usa o coração, você deve fazer um teste de Fortitude (DT 15 + 5 por uso adicional no mesmo dia). Se falhar, o item é destruído. Como o coração continua pulsando incessantemente com Sangue, qualquer compartimento em que estiver deve ser drenado uma vez por dia, caso contrário o Sangue poderá escorrer e danificar outros objetos com os quais entrar em contato.
 
-**Descrição.** Coração banhado em Sangue que pulsa como se ainda estivesse vivo. <!-- substituir pela descrição original -->
+### Coroa de Espinhos
 
-**Regras.** Ao sofrer dano, gaste uma reação para reduzir o dano pela metade.
-Cada uso exige um teste de Fortitude (DT 15 + 5 por uso adicional no mesmo dia);
-se falhar, o item é destruído. O compartimento onde o coração é guardado precisa
-ser drenado uma vez por dia.
+`OPRPG · p. 147`
+
+Uma coroa, colar ou pulseira feita de um material que lembra os espinhos de uma roseira banhados em Sangue. Uma vez por rodada, você pode usar uma reação para transformar qualquer dano mental que fosse sofrer em dano de Sangue, mas não consegue mais recuperar sanidade por descanso enquanto estiver vestindo o item. É preciso vestir o item por uma semana para ativar seus efeitos.
+
+### Frasco de Vitalidade
+
+`OPRPG · p. 147`
+
+Este pequeno recipiente de vidro possui uma tampa de metal gravada com um selo de Sangue. Você pode gastar 1 minuto e sofrer até 20 pontos de dano para encher o frasco com seu próprio sangue. Enquanto estiver no recipiente, seu sangue se mantém fresco. Você pode gastar uma ação padrão para beber o conteúdo do frasco e recuperar a mesma quantidade de PV que armazenou nele, mas deve passar em um teste de Fortitude (DT 20) para não ficar enjoado por uma rodada.
+
+### Pérola de Sangue
+
+`OPRPG · p. 147`
+
+Uma esfera de aproximadamente 2cm de diâmetro, lisa e reluzente como uma pérola, mas de cor vermelho-vivo. Você pode gastar uma ação de movimento para forçar a pérola de Sangue contra a sua pele e absorvê-la, recebendo uma injeção de adrenalina que fornece +5 em testes de Agilidade, Força e Vigor e testes baseados nesses atributos até o final da cena. Ao final da cena, você precisa fazer um teste de Fortitude (DT 20). Se falhar, fica fatigado até o final do dia. Se falhar por 5 ou mais, sofre uma parada cardíaca e fica morrendo. Se morrer dessa forma, você se torna uma criatura de Sangue de VD similar ao seu NEX, à escolha do mestre.
+
+### Punhos Enraivecidos
+
+`OPRPG · p. 147`
+
+Um par de soqueiras feitas de um metal vermelho vivo e gravado com vários símbolos de Sangue. Seus ataques desarmados causam +1d8 pontos de dano de Sangue e seu dano se torna letal. Sempre que acerta um ataque desarmado, pode fazer outro ataque desarmado contra o mesmo alvo, pagando 2 PE por cada ataque já realizado no turno. Ou seja, pode fazer o primeiro ataque extra gastando 2 PE, um segundo ataque extra gastando mais 4 PE e assim por diante, até errar um ataque ou não ter mais pontos de esforço.
+
+### Seringa de Transfiguração
+
+`OPRPG · p. 147`
+
+Esta seringa é feita de um material estranho e de aparência orgânica, cheio de veias pulsantes. Você pode gastar uma ação padrão para sugar o sangue de um alvo adjacente e encher a seringa (se o alvo não for voluntário, você precisa acertá-lo com um ataque corpo a corpo). Se houver sangue na seringa, você pode gastar uma ação padrão para injetá-lo em qualquer outra pessoa adjacente, que terá sua aparência transfigurada para a do dono do sangue, como se estivesse sob efeito do ritual Distorcer Aparência, com duração aumentada para um dia. Quando o efeito acabar, o alvo deve rolar 1d6. Em um resultado 1, o processo de voltar à sua aparência é especialmente traumático, danificando seus músculos e órgãos e fazendo com que perca 1 PV permanentemente.

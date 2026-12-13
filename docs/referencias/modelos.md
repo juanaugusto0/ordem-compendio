@@ -1,134 +1,109 @@
 # Modelos de formatação
 
-Padrões usados nas páginas do compêndio. Servem para que qualquer entrada nova
-fique igual às existentes, sem precisar decidir formato a cada item.
+Padrões das páginas do compêndio. Toda entrada nova deve seguir o modelo do seu
+tipo.
 
 ## Regras gerais
 
-- Uma página por tipo de item; cada item é um título `##` (ou `###` quando a
-  página tem grupos).
-- A primeira linha depois do título é sempre a etiqueta, no formato
-  `` `FONTE · p. PÁGINA` · `Tipo` · `Categoria X` · `N espaços` ``.
-- A etiqueta é separada por `·` (ponto médio), sem espaço antes ou depois.
-- A tabela vem depois da etiqueta e tem cabeçalho com alinhamento ao centro.
-- A descrição original vai em **Descrição.** logo abaixo da tabela.
-- **Regras.** só aparece quando existe efeito que não cabe na tabela. Use lista
-  com marcadores quando forem vários efeitos.
-- Homebrew recebe a etiqueta de fonte `HB` e, se for adaptação de outro item,
-  uma linha `Adaptado de:` no fim das regras.
+- Cada página de tipo é dividida em **subseções por categoria**, escritas como
+  títulos `##` (por exemplo, "Armas táticas — corpo a corpo, uma mão").
+- Cada item é um título `###` com o nome exato da fonte.
+- A primeira linha do item é sempre a etiqueta de fonte:
+  `` `FONTE · p. PÁGINA` ``, usando o ponto médio `·` entre obra e página.
+- Depois da etiqueta vem a **descrição transcrita do livro**, sem resumir, sem
+  reescrever e mantendo a grafia original, inclusive acentos e pontuação.
+- A tabela de dados vem depois da descrição, quando o tipo usa tabela.
+- Seção `**Regras.**` não é usada, exceto em equipamento geral e apenas quando a
+  própria fonte separa a descrição do efeito mecânico.
+- Homebrew usa a etiqueta `HB` e, se for adaptação, a linha `Adaptado de:` ao
+  final.
 - Nomes de arquivo em minúsculas, com hífens e sem acento.
 
-## Item de arma
+## Arma
 
 ```markdown
-## Nome da arma
+### Nome da arma
 
-`OPRPG · p. 00` · `Arma tática` · `Categoria I` · `2 espaços`
+`OPRPG · p. 00`
 
-| Dano | Crítico | Alcance | Tipo | Empunhadura |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d6 | 19 | Médio | Corte (C) | Duas mãos |
+Descrição transcrita do livro.
 
-**Descrição.** Texto original da fonte.
-
-**Regras.** Efeitos que não cabem na tabela.
+| Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| I | 2d6 | 19 | Médio | C | 2 |
 ```
 
-## Item de proteção
+Subseções usadas em armas: `Armas simples`, `Armas táticas` e `Armas pesadas`,
+cada uma com corpo a corpo (leves, uma mão, duas mãos), disparo ou fogo.
+As munições ficam no fim da página de armas, no mesmo formato.
+
+## Proteção
 
 ```markdown
-## Nome da proteção
+### Nome da proteção
 
-`OPRPG · p. 00` · `Proteção leve` · `Categoria I` · `2 espaços`
+`OPRPG · p. 00`
 
-| Defesa | Penalidade em testes |
+Descrição transcrita do livro.
+
+| Defesa | Categoria | Espaços |
+|:--:|:--:|:--:|
+| +5 | I | 2 |
+```
+
+## Equipamento geral
+
+```markdown
+### Nome do equipamento
+
+`OPRPG · p. 00`
+
+Descrição transcrita do livro.
+
+| Categoria | Espaços |
 |:--:|:--:|
-| +5 | — |
-
-**Descrição.** Texto original da fonte.
+| I | 1 |
 ```
 
-## Item de munição
+Subseções: `Acessórios`, `Explosivos` e `Itens operacionais`. Quando a fonte
+traz o efeito separado da descrição (como nas fichas dos Arquivos Secretos),
+acrescente:
 
 ```markdown
-## Nome da munição
-
-`OPRPG · p. 00` · `Munição` · `Categoria I` · `1 espaço`
-
-| Armas compatíveis | Duração |
-|:--|:--|
-| Armas de fogo de duas mãos | Uma cena |
-
-**Descrição.** Texto original da fonte.
-```
-
-## Item de equipamento geral
-
-```markdown
-## Nome do equipamento
-
-`OPRPG · p. 00` · `Acessório` · `Categoria I` · `1 espaço`
-
-| Uso | Ação |
-|:--|:--|
-| +2 em uma perícia | Empunhar |
-
-**Descrição.** Texto original da fonte.
-```
-
-Para explosivos, troque a tabela por:
-
-```markdown
-| Alcance | Raio | Dano | Resistência |
-|:--|:--:|:--|:--|
-| Médio (arremesso) | 6 m | 8d6 de perfuração | Reflexos DT Agi reduz à metade |
+**Regras.** Apenas o efeito mecânico, transcrito.
 ```
 
 ## Item paranormal
 
 ```markdown
-## Nome do item
-
-`AS 03 · p. 000` · `Item paranormal` · `Categoria III` · `1 espaço`
-
-| Elemento | Ativação | Custo |
-|:--:|:--|:--|
-| Sangue | Ação padrão | 2 PE |
-
-**Descrição.** Texto original da fonte.
-
-**Regras.** Efeito do item.
-```
-
-## Maldição
-
-```markdown
-### Nome da maldição
-
-`OPRPG · p. 000` · `Maldição de arma` · `Sangue` · `+I categoria`
-
-| Aplicável a | Custo de categoria | Efeito |
-|:--|:--:|:--|
-| Armas | Primeira +II, seguintes +I | Resumo do efeito |
-
-**Descrição.** Texto original da fonte.
-```
-
-## Item amaldiçoado especial
-
-```markdown
 ### Nome do item
 
-`OPRPG · p. 000` · `Item amaldiçoado especial` · `Morte` · `Categoria II` · `1 espaço`
+`AS 3 · p. 000`
 
-| Ativação | Custo | Preço da maldição |
-|:--|:--:|:--|
-| Ação padrão | 2 PE | Descrição do preço |
-
-**Descrição.** Texto original da fonte.
+Descrição completa transcrita do livro, sem tabela e sem seção de regras.
 ```
 
-## Adicionar uma página de tipo nova
+## Item amaldiçoado
+
+```markdown
+## Maldições para armas — Sangue
+
+### Nome da maldição
+
+`OPRPG · pp. 145-146`
+
+Descrição completa transcrita do livro.
+
+## Itens amaldiçoados especiais
+
+### Nome do item
+
+`OPRPG · p. 147`
+
+Descrição completa transcrita do livro.
+```
+
+## Adicionar uma página de tipo
 
 1. Crie o arquivo em `docs/itens/` com o nome do tipo.
 2. Adicione a linha na tabela da página [Itens](../itens/index.md).
