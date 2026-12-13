@@ -11,13 +11,8 @@ theme:
     - search.highlight
     - search.suggest
 
-# Trava de acesso desligada durante os testes. Reative estes blocos quando o
-# site estiver atrás do Cloudflare Access.
-# extra_css:
-#   - stylesheets/acesso.css
-#
-# extra_javascript:
-#   - javascripts/acesso.js
+# Trava de acesso: fica no Worker (worker/index.js), que confere a senha antes
+# de entregar qualquer arquivo. Ver instrucoes de senha no README.
 
 plugins:
   - search:

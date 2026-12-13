@@ -1,3 +1,13 @@
 name = "ordem-compendio"
-pages_build_output_dir = "site"
+main = "worker/index.js"
 compatibility_date = "2025-01-01"
+
+# O site gerado pelo Zensical e servido como assets estaticos pelo Worker.
+# run_worker_first garante que a senha seja checada antes de qualquer arquivo.
+# Secrets necessarios:
+#   npx wrangler secret put SENHA
+#   npx wrangler secret put SEGREDO
+[assets]
+directory = "./site"
+binding = "ASSETS"
+run_worker_first = true

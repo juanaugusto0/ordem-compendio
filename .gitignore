@@ -14,3 +14,7 @@ venv/
 Thumbs.db
 desktop.ini
 .DS_Store
+.dev.vars
+
+# Wrangler local
+.wrangler/

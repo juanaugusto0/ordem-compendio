@@ -48,57 +48,65 @@ zensical build --strict
 
 ## Publicar
 
-Duas opcoes estao configuradas. A recomendada (site privado) e o Cloudflare
-Pages; o GitHub Pages continua funcionando enquanto a migracao nao termina.
+O site vai para o Cloudflare Workers, com uma tela de senha na frente de tudo.
+O GitHub Pages continua no repositorio, mas a publicacao automatica esta
+desligada porque la o conteudo ficaria publico.
 
-### Cloudflare Pages (site privado)
+### Cloudflare Workers (site com senha)
 
-O workflow em `.github/workflows/cloudflare-pages.yml` gera o site e publica no
-Cloudflare Pages. Antes do primeiro push e preciso criar o projeto e os secrets:
+O workflow em `.github/workflows/cloudflare-worker.yml` gera o site e roda
+`wrangler deploy`. O Worker em `worker/index.js` serve os arquivos de `site/` e,
+antes disso, confere um cookie de sessao assinado. Quem nao tem o cookie ve so a
+tela de senha.
 
-1. Crie uma conta no Cloudflare e adicione um dominio a ela (o Cloudflare
-   Access exige um dominio ativo na conta).
-2. Em **My Profile > API Tokens**, crie um token com a permissao
-   **Account > Cloudflare Pages > Edit**.
-3. Descubra o **Account ID** no painel da conta (barra lateral direita).
-4. No GitHub, abra **Settings > Secrets and variables > Actions** e cadastre
-   `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`.
-5. Rode o workflow **Publish to Cloudflare Pages** uma vez.
+Primeira publicacao, uma vez so:
 
-Depois disso, proteja o site:
+1. Crie a conta no Cloudflare (o plano gratuito basta).
+2. No computador, dentro do repositorio, rode `npx wrangler login` e autorize no
+   navegador. Isso guarda a credencial local.
+3. Defina a senha da mesa e a chave que assina o cookie de sessao:
 
-1. No painel do Cloudflare, abra **Zero Trust > Access > Applications** e crie
-   uma aplicacao do tipo **Self-hosted** para o dominio do projeto
-   (`ordem-compendio.pages.dev` e/ou o dominio proprio).
-2. Crie uma policy **Allow** com a lista dos e-mails da mesa. O login e feito
-   por PIN enviado ao e-mail, sem senha para memorizar.
-3. Em **Session Duration**, use 24 horas para nao pedir PIN toda hora.
+   ```powershell
+   npx wrangler secret put SENHA
+   npx wrangler secret put SEGREDO
+   ```
 
-A trava de senha do proprio site (`docs/javascripts/acesso.js` e
-`docs/stylesheets/acesso.css`) fica desligada enquanto os testes rodam. Para
-religar, descomente `extra_css` e `extra_javascript` no `mkdocs.yml`. Ela e a
-segunda camada: o Cloudflare Access barra o acesso ao site; a trava consulta a
-API da Jambo (placeholder em `apiUrl`) para validar quem comprou o livro.
+   `SEGREDO` pode ser qualquer texto longo e aleatorio; ele so serve para
+   assinar o cookie. Trocar `SEGREDO` derruba todas as sessoes abertas.
+
+4. Publique: `npx wrangler deploy`. O endereco fica em
+   `https://ordem-compendio.<seu-subdominio>.workers.dev`.
+
+Para publicar pelo GitHub, cadastre em **Settings > Secrets and variables >
+Actions** os secrets `CLOUDFLARE_API_TOKEN` (token com permissao **Account >
+Workers Scripts > Edit**) e `CLOUDFLARE_ACCOUNT_ID`. A partir dai, cada push na
+`main` publica sozinho.
+
+Se algum dia a conta tiver um dominio no Cloudflare, da para trocar a senha do
+Worker pelo **Cloudflare Access** (login por PIN no e-mail, um acesso por
+pessoa). O Worker ja resolve o caso sem dominio.
+
+### Validar a senha localmente
+
+```powershell
+zensical build --strict
+npx wrangler dev --local
+```
+
+O `wrangler dev` le a senha provisoria de `.dev.vars` (arquivo local, fora do
+Git). Abra o endereco mostrado no terminal: sem a senha correta so aparece a
+tela de login.
 
 ### GitHub Pages
 
-O workflow em `.github/workflows/pages.yml` publica automaticamente quando ha
-push para a branch `main`.
-
-1. Envie este repositorio para o GitHub.
-2. No repositorio, abra **Settings > Pages**.
-3. Em **Build and deployment**, selecione **GitHub Actions**.
-4. Envie as alteracoes para `main`; o endereco do site aparecera na execucao do
-   workflow e em **Settings > Pages**.
-
-Site publicado: <https://juanaugusto0.github.io/ordem-compendio/>
-
-Atencao: o GitHub Pages nao tem autenticacao, entao o conteudo fica publico
-mesmo com a trava de senha no navegador.
+O workflow em `.github/workflows/pages.yml` continua no repositorio apenas para
+execucao manual (**Run workflow**). Nao ha publicacao automatica porque o GitHub
+Pages nao tem autenticacao: qualquer pessoa com o link leria o compendio.
 
 Se o passo `Deploy site` falhar com `Deployment failed, try again later` ou
-ficar parado em `syncing_files`, abra **Actions > Publish documentation** e use
-**Run workflow** para gerar uma execucao nova. Nao repita apenas o job falho:
-isso duplica o artefato `github-pages` e provoca outro erro.
+ficar parado em `syncing_files`, use **Run workflow** para gerar uma execucao
+nova. Nao repita apenas o job falho: isso duplica o artefato `github-pages` e
+provoca outro erro.
+
 
 
