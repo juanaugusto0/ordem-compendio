@@ -5,7 +5,7 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
-| 2026-12-13 | Itens reorganizados em subseções por categoria em todas as páginas. |
+| 2026-12-13 | Itens reorganizados em subseções: tipo do livro e, dentro dele, categoria de requisição. |
 | 2026-12-13 | Armas, proteções, equipamento geral, itens paranormais e itens amaldiçoados passaram a usar a descrição transcrita do livro antes da tabela. |
 | 2026-12-13 | Removida a seção de regras de armas, proteções, itens paranormais e itens amaldiçoados. |
 | 2026-12-13 | Página de munições removida; o conteúdo passou a ser um adendo no fim da página de armas. |

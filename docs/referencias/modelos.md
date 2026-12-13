@@ -5,9 +5,10 @@ tipo.
 
 ## Regras gerais
 
-- Cada página de tipo é dividida em **subseções por categoria**, escritas como
-  títulos `##` (por exemplo, "Armas táticas — corpo a corpo, uma mão").
-- Cada item é um título `###` com o nome exato da fonte.
+- Cada página de tipo é dividida em subseções: `##` para o tipo do livro
+  (por exemplo, "Armas táticas — corpo a corpo, uma mão") e `###` para a
+  categoria de requisição (`Categoria 0`, `Categoria I`...).
+- Cada item é um título `####` com o nome exato da fonte.
 - A primeira linha do item é sempre a etiqueta de fonte:
   `` `FONTE · p. PÁGINA` ``, usando o ponto médio `·` entre obra e página.
 - Depois da etiqueta vem a **descrição transcrita do livro**, sem resumir, sem
@@ -28,9 +29,9 @@ tipo.
 
 Descrição transcrita do livro.
 
-| Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| I | 2d6 | 19 | Médio | C | 2 |
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d6 | 19 | Médio | C | 2 |
 ```
 
 Subseções usadas em armas: `Armas simples`, `Armas táticas` e `Armas pesadas`,
@@ -60,9 +61,9 @@ Descrição transcrita do livro.
 
 Descrição transcrita do livro.
 
-| Categoria | Espaços |
-|:--:|:--:|
-| I | 1 |
+| Espaços |
+|:--:|
+| 1 |
 ```
 
 Subseções: `Acessórios`, `Explosivos` e `Itens operacionais`. Quando a fonte
