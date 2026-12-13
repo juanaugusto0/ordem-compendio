@@ -2,11 +2,55 @@
 
 Acessórios, explosivos e itens operacionais da Ordem, agrupados por tipo e por categoria de requisição, com a descrição original de cada item.
 
+## Lista de equipamento geral
+
+### Acessórios {#lista-acessorios}
+
+| Item | Categoria |
+|:--|:--:|
+| [Kit de perícia](#kit-de-pericia) | 0 |
+| [Utensílio](#utensilio) | I |
+| [Vestimenta](#vestimenta) | I |
+
+### Explosivos {#lista-explosivos}
+
+| Item | Categoria |
+|:--|:--:|
+| [Granada de atordoamento](#granada-de-atordoamento) | 0 |
+| [Granada de fumaça](#granada-de-fumaca) | 0 |
+| [Granada de fragmentação](#granada-de-fragmentacao) | I |
+| [Granada incendiária](#granada-incendiaria) | I |
+| [Mina antipessoal](#mina-antipessoal) | I |
+
+### Itens operacionais {#lista-itens-operacionais}
+
+| Item | Categoria |
+|:--|:--:|
+| [Algemas](#algemas) | 0 |
+| [Arpéu](#arpeu) | 0 |
+| [Binóculos](#binoculos) | 0 |
+| [Corda](#corda) | 0 |
+| [Equipamento de sobrevivência](#equipamento-de-sobrevivencia) | 0 |
+| [Máscara de gás](#mascara-de-gas) | 0 |
+| [Pé de cabra](#pe-de-cabra) | 0 |
+| [Pistola sinalizadora](#pistola-sinalizadora) | 0 |
+| [Soqueira](#soqueira) | 0 |
+| [Bandoleira](#bandoleira) | I |
+| [Bloqueador de sinal](#bloqueador-de-sinal) | I |
+| [Cicatrizante](#cicatrizante) | I |
+| [Lanterna tática](#lanterna-tatica) | I |
+| [Mochila militar](#mochila-militar) | I |
+| [Óculos de visão térmica](#oculos-de-visao-termica) | I |
+| [Pistola de dardos](#pistola-de-dardos) | I |
+| [Spray de pimenta](#spray-de-pimenta) | I |
+| [Taser](#taser) | I |
+| [Traje hazmat](#traje-hazmat) | I |
+
 ## Acessórios
 
 ### Categoria 0
 
-#### Kit de perícia
+#### [Kit de perícia](#lista-acessorios)
 
 `OPRPG · p. 63`
 
@@ -18,7 +62,7 @@ Um conjunto de ferramentas necessárias para algumas perícias ou usos de períc
 
 ### Categoria I
 
-#### Utensílio
+#### [Utensílio](#lista-acessorios)
 
 `OPRPG · p. 63`
 
@@ -28,7 +72,7 @@ Um item comum que tenha uma utilidade específica, como um canivete, uma lupa, u
 |:--:|
 | 1 |
 
-#### Vestimenta
+#### [Vestimenta](#lista-acessorios)
 
 `OPRPG · p. 63`
 
@@ -40,9 +84,11 @@ Uma peça de vestuário que fornece +2 em uma perícia (exceto Luta ou Pontaria)
 
 ## Explosivos
 
+Para usar uma granada, você precisa empunhá-la e então gastar uma ação padrão para arremessá-la em um ponto à sua escolha em alcance médio. A granada afeta um raio de 6m a partir do ponto de impacto. O efeito que ela causa varia conforme o tipo de granada.
+
 ### Categoria 0
 
-#### Granada de atordoamento
+#### [Granada de atordoamento](#lista-explosivos)
 
 `OPRPG · p. 64`
 
@@ -52,7 +98,7 @@ Também chamadas de flash-bang, por criarem um estouro barulhento e luminoso. Se
 |:--:|
 | 1 |
 
-#### Granada de fumaça
+#### [Granada de fumaça](#lista-explosivos)
 
 `OPRPG · p. 64`
 
@@ -64,7 +110,7 @@ Produz uma fumaça espessa e escura. Seres na área ficam cegos e sob camuflagem
 
 ### Categoria I
 
-#### Granada de fragmentação
+#### [Granada de fragmentação](#lista-explosivos)
 
 `OPRPG · p. 64`
 
@@ -74,7 +120,7 @@ Espalha fragmentos perfurantes. Seres na área sofrem 8d6 pontos de dano de perf
 |:--:|
 | 1 |
 
-#### Granada incendiária
+#### [Granada incendiária](#lista-explosivos)
 
 `OPRPG · p. 64`
 
@@ -84,7 +130,7 @@ Espalha labaredas incandescentes. Seres na área sofrem 6d6 pontos de dano de fo
 |:--:|
 | 1 |
 
-#### Mina antipessoal
+#### [Mina antipessoal](#lista-explosivos)
 
 `OPRPG · p. 64`
 
@@ -98,7 +144,7 @@ Esta mina é ativada por controle remoto. Se você estiver a até alcance longo 
 
 ### Categoria 0
 
-#### Algemas
+#### [Algemas](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -108,7 +154,7 @@ Um par de algemas de aço. Para prender uma pessoa que não esteja indefesa voc�
 |:--:|
 | 1 |
 
-#### Arpéu
+#### [Arpéu](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -118,7 +164,7 @@ Um gancho de aço que pode ser amarrado na ponta de uma corda para se fixar em m
 |:--:|
 | 1 |
 
-#### Binóculos
+#### [Binóculos](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -128,7 +174,7 @@ Estes binóculos militares fornecem +5 em testes de Percepção para observar co
 |:--:|
 | 1 |
 
-#### Corda
+#### [Corda](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -138,7 +184,7 @@ Um rolo com 10 metros de corda resistente. Possui diversas utilidades: pode ajud
 |:--:|
 | 1 |
 
-#### Equipamento de sobrevivência
+#### [Equipamento de sobrevivência](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -148,7 +194,7 @@ Uma mochila com saco de dormir, panelas, GPS e outros itens úteis para sobreviv
 |:--:|
 | 2 |
 
-#### Máscara de gás
+#### [Máscara de gás](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -158,7 +204,7 @@ Uma máscara com filtro que cobre o rosto inteiro. Fornece +10 em testes de Fort
 |:--:|
 | 1 |
 
-#### Pé de cabra
+#### [Pé de cabra](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -168,7 +214,7 @@ Esta barra de ferro fornece +5 em testes de Força para arrombar portas. Pode se
 |:--:|
 | 1 |
 
-#### Pistola sinalizadora
+#### [Pistola sinalizadora](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -178,7 +224,7 @@ Esta pistola dispara um sinalizador luminoso, útil para chamar outras pessoas p
 |:--:|
 | 1 |
 
-#### Soqueira
+#### [Soqueira](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -190,7 +236,7 @@ Esta peça de metal é usada entre os dedos e permite socos mais perigosos — f
 
 ### Categoria I
 
-#### Bandoleira
+#### [Bandoleira](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -200,7 +246,7 @@ Um cinto com bolsos e alças. Uma vez por rodada, você pode sacar ou guardar um
 |:--:|
 | 1 |
 
-#### Bloqueador de sinal
+#### [Bloqueador de sinal](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -210,7 +256,7 @@ Este dispositivo compacto emite ondas que “poluem” a frequência de rádio u
 |:--:|
 | 1 |
 
-#### Cicatrizante
+#### [Cicatrizante](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -220,7 +266,7 @@ Um spray contendo um remédio com potente efeito cicatrizante. Você pode gastar
 |:--:|
 | 1 |
 
-#### Lanterna tática
+#### [Lanterna tática](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -230,7 +276,7 @@ Ilumina um cone de 9m. Além disso, você pode gastar uma ação de movimento pa
 |:--:|
 | 1 |
 
-#### Mochila militar
+#### [Mochila militar](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -240,7 +286,7 @@ Uma mochila leve e de alta qualidade. Ela não usa nenhum espaço e aumenta sua 
 |:--:|
 | * |
 
-#### Óculos de visão térmica
+#### [Óculos de visão térmica](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -250,7 +296,7 @@ Estes óculos eliminam a penalidade em testes por camuflagem.
 |:--:|
 | 1 |
 
-#### Pistola de dardos
+#### [Pistola de dardos](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -260,7 +306,7 @@ Esta arma leve dispara dardos com um sonífero em alcance curto. Para disparar e
 |:--:|
 | 1 |
 
-#### Spray de pimenta
+#### [Spray de pimenta](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -270,7 +316,7 @@ Este spray dispara um composto químico que causa dor e lacrimação. Você pode
 |:--:|
 | 1 |
 
-#### Taser
+#### [Taser](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -280,7 +326,7 @@ Um dispositivo de eletrochoque capaz de atordoar ou até incapacitar um alvo. Vo
 |:--:|
 | 1 |
 
-#### Traje hazmat
+#### [Traje hazmat](#lista-itens-operacionais)
 
 `OPRPG · pp. 64-66`
 
@@ -289,3 +335,46 @@ Uma roupa impermeável e que cobre o corpo inteiro, usada para impedir o contato
 | Espaços |
 |:--:|
 | 2 |
+
+## Modificações de acessórios
+
+Assim como armas, itens da categoria acessórios podem ser modificados. Cada modificação aumenta a categoria do item em I e fornece certos benefícios. Usando modificações, é possível criar itens variados. Por exemplo, para criar um “smartphone hacker”, podemos começar com um utensílio que concede +2 em Atualidades, com aplicativos personalizados para hackear outros aparelhos (modificação função adicional, fornecendo +2 em Tecnologia) e que funciona como um kit de tecnologia (modificação instrumental). Este será um item de categoria III. Cada modificação só pode ser aplicada ao mesmo acessório uma vez.
+
+| Modificação | Efeito |
+|:--|:--|
+| [Aprimorado](#aprimorado) | Aumenta um dos bônus em perícia para +5. |
+| [Discreto](#discreto) | +5 em testes de ocultar e reduz o espaço em –1. |
+| [Função adicional](#funcao-adicional) | Concede +2 a uma perícia adicional. |
+| [Instrumental](#instrumental) | O acessório funciona como um kit de perícia. |
+
+### [Aprimorado](#modificacoes-de-acessorios)
+
+Aumenta um dos bônus em perícia para +5.
+
+### [Discreto](#modificacoes-de-acessorios)
+
++5 em testes de ocultar e reduz o espaço em –1.
+
+### [Função adicional](#modificacoes-de-acessorios)
+
+Concede +2 a uma perícia adicional.
+
+### [Instrumental](#modificacoes-de-acessorios)
+
+O acessório funciona como um kit de perícia.
+
+## Aprimoramentos (homebrew)
+
+Itens que a mesa permite aprimorar pagando +1 de categoria.
+
+### [Corda](#aprimoramentos-homebrew)
+
+`HB`
+
+A corda pode ser aprimorada (+1 de cat) para permitir testes de atletismo para escalar com agi e fornecer +2 para esse tipo de teste (com FOR ou AGI)
+
+### [Mochila militar](#aprimoramentos-homebrew)
+
+`HB`
+
+Pode ser aprimorada (+1 de cat) para aumentar a capacidade em 5kg (ao invés de 2).

@@ -2,11 +2,84 @@
 
 As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de requisição. Cada entrada traz a descrição original do livro e, logo abaixo, dano, crítico, alcance, tipo de dano e espaços ocupados.
 
-## Armas simples — corpo a corpo, leves
+## Lista de armas
+
+### Armas simples — corpo a corpo {#lista-armas-simples-corpo-a-corpo}
+
+| Arma | Categoria |
+|:--|:--:|
+| [Faca](#faca) | 0 |
+| [Martelo](#martelo) | 0 |
+| [Punhal](#punhal) | 0 |
+| [Bastão](#bastao) | 0 |
+| [Machete](#machete) | 0 |
+| [Lança](#lanca) | 0 |
+| [Cajado](#cajado) | 0 |
+
+### Armas simples — à distância {#lista-armas-simples-a-distancia}
+
+| Arma | Categoria |
+|:--|:--:|
+| [Arco](#arco) | 0 |
+| [Besta](#besta) | 0 |
+| [Pistola](#pistola) | I |
+| [Revólver](#revolver) | I |
+| [Fuzil de Caça](#fuzil-de-caca) | I |
+
+### Armas táticas — corpo a corpo {#lista-armas-taticas-corpo-a-corpo}
+
+| Arma | Categoria |
+|:--|:--:|
+| [Machadinha](#machadinha) | 0 |
+| [Nunchaku](#nunchaku) | 0 |
+| [Corrente](#corrente) | 0 |
+| [Espada](#espada) | I |
+| [Florete](#florete) | I |
+| [Machado](#machado) | I |
+| [Maça](#maca) | I |
+| [Acha](#acha) | I |
+| [Gadanho](#gadanho) | I |
+| [Katana](#katana) | I |
+| [Marreta](#marreta) | I |
+| [Montante](#montante) | I |
+| [Motosserra](#motosserra) | I |
+| [Garra do Harpia](#garra-do-harpia) | I |
+
+### Armas táticas — à distância {#lista-armas-taticas-a-distancia}
+
+| Arma | Categoria |
+|:--|:--:|
+| [Arco Composto](#arco-composto) | I |
+| [Balestra](#balestra) | I |
+| [Submetralhadora](#submetralhadora) | I |
+| [Espingarda](#espingarda) | I |
+| [Fuzil de Assalto](#fuzil-de-assalto) | II |
+| [Fuzil de Precisão](#fuzil-de-precisao) | III |
+
+### Armas pesadas — à distância {#lista-armas-pesadas-a-distancia}
+
+| Arma | Categoria |
+|:--|:--:|
+| [Bazuca](#bazuca) | III |
+| [Lança-chamas](#lanca-chamas) | III |
+| [Metralhadora](#metralhadora) | II |
+
+### Munições {#lista-municoes}
+
+| Arma | Categoria |
+|:--|:--:|
+| [Balas curtas](#balas-curtas) | 0 |
+| [Balas longas](#balas-longas) | I |
+| [Cartuchos](#cartuchos) | I |
+| [Combustível](#combustivel) | I |
+| [Flechas](#flechas) | 0 |
+| [Foguete](#foguete) | I |
+
+## Armas simples — corpo a corpo
 
 ### Categoria 0
 
-#### Faca
+#### [Faca](#lista-armas-simples-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -16,7 +89,7 @@ Uma lâmina afiada, como uma navalha, uma faca de churrasco ou uma faca militar 
 |:--:|:--:|:--:|:--:|:--:|
 | 1d4 | 19 | Curto | C | 1 |
 
-#### Martelo
+#### [Martelo](#lista-armas-simples-corpo-a-corpo)
 
 `OPRPG · p. 59`
 
@@ -26,7 +99,7 @@ Esta ferramenta comum pode ser usada como arma na falta de opções melhores.
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6 | x2 | — | I | 1 |
 
-#### Punhal
+#### [Punhal](#lista-armas-simples-corpo-a-corpo)
 
 `OPRPG · p. 59`
 
@@ -36,11 +109,7 @@ Uma faca de lâmina longa e pontiaguda, usada por cultistas em seus rituais. É 
 |:--:|:--:|:--:|:--:|:--:|
 | 1d4 | x3 | — | P | 1 |
 
-## Armas simples — corpo a corpo, uma mão
-
-### Categoria 0
-
-#### Bastão
+#### [Bastão](#lista-armas-simples-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -50,15 +119,17 @@ Um cilindro de madeira maciça. Pode ser um taco de beisebol, um cassetete da po
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6/1d8 | x2 | — | I | 1 |
 
-#### Machete
+#### [Machete](#lista-armas-simples-corpo-a-corpo)
 
-`OPRPG · p. 59`
+`OPRPG · p. 58`
+
+Uma lâmina longa e larga, muito usada como ferramenta para abrir trilhas.
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6 | 19 | — | C | 1 |
 
-#### Lança
+#### [Lança](#lista-armas-simples-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -68,11 +139,7 @@ Uma haste de madeira com uma ponta metálica afiada, a lança é uma arma arcaic
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6 | x2 | Curto | P | 1 |
 
-## Armas simples — corpo a corpo, duas mãos
-
-### Categoria 0
-
-#### Cajado
+#### [Cajado](#lista-armas-simples-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -82,11 +149,11 @@ Um cabo de madeira ou barra de ferro longos. Inclui o bo usado em artes marciais
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6/1d6 | x2 | — | I | 2 |
 
-## Armas simples — disparo, duas mãos
+## Armas simples — à distância
 
 ### Categoria 0
 
-#### Arco
+#### [Arco](#lista-armas-simples-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -96,7 +163,7 @@ Um arco e flecha comum, próprio para tiro ao alvo.
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6 | x3 | Médio | P | 2 |
 
-#### Besta
+#### [Besta](#lista-armas-simples-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -106,11 +173,9 @@ Esta arma da antiguidade exige uma ação de movimento para ser recarregada a ca
 |:--:|:--:|:--:|:--:|:--:|
 | 1d8 | 19 | Médio | P | 2 |
 
-## Armas simples — fogo, leves
-
 ### Categoria I
 
-#### Pistola
+#### [Pistola](#lista-armas-simples-a-distancia)
 
 `OPRPG · p. 59`
 
@@ -120,7 +185,7 @@ Uma arma de mão comum entre policiais e militares por ser facilmente recarregá
 |:--:|:--:|:--:|:--:|:--:|
 | 1d12 | 18 | Curto | B | 1 |
 
-#### Revólver
+#### [Revólver](#lista-armas-simples-a-distancia)
 
 `OPRPG · p. 59`
 
@@ -130,11 +195,7 @@ A arma de fogo mais comum, e uma das mais confiáveis.
 |:--:|:--:|:--:|:--:|:--:|
 | 2d6 | 19/x3 | Curto | B | 1 |
 
-## Armas simples — fogo, duas mãos
-
-### Categoria I
-
-#### Fuzil de Caça
+#### [Fuzil de Caça](#lista-armas-simples-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -144,19 +205,21 @@ Esta arma de fogo é bastante popular entre fazendeiros, caçadores e atiradores
 |:--:|:--:|:--:|:--:|:--:|
 | 2d8 | 19/x3 | Médio | B | 2 |
 
-## Armas táticas — corpo a corpo, leves
+## Armas táticas — corpo a corpo
 
 ### Categoria 0
 
-#### Machadinha
+#### [Machadinha](#lista-armas-taticas-corpo-a-corpo)
 
-`OPRPG · p. 59`
+`OPRPG · p. 58`
+
+Ferramenta útil para cortar madeira, muito comum em fazendas e canteiros de obras. Pode ser arremessada.
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6 | x3 | Curto | C | 1 |
 
-#### Nunchaku
+#### [Nunchaku](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 59`
 
@@ -166,11 +229,7 @@ Dois bastões curtos de madeira ligados por uma corrente. É uma arma ágil.
 |:--:|:--:|:--:|:--:|:--:|
 | 1d8 | x2 | — | I | 1 |
 
-## Armas táticas — corpo a corpo, uma mão
-
-### Categoria 0
-
-#### Corrente
+#### [Corrente](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -182,7 +241,7 @@ Um pedaço de corrente grossa pode ser usado como uma arma bastante efetiva. A c
 
 ### Categoria I
 
-#### Espada
+#### [Espada](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -192,7 +251,7 @@ Uma arma medieval, como uma espada longa dos cavaleiros europeus ou uma cimitarr
 |:--:|:--:|:--:|:--:|:--:|
 | 1d8/1d10 | 19 | — | C | 1 |
 
-#### Florete
+#### [Florete](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -202,27 +261,27 @@ Esta espada de lâmina fina e comprida é usada por esgrimistas. É uma arma ág
 |:--:|:--:|:--:|:--:|:--:|
 | 1d6 | 18 | — | C | 1 |
 
-#### Machado
+#### [Machado](#lista-armas-taticas-corpo-a-corpo)
 
-`OPRPG · p. 59`
+`OPRPG · p. 58`
+
+Uma ferramenta importante para lenhadores e bombeiros, um machado pode causar ferimentos terríveis.
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 1d8 | x3 | — | C | 1 |
 
-#### Maça
+#### [Maça](#lista-armas-taticas-corpo-a-corpo)
 
-`OPRPG · p. 59`
+`OPRPG · p. 58`
+
+Bastão com uma cabeça metálica cheia de protuberâncias.
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 2d4 | x2 | — | I | 1 |
 
-## Armas táticas — corpo a corpo, duas mãos
-
-### Categoria I
-
-#### Acha
+#### [Acha](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -232,7 +291,7 @@ Um machado grande e pesado, usado no corte de árvores largas.
 |:--:|:--:|:--:|:--:|:--:|
 | 1d12 | x3 | — | C | 2 |
 
-#### Gadanho
+#### [Gadanho](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -242,7 +301,7 @@ Uma ferramenta agrícola, o gadanho é uma versão maior da foice, para uso com 
 |:--:|:--:|:--:|:--:|:--:|
 | 2d4 | x4 | — | C | 2 |
 
-#### Katana
+#### [Katana](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 58`
 
@@ -252,15 +311,17 @@ Originária do Japão, esta espada longa e levemente curvada transcendeu os séc
 |:--:|:--:|:--:|:--:|:--:|
 | 1d10 | 19 | — | C | 2 |
 
-#### Marreta
+#### [Marreta](#lista-armas-taticas-corpo-a-corpo)
 
-`OPRPG · p. 59`
+`OPRPG · p. 58`
+
+Normalmente usada para demolir paredes, também pode ser usada para demolir pessoas. Use <<<PAGE 68>>> estas estatísticas para outras ferramentas de construção civil, como picaretas.
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 3d4 | x2 | — | I | 2 |
 
-#### Montante
+#### [Montante](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 59`
 
@@ -270,7 +331,7 @@ Enorme e pesada, esta espada de 1,5m de comprimento foi uma das armas mais poder
 |:--:|:--:|:--:|:--:|:--:|
 | 2d6 | 19 | — | C | 2 |
 
-#### Motosserra
+#### [Motosserra](#lista-armas-taticas-corpo-a-corpo)
 
 `OPRPG · p. 59`
 
@@ -280,21 +341,21 @@ Uma ferramenta capaz de causar ferimentos profundos; sempre que rolar um 6 em um
 |:--:|:--:|:--:|:--:|:--:|
 | 3d6 | x2 | — | C | 2 |
 
-#### Garra do Harpia
+#### [Garra do Harpia](#lista-armas-taticas-corpo-a-corpo)
 
 `AS 3 · p. 111`
 
-Um rastelo transformado em uma arma estratégica, decorado com penas escuras e badulaques coloridos. A garra do harpia é uma arma tática ágil corpo a corpo e de duas mãos. Ela causa 2d8 pontos de dano de corte, pode ser arremessada em alcance curto e tem crítico 19/x2. O formato estranho permite que, ao causar dano em um alvo, você possa gastar 2 PE para fazer uma manobra de agarrar contra ele como ação livre. Além disso, pode ser usada com Combater com Duas Armas (e poderes similares) para fazer ataques adicionais, como se fosse uma arma de uma mão e uma arma leve. Este é um item único (apenas um agente pode escolhê-lo). EQUIPAMENTOS GERAIS
+Um rastelo transformado em uma arma estratégica, decorado com penas escuras e badulaques coloridos. A garra do harpia é uma arma tática ágil corpo a corpo e de duas mãos. Ela causa 2d8 pontos de dano de corte, pode ser arremessada em alcance curto e tem crítico 19/x2. O formato estranho permite que, ao causar dano em um alvo, você possa gastar 2 PE para fazer uma manobra de agarrar contra ele como ação livre. Além disso, pode ser usada com Combater com Duas Armas (e poderes similares) para fazer ataques adicionais, como se fosse uma arma de uma mão e uma arma leve. Este é um item único (apenas um agente pode escolhê-lo).
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 2d8 | 19/x2 | Corpo a corpo (arremesso curto) | C | 2 |
 
-## Armas táticas — disparo, duas mãos
+## Armas táticas — à distância
 
 ### Categoria I
 
-#### Arco Composto
+#### [Arco Composto](#lista-armas-taticas-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -304,7 +365,7 @@ Este arco moderno usa materiais de alta tensão e um sistema de roldanas para ge
 |:--:|:--:|:--:|:--:|:--:|
 | 1d10 | x3 | Médio | P | 2 |
 
-#### Balestra
+#### [Balestra](#lista-armas-taticas-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -314,11 +375,7 @@ Uma besta pesada, capaz de disparos poderosos. Exige uma ação de movimento par
 |:--:|:--:|:--:|:--:|:--:|
 | 1d12 | 19 | Médio | P | 2 |
 
-## Armas táticas — fogo, uma mão
-
-### Categoria I
-
-#### Submetralhadora
+#### [Submetralhadora](#lista-armas-taticas-a-distancia)
 
 `OPRPG · p. 59`
 
@@ -328,11 +385,7 @@ Esta arma de fogo automática pode ser empunhada com apenas uma mão.
 |:--:|:--:|:--:|:--:|:--:|
 | 2d6 | 19/x3 | Curto | B | 1 |
 
-## Armas táticas — fogo, duas mãos
-
-### Categoria I
-
-#### Espingarda
+#### [Espingarda](#lista-armas-taticas-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -344,7 +397,7 @@ Arma de fogo longa e com cano liso. A espingarda causa apenas metade do dano em 
 
 ### Categoria II
 
-#### Fuzil de Assalto
+#### [Fuzil de Assalto](#lista-armas-taticas-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -356,7 +409,7 @@ A arma de fogo padrão da maioria dos exércitos modernos. É uma arma automáti
 
 ### Categoria III
 
-#### Fuzil de Precisão
+#### [Fuzil de Precisão](#lista-armas-taticas-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -366,11 +419,11 @@ Esta arma de fogo de uso militar é projetada para disparos longos e precisos. S
 |:--:|:--:|:--:|:--:|:--:|
 | 2d10 | 19/x3 | Longo | B | 2 |
 
-## Armas pesadas — fogo, duas mãos
+## Armas pesadas — à distância
 
 ### Categoria II
 
-#### Metralhadora
+#### [Metralhadora](#lista-armas-pesadas-a-distancia)
 
 `OPRPG · p. 59`
 
@@ -382,7 +435,7 @@ Uma arma de fogo pesada, de uso militar. Para atacar com uma metralhadora, você
 
 ### Categoria III
 
-#### Bazuca
+#### [Bazuca](#lista-armas-pesadas-a-distancia)
 
 `OPRPG · p. 58`
 
@@ -392,11 +445,11 @@ Este lança-foguetes foi concebido como uma arma anti-tanques, mas também se mo
 |:--:|:--:|:--:|:--:|:--:|
 | 10d8 | x2 | Médio | I | 2 |
 
-#### Lança-chamas
+#### [Lança-chamas](#lista-armas-pesadas-a-distancia)
 
 `OPRPG · p. 58`
 
-Equipamento militar que esguicha líquido inflamável incandescente. Um lança-chamas atinge todos os seres em uma linha de 1,5m de largura com alcance curto, mas não alcança além disso. Faça um único teste de ataque e compare o resultado com a Defesa de todos os seres na área. Além de sofrer dano, seres atingidos ficam em chamas. Machadinha. Ferramenta útil para cortar madeira, muito comum em fazendas e canteiros de obras. Pode ser arremessada. Machado. Uma ferramenta importante para lenhadores e bombeiros, um machado pode causar ferimentos terríveis. Maça. Bastão com uma cabeça metálica cheia de protuberâncias. Machete. Uma lâmina longa e larga, muito usada como ferramenta para abrir trilhas. Marreta. Normalmente usada para demolir paredes, também pode ser usada para demolir pessoas. Use
+Equipamento militar que esguicha líquido inflamável incandescente. Um lança-chamas atinge todos os seres em uma linha de 1,5m de largura com alcance curto, mas não alcança além disso. Faça um único teste de ataque e compare o resultado com a Defesa de todos os seres na área. Além de sofrer dano, seres atingidos ficam em chamas.
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
@@ -406,64 +459,162 @@ Equipamento militar que esguicha líquido inflamável incandescente. Um lança-c
 
 ### Categoria 0
 
-#### Balas curtas
+#### [Balas curtas](#lista-municoes)
 
 `OPRPG · p. 59`
 
 Munição básica, usada em pistolas, revólveres e submetralhadoras. Um pacote de balas curtas dura duas cenas.
 
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
+| Espaços |
+|:--:|
+| 1 |
 
-#### Flechas
+#### [Flechas](#lista-municoes)
 
 `OPRPG · p. 59`
 
 Usadas em arcos e bestas, flechas podem ser reaproveitadas após cada combate. Por isso, um pacote de flechas dura uma missão inteira.
 
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
+| Espaços |
+|:--:|
+| 1 |
 
 ### Categoria I
 
-#### Balas longas
+#### [Balas longas](#lista-municoes)
 
 `OPRPG · p. 59`
 
 Maior e mais potente, esta munição é usada em fuzis e metralhadoras. Um pacote de balas longas dura uma cena.
 
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
+| Espaços |
+|:--:|
+| 1 |
 
-#### Cartuchos
+#### [Cartuchos](#lista-municoes)
 
 `OPRPG · p. 59`
 
 Usados em espingardas, esses cartuchos são carregados com esferas de chumbo. Um pacote de cartuchos dura uma cena.
 
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
+| Espaços |
+|:--:|
+| 1 |
 
-#### Combustível
+#### [Combustível](#lista-municoes)
 
 `OPRPG · p. 59`
 
 Um tanque de combustível para lança-chamas. Dura uma cena.
 
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
+| Espaços |
+|:--:|
+| 1 |
 
-#### Foguete
+#### [Foguete](#lista-municoes)
 
 `OPRPG · p. 59`
 
-Disparado por bazucas. Ao contrário de outras munições, cada foguete dura um único disparo, não uma cena. Para fazer vários ataques, você precisará carregar vários foguetes. TABELA 3.4: MUNIÇÕES Munição Categoria Espaços Balas curtas Balas longas I Cartuchos I Combustível I Flechas Foguete I
+Disparado por bazucas. Ao contrário de outras munições, cada foguete dura um único disparo, não uma cena. Para fazer vários ataques, você precisará carregar vários foguetes.
 
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
+| Espaços |
+|:--:|
+| 1 |
+
+## Modificações de armas
+
+Ao escolher seu equipamento no início de uma missão, você pode requisitar armas modificadas, com uma ou mais melhorias. Cada modificação aumenta a categoria do item em I e fornece certos benefícios. Assim, uma katana (categoria I) com as modificações certeira e perigosa é uma arma de categoria III. Modificações iguais não se acumulam — uma arma não pode ser certeira duas vezes, por exemplo.
+
+| Modificação | Aplica-se a |
+|:--|:--|
+| [Certeira](#certeira) | Corpo a corpo e de disparo |
+| [Cruel](#cruel) | Corpo a corpo e de disparo |
+| [Discreta](#discreta) | Corpo a corpo e de disparo |
+| [Perigosa](#perigosa) | Corpo a corpo e de disparo |
+| [Tática](#tatica) | Corpo a corpo e de disparo |
+| [Alongada](#alongada) | Armas de fogo |
+| [Calibre Grosso](#calibre-grosso) | Armas de fogo |
+| [Compensador](#compensador) | Armas de fogo |
+| [Discreta](#discreta) | Armas de fogo |
+| [Ferrolho Automático](#ferrolho-automatico) | Armas de fogo |
+| [Mira Laser](#mira-laser) | Armas de fogo |
+| [Mira Telescópica](#mira-telescopica) | Armas de fogo |
+| [Silenciador](#silenciador) | Armas de fogo |
+| [Tática](#tatica) | Armas de fogo |
+| [Visão de Calor](#visao-de-calor) | Armas de fogo |
+| [Dum Dum](#dum-dum) | Munições |
+| [Explosiva](#explosiva) | Munições |
+
+### Corpo a corpo e de disparo
+
+#### [Certeira](#modificacoes-de-armas)
+
+Fabricada para ser mais precisa e balanceada, a arma fornece +2 nos testes de ataque.
+
+#### [Cruel](#modificacoes-de-armas)
+
+A arma possui a lâmina especialmente afiada ou foi fabricada com materiais mais densos. Fornece +2 nas rolagens de dano.
+
+#### [Discreta](#modificacoes-de-armas)
+
+A arma possui modificações para chamar menos atenção e ocupar menos espaço. Se for uma arma de fogo, pode ser desmontável, se for um bastão pode ser retrátil e assim por diante. Fornece +5 em testes de Crime para ser ocultada (e permite que você faça esse teste mesmo que não seja treinado na perícia) e reduz o número de espaços ocupados em 1.
+
+#### [Perigosa](#modificacoes-de-armas)
+
+A arma possui a lâmina afiada como uma navalha ou foi fabricada com materiais maciços. Seja como for, seus golpes possuem impacto terrível. Aumenta a margem de ameaça em +2.
+
+#### [Tática](#modificacoes-de-armas)
+
+A arma possui cabo texturizado, bandoleira e outros acessórios que facilitam seu manuseio. Você pode sacar a arma como uma ação livre.
+
+### Armas de fogo
+
+#### [Alongada](#modificacoes-de-armas)
+
+Com um cano mais longo, que aumenta a precisão dos disparos, a arma fornece +2 nos testes de ataque.
+
+#### [Calibre Grosso](#modificacoes-de-armas)
+
+A arma é modificada para disparar munição de maior calibre, aumentando seu dano em mais um dado do mesmo tipo. Por exemplo, um revolver de calibre grosso causa 3d6 pontos de dano, enquanto um fuzil de precisão causa 3d10. Armas com esta modificação precisam usar munição específica de calibre grosso. Munição de calibre grosso possui o mesmo custo em categoria de munição normal, mas não pode ser usada em armas normais.
+
+#### [Compensador](#modificacoes-de-armas)
+
+Apenas para armas automáticas. Um sistema de amortecimento reduz o coice da arma, anulando a penalidade em testes de ataque por disparar rajadas.
+
+#### [Discreta](#modificacoes-de-armas)
+
+A arma possui modificações para chamar menos atenção e ocupar menos espaço. Se for uma arma de fogo, pode ser desmontável, se for um bastão pode ser retrátil e assim por diante. Fornece +5 em testes de Crime para ser ocultada (e permite que você faça esse teste mesmo que não seja treinado na perícia) e reduz o número de espaços ocupados em 1.
+
+#### [Ferrolho Automático](#modificacoes-de-armas)
+
+O mecanismo de ação da arma é modificado para disparar várias vezes em sequência. A arma se torna automática (veja a página 59).
+
+#### [Mira Laser](#modificacoes-de-armas)
+
+Um laser interno cria um reflexo vermelho num retículo luminoso, que é visto pelo atirador e ajuda-o a realizar disparos mais letais. Aumenta a margem de ameaça em +2.
+
+#### [Mira Telescópica](#modificacoes-de-armas)
+
+A arma possui uma luneta com marcações de medidas, ideal para disparos precisos de longa distância. Aumenta o alcance da arma em uma categoria (de curto para médio, de médio para longo, de longo para extremo) e permite que a habilidade Ataque Furtivo seja usada em qualquer alcance.
+
+#### [Silenciador](#modificacoes-de-armas)
+
+Um silenciador reduz em –OO a penalidade em Furtividade para se esconder no mesmo turno em que atacou com a arma de fogo.
+
+#### [Tática](#modificacoes-de-armas)
+
+A arma possui cabo texturizado, bandoleira e outros acessórios que facilitam seu manuseio. Você pode sacar a arma como uma ação livre.
+
+#### [Visão de Calor](#modificacoes-de-armas)
+
+A mira tem um sistema eletrônico que sobrepõe imagens visíveis e imagens em infravermelho, criando um contraste entre zonas frias e quentes. Ao disparar com a arma, você ignora qualquer camuflagem do alvo. Ao escolher seu equipamento no início de uma missão, você pode requisitar armas modificadas, com uma ou mais melhorias. Cada modificação aumenta a categoria do item em I e fornece certos benefícios. Assim, uma katana (categoria I) com as modificações certeira e perigosa é uma arma de categoria III. Modificações iguais não se acumulam — uma arma não pode ser certeira duas vezes, por exemplo. Descrição das Modificações
+
+### Munições
+
+#### [Dum Dum](#modificacoes-de-armas)
+
+Estas balas são feitas para se expandir durante o impacto, produzindo ferimentos terríveis. Esta modificação só pode ser aplicada em balas curtas e longas e aumenta o multiplicador de crítico em +1. ARMAS DE FOGO E A LEI Em muitos países, incluindo o Brasil, a posse, porte e venda de armas de fogo e munição é bastante restrita e controlada, chegando a ser ilegal na maioria das cinscunstâncias. Isso significa que personagens portando armas de forma ostensiva geralmente serão confrontados pela polícia e causarão certo estranhamento para a população. Também dificulta bastante o acesso a armas de fogo e munição durante uma missão, pois não é possível simplesmente “comprá-las em uma loja”. Muitos agentes inclusive usam documentos falsificados para justificar o porte de suas armas e evitar problemas com os órgãos de segurança e com a lei. TABELA 3.5: MODIFICAÇÕES PARA ARMAS Modificação Efeito Modificações para Armas Corpo a Corpo e de Disparo Certeira +2 em testes de ataque. Cruel +2 em rolagens de dano. Discreta +5 em testes para ser ocultada e reduz o espaço em –1. Perigosa +2 em margem de ameaça. Tática Pode sacar como ação livre. Modificações para Armas de Fogo Alongada +2 em testes de ataque. Calibre Grosso Aumenta o dano em mais um dado do mesmo tipo. Compensador Anula penalidade por rajadas. Discreta +5 em testes para ser ocultada e reduz o espaço em –1. Ferrolho Automático A arma se torna automática. Mira Laser +2 em margem de ameaça Mira Telescópica Aumenta alcance da arma e da habilidade Ataque Furtivo. Silenciador Reduz em –OO a penalidade em Furtividade para se esconder após atacar. Tática Pode sacar como ação livre. Visão de Calor Ignora camuflagem. Modificações para Munições Dum dum +1 em multiplicador de crítico Explosiva Aumenta o dano em +2d6.
+
+#### [Explosiva](#modificacoes-de-armas)
+
+Estas munições possuem uma gota de mercúrio ou glicerina, que fazem a bala explodir ao atingir o alvo. Esta modificação só pode ser aplicada em balas curtas e longas e aumenta o dano causado em +2d6.
