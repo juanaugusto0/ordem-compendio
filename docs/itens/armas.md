@@ -6,6 +6,77 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 
 ### Armas simples — corpo a corpo {#lista-armas-simples-corpo-a-corpo}
 
+| Arma | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Faca](#faca) | 0 | 1d4 | 19 | Curto | C | 1 |
+| [Martelo](#martelo) | 0 | 1d6 | x2 | — | I | 1 |
+| [Punhal](#punhal) | 0 | 1d4 | x3 | — | P | 1 |
+| [Bastão](#bastao) | 0 | 1d6/1d8 | x2 | — | I | 1 |
+| [Machete](#machete) | 0 | 1d6 | 19 | — | C | 1 |
+| [Lança](#lanca) | 0 | 1d6 | x2 | Curto | P | 1 |
+| [Cajado](#cajado) | 0 | 1d6/1d6 | x2 | — | I | 2 |
+
+### Armas simples — à distância {#lista-armas-simples-a-distancia}
+
+| Arma | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Arco](#arco) | 0 | 1d6 | x3 | Médio | P | 2 |
+| [Besta](#besta) | 0 | 1d8 | 19 | Médio | P | 2 |
+| [Pistola](#pistola) | I | 1d12 | 18 | Curto | B | 1 |
+| [Revólver](#revolver) | I | 2d6 | 19/x3 | Curto | B | 1 |
+| [Fuzil de Caça](#fuzil-de-caca) | I | 2d8 | 19/x3 | Médio | B | 2 |
+
+### Armas táticas — corpo a corpo {#lista-armas-taticas-corpo-a-corpo}
+
+| Arma | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Machadinha](#machadinha) | 0 | 1d6 | x3 | Curto | C | 1 |
+| [Nunchaku](#nunchaku) | 0 | 1d8 | x2 | — | I | 1 |
+| [Corrente](#corrente) | 0 | 1d8 | x2 | — | I | 1 |
+| [Espada](#espada) | I | 1d8/1d10 | 19 | — | C | 1 |
+| [Florete](#florete) | I | 1d6 | 18 | — | C | 1 |
+| [Machado](#machado) | I | 1d8 | x3 | — | C | 1 |
+| [Maça](#maca) | I | 2d4 | x2 | — | I | 1 |
+| [Acha](#acha) | I | 1d12 | x3 | — | C | 2 |
+| [Gadanho](#gadanho) | I | 2d4 | x4 | — | C | 2 |
+| [Katana](#katana) | I | 1d10 | 19 | — | C | 2 |
+| [Marreta](#marreta) | I | 3d4 | x2 | — | I | 2 |
+| [Montante](#montante) | I | 2d6 | 19 | — | C | 2 |
+| [Motosserra](#motosserra) | I | 3d6 | x2 | — | C | 2 |
+| [Garra do Harpia](#garra-do-harpia) | I | 2d8 | 19/x2 | Corpo a corpo (arremesso curto) | C | 2 |
+
+### Armas táticas — à distância {#lista-armas-taticas-a-distancia}
+
+| Arma | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Arco Composto](#arco-composto) | I | 1d10 | x3 | Médio | P | 2 |
+| [Balestra](#balestra) | I | 1d12 | 19 | Médio | P | 2 |
+| [Submetralhadora](#submetralhadora) | I | 2d6 | 19/x3 | Curto | B | 1 |
+| [Espingarda](#espingarda) | I | 4d6 | x3 | Curto | B | 2 |
+| [Fuzil de Assalto](#fuzil-de-assalto) | II | 2d10 | 19/x3 | Médio | B | 2 |
+| [Fuzil de Precisão](#fuzil-de-precisao) | III | 2d10 | 19/x3 | Longo | B | 2 |
+
+### Armas pesadas — à distância {#lista-armas-pesadas-a-distancia}
+
+| Arma | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Metralhadora](#metralhadora) | II | 2d12 | 19/x3 | Médio | B | 2 |
+| [Bazuca](#bazuca) | III | 10d8 | x2 | Médio | I | 2 |
+| [Lança-chamas](#lanca-chamas) | III | 6d6 | x2 | Curto | Fogo | 2 |
+
+### Munições {#lista-municoes}
+
+| Munição | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Balas curtas](#balas-curtas) | 0 | 1 |
+| [Flechas](#flechas) | 0 | 1 |
+| [Balas longas](#balas-longas) | I | 1 |
+| [Cartuchos](#cartuchos) | I | 1 |
+| [Combustível](#combustivel) | I | 1 |
+| [Foguete](#foguete) | I | 1 |
+
+## Armas simples — corpo a corpo {#lista-armas-simples-corpo-a-corpo}
+
 | Arma | Categoria |
 |:--|:--:|
 | [Faca](#faca) | 0 |
