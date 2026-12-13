@@ -30,19 +30,25 @@ Maldições aplicáveis a armas, proteções e acessórios, e itens amaldiçoado
 | [Punhos Enraivecidos](#punhos-enraivecidos) | Sangue | II | 1 |
 | [Seringa de Transfiguração](#seringa-de-transfiguracao) | Sangue | II | 1 |
 
-## Maldições para armas — Conhecimento### [Antielemento](#lista-de-maldicoes)
+## Maldições para armas — Conhecimento
+
+### [Antielemento](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 A arma é letal contra criaturas de um elemento. Quando ataca uma criatura desse elemento, você pode gastar 2 PE. Se fizer isso e acertar o ataque, causa +4d8 pontos de dano. Para determinar o elemento aleatoriamente, role 1d4: 1) Conhecimento; 2) Energia; 3) Morte; 4) Sangue.
 
-### [Ritualística](#lista-de-maldicoes)
+#
+
+## [Ritualística](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 Você pode armazenar na arma um ritual que tenha como alvo um ser ou que afete uma área, gastando os PE como se tivesse conjurado o ritual normalmente. O ritual não gera efeito na hora; em vez disso, fica guardado no item. Quando acerta um ataque com a arma, você pode descarregar o ritual armazenado como uma ação livre. O alvo do ritual, ou o centro da área dele, é o ser atingido. Uma vez que o ritual seja descarregado, outro pode ser armazenado.
 
-### [Senciente](#lista-de-maldicoes)
+#
+
+## [Senciente](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
@@ -50,19 +56,25 @@ Você pode gastar uma ação de movimento e 2 PE para imbuir a arma com uma fagu
 
 ## Maldições para armas — Energia
 
-### [Empuxo](#lista-de-maldicoes)
+#
+
+## [Empuxo](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 Com a capacidade de gerar uma descarga momentânea de Energia, a arma ganha a capacidade de ser arremessada em alcance curto (se já podia ser arremessada, seu alcance aumenta em uma categoria) e causa mais um dado de dano do mesmo tipo quando usada dessa forma. Após efetuar um ataque à distância com a arma, ela volta voando para você no mesmo turno. Pegar a arma é uma reação. Somente armas corpo a corpo podem receber essa maldição.
 
-### [Energética](#lista-de-maldicoes)
+#
+
+## [Energética](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 Você pode gastar 2 PE por ataque para transformar a arma (exceto seu cabo ou empunhadura) ou a munição disparada pela arma em Energia pura. Durante este ataque, a arma fornece +5 em testes de ataque, ignora resistência a dano e converte todo o dano causado para Energia. Armas corpo a corpo emanam luz como uma lâmpada; munição toma uma forma plasmática iluminada como feixes de luz.
 
-### [Vibrante](#lista-de-maldicoes)
+#
+
+## [Vibrante](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
@@ -70,19 +82,25 @@ A arma vibra constantemente com um fluxo de Energia. Você recebe a habilidade A
 
 ## Maldições para armas — Morte
 
-### [Consumidora](#lista-de-maldicoes)
+#
+
+## [Consumidora](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 A arma drena a entropia de seres, deixando alvos atingidos lentos até o final da cena. Quando ataca, você pode gastar 2 PE. Se fizer isso e acertar o ataque, o alvo fica imóvel por uma rodada.
 
-### [Erosiva](#lista-de-maldicoes)
+#
+
+## [Erosiva](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 A arma acelera o envelhecimento dos alvos, causando +1d8 pontos de dano de Morte. Quando ataca, você pode gastar 2 PE. Se fizer isso e acertar o ataque, a vítima sofre 2d4 pontos de dano de Morte no início de seus turnos pelas próximas duas rodadas.
 
-### [Repulsora](#lista-de-maldicoes)
+#
+
+## [Repulsora](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
@@ -90,19 +108,25 @@ A arma gera uma aura similar a uma fumaça espiralada que desacelera ataques vin
 
 ## Maldições para armas — Sangue
 
-### [Lancinante](#lista-de-maldicoes)
+#
+
+## [Lancinante](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 A arma inflige ferimentos terríveis, causando +1d8 de dano de Sangue. Este dado é multiplicado em acertos críticos. Por exemplo, se a arma possuir crítico x3, em um acerto crítico o dano adicional de lancinante vira +3d8.
 
-### [Predadora](#lista-de-maldicoes)
+#
+
+## [Predadora](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
 A arma tem sede de sangue e persegue seus alvos, anulando penalidades por camuflagem e cobertura leves. Caso a arma seja de ataque à distância, seu alcance também aumenta em uma categoria. Além disso, a margem de ameaça da arma duplica. Por exemplo, um fuzil de caça predador tem margem de ameaça 17. Efeitos que duplicam a margem de ameaça são aplicados antes de quaisquer efeitos que a aumentem.
 
-### [Sanguinária](#lista-de-maldicoes)
+#
+
+## [Sanguinária](#lista-de-maldicoes)
 
 `OPRPG · pp. 145-146`
 
@@ -112,37 +136,49 @@ Os ferimentos causados pela arma se rasgam além da área acertada. Um ser ating
 
 Objetos variados, cada um com suas próprias regras. Exceto quando indicado o contrário, contam como itens de categoria II e ocupam 1 espaço. Para efeitos relacionados à sua quantidade de maldições (como pontos de vida e preço da maldição), contam como possuindo uma maldição.
 
-### [Coração Pulsante](#lista-de-itens-amaldicoados-especiais)
+#
+
+## [Coração Pulsante](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · p. 147`
 
 Um coração humano banhado em Sangue, pulsando como se ainda estivesse dentro de um corpo. Se estiver empunhando o coração pulsante e sofrer dano, você pode gastar uma reação para espremer o item e reduzir esse dano pela metade. Sempre que usa o coração, você deve fazer um teste de Fortitude (DT 15 + 5 por uso adicional no mesmo dia). Se falhar, o item é destruído. Como o coração continua pulsando incessantemente com Sangue, qualquer compartimento em que estiver deve ser drenado uma vez por dia, caso contrário o Sangue poderá escorrer e danificar outros objetos com os quais entrar em contato.
 
-### [Coroa de Espinhos](#lista-de-itens-amaldicoados-especiais)
+#
+
+## [Coroa de Espinhos](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · p. 147`
 
 Uma coroa, colar ou pulseira feita de um material que lembra os espinhos de uma roseira banhados em Sangue. Uma vez por rodada, você pode usar uma reação para transformar qualquer dano mental que fosse sofrer em dano de Sangue, mas não consegue mais recuperar sanidade por descanso enquanto estiver vestindo o item. É preciso vestir o item por uma semana para ativar seus efeitos.
 
-### [Frasco de Vitalidade](#lista-de-itens-amaldicoados-especiais)
+#
+
+## [Frasco de Vitalidade](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · p. 147`
 
 Este pequeno recipiente de vidro possui uma tampa de metal gravada com um selo de Sangue. Você pode gastar 1 minuto e sofrer até 20 pontos de dano para encher o frasco com seu próprio sangue. Enquanto estiver no recipiente, seu sangue se mantém fresco. Você pode gastar uma ação padrão para beber o conteúdo do frasco e recuperar a mesma quantidade de PV que armazenou nele, mas deve passar em um teste de Fortitude (DT 20) para não ficar enjoado por uma rodada.
 
-### [Pérola de Sangue](#lista-de-itens-amaldicoados-especiais)
+#
+
+## [Pérola de Sangue](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · p. 147`
 
 Uma esfera de aproximadamente 2cm de diâmetro, lisa e reluzente como uma pérola, mas de cor vermelho-vivo. Você pode gastar uma ação de movimento para forçar a pérola de Sangue contra a sua pele e absorvê-la, recebendo uma injeção de adrenalina que fornece +5 em testes de Agilidade, Força e Vigor e testes baseados nesses atributos até o final da cena. Ao final da cena, você precisa fazer um teste de Fortitude (DT 20). Se falhar, fica fatigado até o final do dia. Se falhar por 5 ou mais, sofre uma parada cardíaca e fica morrendo. Se morrer dessa forma, você se torna uma criatura de Sangue de VD similar ao seu NEX, à escolha do mestre.
 
-### [Punhos Enraivecidos](#lista-de-itens-amaldicoados-especiais)
+#
+
+## [Punhos Enraivecidos](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · p. 147`
 
 Um par de soqueiras feitas de um metal vermelho vivo e gravado com vários símbolos de Sangue. Seus ataques desarmados causam +1d8 pontos de dano de Sangue e seu dano se torna letal. Sempre que acerta um ataque desarmado, pode fazer outro ataque desarmado contra o mesmo alvo, pagando 2 PE por cada ataque já realizado no turno. Ou seja, pode fazer o primeiro ataque extra gastando 2 PE, um segundo ataque extra gastando mais 4 PE e assim por diante, até errar um ataque ou não ter mais pontos de esforço.
 
-### [Seringa de Transfiguração](#lista-de-itens-amaldicoados-especiais)
+#
+
+## [Seringa de Transfiguração](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · p. 147`
 

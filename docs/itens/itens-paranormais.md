@@ -15,7 +15,9 @@ A Ordem não se dedica apenas a combater o Outro Lado, mas também a compreendê
 | [Scanner de manifestação paranormal de (elemento)](#scanner-de-manifestacao-paranormal-de-elemento) | II | 1 |
 | [Crânio Dominador](#cranio-dominador) | III | 1 |
 
-### [Amarras de (elemento)](#lista-de-itens-paranormais)
+#
+
+## [Amarras de (elemento)](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
@@ -24,13 +26,17 @@ Cordas ou correntes feitas de um elemento paranormal específico. As amarras sã
 - Armadilha. Você gasta as amarras, uma ação completa e 2 PE para preparar uma armadilha de 3x3m. Uma criatura que atravesse o espaço pela primeira vez em seu turno precisa fazer um teste de de Reflexos (DT Int); se falhar, fica imóvel até o final da cena. Mesmo se passar, considera o espaço ocupado pela armadilha como terreno difícil.
 - Laçar. Você gasta uma ação padrão e 1 PE e escolhe uma criatura em alcance curto. Se falhar num teste de Vontade (DT Agi), a criatura fica paralisada até o início de seu próximo turno, quando pode repetir o teste. Manter a criatura enlaçada requer o gasto de 1 PE por rodada.
 
-### [Câmera de aura paranormal](#lista-de-itens-paranormais)
+#
+
+## [Câmera de aura paranormal](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
 Esta câmera amaldiçoada com Energia possui sigilos de Conhecimento para capturar auras paranormais. Tirar uma foto gasta uma ação padrão e 1 PE. As fotos são instantâneas e revelam a presença de auras paranormais em pessoas e objetos. As auras são da cor associada ao elemento.
 
-### [Componentes ritualísticos de (elemento)](#lista-de-itens-paranormais)
+#
+
+## [Componentes ritualísticos de (elemento)](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
@@ -40,25 +46,33 @@ Um conjunto de objetos utilizados em rituais de um elemento entre Sangue, Morte,
 - Sangue: órgãos, carne, sangue, animais vivos (para sacrifício), navalhas, agulhas, arame farpado, correntes, metal enferrujado, fluidos corporais…
 - Morte: ossos, dentes, cinzas, fios de cabelo, cristais pretos, relógios, galhos secos, folhas secas, plantas mortas, raízes, areia, poeira, Lodo… afetado por manifestações, assim como um lugar com a Membrana protegida por conter uma criatura poderosa vinda de outro lugar.
 
-### [Emissor de pulsos paranormais](#lista-de-itens-paranormais)
+#
+
+## [Emissor de pulsos paranormais](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
 Esta pequena caixa coberta de sigilos foi desenvolvida para servir como uma “isca” de criaturas paranormais. Ativar a caixa gasta uma ação completa e 1 PE. A caixa emite um pulso de um elemento definido pelo ativador, que atrai criaturas do mesmo elemento e afasta criaturas do elemento oposto. As criaturas afetadas têm direito a um teste de Vontade (DT Pre) para evitar o efeito.
 
-### [Escuta de ruídos paranormais](#lista-de-itens-paranormais)
+#
+
+## [Escuta de ruídos paranormais](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
 Este microfone funciona como um aparato espião, com a diferença que consegue captar ruídos paranormais. Ativar a escuta gasta uma ação completa e 2 PE e faz com que ela grave ruídos por até 24 horas. Ouvir a escuta fornece +5 em testes de Ocultismo para identificar criatura.
 
-### [Medidor de estabilidade da Membrana](#lista-de-itens-paranormais)
+#
+
+## [Medidor de estabilidade da Membrana](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
 Um dispositivo complexo, composto por diversos medidores — de temperatura, campo magnético, dilatação temporal… Um agente treinado em Ocultismo pode usar o medidor para avaliar o estado da Membrana em uma área (veja a página 97), o que indica a chance de uma entidade se manifestar nela. Um ambiente com valores racionais e constantes ao longo de algumas horas dificilmente originará uma criatura ou manifestação perigosa. Porém, se as leituras apresentarem dados inexplicáveis ou com grandes variações, o lugar poderá conter uma entidade. Apesar de ser um bom indicativo, o medidor não fornece respostas definitivas, já que um ambiente com a Membrana danificada ainda pode não ter sido Câmera de aura paranormal Emissor de Emissor de pulsos paranormais pulsos paranormais Medidor de estabilidade da membrana Escuta de ruídos paranormais
 
-### [Scanner de manifestação paranormal de (elemento)](#lista-de-itens-paranormais)
+#
+
+## [Scanner de manifestação paranormal de (elemento)](#lista-de-itens-paranormais)
 
 `OPRPG · p. 66`
 
@@ -66,7 +80,9 @@ Este item é composto por um dispositivo conectado a pequenos objetos amaldiçoa
 
 - Conhecimento: escrituras, papéis, livros, pergaminhos, instrumentos de escrita (lápis, caneta, tinta, giz etc.), pedras preciosas, ouro, cordas, tecido, cristais brancos, vidro, máscaras…
 
-### [Crânio Dominador](#lista-de-itens-paranormais)
+#
+
+## [Crânio Dominador](#lista-de-itens-paranormais)
 
 `AS 3 · p. 112`
 
