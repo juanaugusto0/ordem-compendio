@@ -52,3 +52,10 @@ push para a branch `main`.
 4. Envie as alteracoes para `main`; o endereco do site aparecera na execucao do
    workflow e em **Settings > Pages**.
 
+Site publicado: <https://juanaugusto0.github.io/ordem-compendio/>
+
+Se o passo `Deploy site` falhar com `Deployment failed, try again later` ou
+ficar parado em `syncing_files`, abra **Actions > Publish documentation** e use
+**Run workflow** para gerar uma execucao nova. Nao repita apenas o job falho:
+isso duplica o artefato `github-pages` e provoca outro erro.
+
