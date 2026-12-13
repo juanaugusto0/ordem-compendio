@@ -5,10 +5,15 @@ tipo.
 
 ## Regras gerais
 
+- Cada página de tipo começa com uma **lista clicável** de todos os itens, na
+  mesma ordem das seções, mostrando nome, categoria e espaços ocupados.
 - Cada página de tipo é dividida em subseções: `##` para o tipo do livro
-  (por exemplo, "Armas táticas — corpo a corpo, uma mão") e `###` para a
-  categoria de requisição (`Categoria 0`, `Categoria I`...).
-- Cada item é um título `####` com o nome exato da fonte.
+  (por exemplo, "Armas táticas — corpo a corpo") e `###` para a categoria de
+  requisição (`Categoria 0`, `Categoria I`...).
+- Cada item é um título `####` com o nome exato da fonte e um link de volta
+  para a lista.
+- Toda entrada tem tabela de dados, inclusive itens paranormais e amaldiçoados,
+  e a tabela sempre mostra os espaços ocupados.
 - A primeira linha do item é sempre a etiqueta de fonte:
   `` `FONTE · p. PÁGINA` ``, usando o ponto médio `·` entre obra e página.
 - Depois da etiqueta vem a **descrição transcrita do livro**, sem resumir, sem
@@ -81,7 +86,11 @@ acrescente:
 
 `AS 3 · p. 000`
 
-Descrição completa transcrita do livro, sem tabela e sem seção de regras.
+Descrição completa transcrita do livro.
+
+| Categoria | Espaços |
+|:--:|:--:|
+| III | 1 |
 ```
 
 ## Item amaldiçoado
@@ -95,6 +104,12 @@ Descrição completa transcrita do livro, sem tabela e sem seção de regras.
 
 Descrição completa transcrita do livro.
 
+| Aplica-se a | Custo de categoria |
+|:--|:--|
+| Armas | Primeira +II, seguintes +I |
+```
+
+```markdown
 ## Itens amaldiçoados especiais
 
 ### Nome do item
@@ -102,6 +117,10 @@ Descrição completa transcrita do livro.
 `OPRPG · p. 147`
 
 Descrição completa transcrita do livro.
+
+| Elemento | Categoria | Espaços |
+|:--:|:--:|:--:|
+| Sangue | II | 1 |
 ```
 
 ## Adicionar uma página de tipo
