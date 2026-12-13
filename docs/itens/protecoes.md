@@ -4,22 +4,29 @@ Valores de Defesa e espaços de cada proteção. As modificações de proteção
 
 ## Lista de proteções
 
-### Livro básico {#lista-protecoes-basico}
+### Proteção leve {#lista-protecao-leve}
 
-| Proteção | Categoria | Defesa | Espaços |
+| Item | Categoria | Defesa | Espaços |
 |:--|:--:|:--:|:--:|
 | [Proteção leve](#protecao-leve) | I | +5 | 2 |
-| [Proteção pesada](#protecao-pesada) | II | +10 | 5 |
-| [Escudo](#escudo) | I | +2 | 2 |
 
-### Proteções dos Arquivos Secretos {#lista-protecoes-arquivos-secretos}
+### Proteção pesada {#lista-protecao-pesada}
 
-| Proteção | Categoria | Defesa | Espaços |
+| Item | Categoria | Defesa | Espaços |
 |:--|:--:|:--:|:--:|
 | [Capacete Tático](#capacete-tatico) | II | — | 1 |
+| [Proteção pesada](#protecao-pesada) | II | +10 | 5 |
+
+### Escudo {#lista-escudo}
+
+| Item | Categoria | Defesa | Espaços |
+|:--|:--:|:--:|:--:|
+| [Escudo](#escudo) | I | +2 | 2 |
 | [Escudo Balístico LED](#escudo-balistico-led) | II | +2 | 2 |
 
-## [Proteção leve](#lista-de-protecoes)
+## Proteção leve
+
+#### [Proteção leve](#lista-de-protecoes)
 
 `OPRPG · p. 62`
 
@@ -27,21 +34,37 @@ Valores de Defesa e espaços de cada proteção. As modificações de proteção
 |:--:|:--:|
 | +5 | 2 |
 
-## [Proteção pesada](#lista-de-protecoes)
+## Proteção pesada
+
+#### [Capacete Tático](#lista-de-protecoes)
+
+`AS 9 · p. 43`
+
+| Defesa | Espaços |
+|:--:|:--:|
+| — | 1 |
+
+#### [Proteção pesada](#lista-de-protecoes)
 
 `OPRPG · p. 62`
-
-Equipamento usado por forças especiais da polícia e pelo exército. Consiste de capacete, ombreiras, joelheiras e caneleiras, além de um colete com várias camadas de kevlar. Fornece resistência a balístico, corte, impacto e perfuração 2. No entanto, por ser desconfortável e volumosa, impõe –5 em testes de perícias que sofrem penalidade de carga.
 
 | Defesa | Espaços |
 |:--:|:--:|
 | +10 | 5 |
 
-## [Escudo](#lista-de-protecoes)
+## Escudo
+
+#### [Escudo](#lista-de-protecoes)
 
 `OPRPG · p. 62`
 
-Um escudo medieval ou moderno, como aqueles usados por tropas de choque. Precisa ser empunhado em uma mão e fornece Defesa +2. Bônus na Defesa fornecido por um escudo acumula com o de uma proteção. Para efeitos de proficiência e penalidade por não proficiência, escudos contam como proteção pesada.
+| Defesa | Espaços |
+|:--:|:--:|
+| +2 | 2 |
+
+#### [Escudo Balístico LED](#lista-de-protecoes)
+
+`AS 9 · p. 46`
 
 | Defesa | Espaços |
 |:--:|:--:|

@@ -10,13 +10,13 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 
 | Item | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Bastão](#bastao) | 0 | 1d6/1d8 | x2 | — | I | 1 |
+| [Cajado](#cajado) | 0 | 1d6/1d6 | x2 | — | I | 2 |
 | [Faca](#faca) | 0 | 1d4 | 19 | Curto | C | 1 |
+| [Lança](#lanca) | 0 | 1d6 | x2 | Curto | P | 1 |
+| [Machete](#machete) | 0 | 1d6 | 19 | — | C | 1 |
 | [Martelo](#martelo) | 0 | 1d6 | x2 | — | I | 1 |
 | [Punhal](#punhal) | 0 | 1d4 | x3 | — | P | 1 |
-| [Bastão](#bastao) | 0 | 1d6/1d8 | x2 | — | I | 1 |
-| [Machete](#machete) | 0 | 1d6 | 19 | — | C | 1 |
-| [Lança](#lanca) | 0 | 1d6 | x2 | Curto | P | 1 |
-| [Cajado](#cajado) | 0 | 1d6/1d6 | x2 | — | I | 2 |
 
 ### Armas simples — à distância {#lista-armas-simples-a-distancia}
 
@@ -24,27 +24,37 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Arco](#arco) | 0 | 1d6 | x3 | Médio | P | 2 |
 | [Besta](#besta) | 0 | 1d8 | 19 | Médio | P | 2 |
+| [Estilingue](#estilingue) | 0 | 1d4 | x2 | Curto | I | 1 |
+| [Pregador pneumático](#pregador-pneumatico) | 0 | 1d4 | x4 | Curto | P | 1 |
+| [Fuzil de Caça](#fuzil-de-caca) | I | 2d8 | 19/x3 | Médio | B | 2 |
 | [Pistola](#pistola) | I | 1d12 | 18 | Curto | B | 1 |
 | [Revólver](#revolver) | I | 2d6 | 19/x3 | Curto | B | 1 |
-| [Fuzil de Caça](#fuzil-de-caca) | I | 2d8 | 19/x3 | Médio | B | 2 |
+| [Revólver compacto](#revolver-compacto) | I | 2d4 | 19/x3 | Curto | P | 1 |
 
 ### Armas táticas — corpo a corpo {#lista-armas-taticas-corpo-a-corpo}
 
 | Item | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Baioneta](#baioneta) | 0 | 1d4 | 19 | — | P | 1 |
+| [Corrente](#corrente) | 0 | 1d8 | x2 | — | I | 1 |
+| [Gancho de carne](#gancho-de-carne) | 0 | 1d4 | x4 | — | P | 1 |
 | [Machadinha](#machadinha) | 0 | 1d6 | x3 | Curto | C | 1 |
 | [Nunchaku](#nunchaku) | 0 | 1d8 | x2 | — | I | 1 |
-| [Corrente](#corrente) | 0 | 1d8 | x2 | — | I | 1 |
-| [Espada](#espada) | I | 1d8/1d10 | 19 | — | C | 1 |
-| [Florete](#florete) | I | 1d6 | 18 | — | C | 1 |
-| [Machado](#machado) | I | 1d8 | x3 | — | C | 1 |
-| [Maça](#maca) | I | 2d4 | x2 | — | I | 1 |
 | [Acha](#acha) | I | 1d12 | x3 | — | C | 2 |
+| [Bastão policial](#bastao-policial) | I | 1d6 | x2 | Curto | I | 1 |
+| [Espada](#espada) | I | 1d8/1d10 | 19 | — | C | 1 |
+| [Faca tática](#faca-tatica) | I | 1d6 | 19 | Curto | C | 1 |
+| [Florete](#florete) | I | 1d6 | 18 | — | C | 1 |
 | [Gadanho](#gadanho) | I | 2d4 | x4 | — | C | 2 |
+| [Garra do Harpia](#garra-do-harpia) | I | 2d8 | 19/x2 | Curto | C | 2 |
 | [Katana](#katana) | I | 1d10 | 19 | — | C | 2 |
+| [Machado](#machado) | I | 1d8 | x3 | — | C | 1 |
 | [Marreta](#marreta) | I | 3d4 | x2 | — | I | 2 |
+| [Maça](#maca) | I | 2d4 | x2 | — | I | 1 |
 | [Montante](#montante) | I | 2d6 | 19 | — | C | 2 |
 | [Motosserra](#motosserra) | I | 3d6 | x2 | — | C | 2 |
+| [Picareta](#picareta) | I | 1d6 | x4 | — | P | 1 |
+| [Machado Tático](#machado-tatico) | II | 1d8 | x3 | Curto | C | 1 |
 
 ### Armas táticas — à distância {#lista-armas-taticas-a-distancia}
 
@@ -52,10 +62,18 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Arco Composto](#arco-composto) | I | 1d10 | x3 | Médio | P | 2 |
 | [Balestra](#balestra) | I | 1d12 | 19 | Médio | P | 2 |
-| [Submetralhadora](#submetralhadora) | I | 2d6 | 19/x3 | Curto | B | 1 |
 | [Espingarda](#espingarda) | I | 4d6 | x3 | Curto | B | 2 |
+| [Espingarda Serrada](#espingarda-serrada) | I | 3d6 | x3 | Curto | B | 1 |
+| [Pistola pesada](#pistola-pesada) | I | 2d8 | 18 | Curto | B | 1 |
+| [Shuriken](#shuriken) | I | 1d4 | x2 | Curto | P | 0,5 |
+| [Submetralhadora](#submetralhadora) | I | 2d6 | 19/x3 | Curto | B | 1 |
+| [Espingarda de cano duplo](#espingarda-de-cano-duplo) | II | 4d6 | x3 | Curto | B | 2 |
 | [Fuzil de Assalto](#fuzil-de-assalto) | II | 2d10 | 19/x3 | Médio | B | 2 |
+| [Granadas Portátil](#granadas-portatil) | II | — | — | — | — | 1 |
+| [Lançador de Granadas](#lancador-de-granadas) | II | — | — | Longo | — | 2 |
+| [Pistola Taser](#pistola-taser) | II | 2d6 | x3 | Curto | E | 1 |
 | [Fuzil de Precisão](#fuzil-de-precisao) | III | 2d10 | 19/x3 | Longo | B | 2 |
+| [Marksman Rifle](#marksman-rifle) | III | 2d10 | 19/x3 | Médio | B | 3 |
 
 ### Armas pesadas — à distância {#lista-armas-pesadas-a-distancia}
 
@@ -64,51 +82,39 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | [Metralhadora](#metralhadora) | II | 2d12 | 19/x3 | Médio | B | 2 |
 | [Bazuca](#bazuca) | III | 10d8 | x2 | Médio | I | 2 |
 | [Lança-chamas](#lanca-chamas) | III | 6d6 | x2 | Curto | Fogo | 2 |
+| [Lança-nitrogênio](#lanca-nitrogenio) | III | 6d6 | x2 | Curto | Frio | 2 |
 
 ### Munições {#lista-municoes}
 
-| Item | Categoria | Espaços |
-|:--|:--:|:--:|
-| [Balas curtas](#balas-curtas) | 0 | 1 |
-| [Flechas](#flechas) | 0 | 1 |
-| [Balas longas](#balas-longas) | I | 1 |
-| [Cartuchos](#cartuchos) | I | 1 |
-| [Combustível](#combustivel) | I | 1 |
-| [Foguete](#foguete) | I | 1 |
-| [Dardos condutores](#dardos-condutores) | I | 1 |
-
-### Armas dos Arquivos Secretos {#lista-armas-dos-arquivos-secretos}
-
 | Item | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|
-| [Garra do Harpia](#garra-do-harpia) | I | 2d8 | 19/x2 | Curto | C | 2 |
-| [Espingarda Serrada](#espingarda-serrada) | I | 3d6 | x3 | Curto | B | 1 |
-| [Granadas Portátil](#granadas-portatil) | II | — | — | — | — | 1 |
-| [Machado Tático](#machado-tatico) | II | 1d8 | x3 | Curto | C | 1 |
-| [Pistola Taser](#pistola-taser) | II | 2d6 | x3 | Curto | E | 1 |
-| [Lança-nitrogênio](#lanca-nitrogenio) | III | 6d6 | x2 | Curto | Frio | 2 |
-| [Marksman Rifle](#marksman-rifle) | III | 2d10 | 19/x3 | Médio | B | 3 |
-| [Lançador de Granadas](#lancador-de-granadas) | II | — | — | Longo | — | 2 |
-
-### Armas de Sobrevivendo ao Horror {#lista-armas-sah}
-
-| Item | Categoria | Dano | Crítico | Alcance | Tipo | Espaços |
-|:--|:--:|:--:|:--:|:--:|:--:|:--:|
-| [Baioneta](#baioneta) | 0 | 1d4 | 19 | — | P | 1 |
-| [Estilingue](#estilingue) | 0 | 1d4 | x2 | Curto | I | 1 |
-| [Gancho de carne](#gancho-de-carne) | 0 | 1d4 | x4 | — | P | 1 |
-| [Picareta](#picareta) | 0 | 1d6 | x4 | — | P | 1 |
-| [Pregador pneumático](#pregador-pneumatico) | 0 | 1d4 | x4 | Curto | P | 1 |
-| [Bastão policial](#bastao-policial) | I | 1d6 | x2 | Curto | I | 1 |
-| [Faca tática](#faca-tatica) | I | 1d6 | 19 | Curto | C | 1 |
-| [Pistola pesada](#pistola-pesada) | I | 2d8 | 18 | Curto | B | 1 |
-| [Revólver compacto](#revolver-compacto) | I | 2d4 | 19/x3 | Curto | P | 1 |
-| [Shuriken](#shuriken) | I | 1d4 | x2 | Curto | P | 0,5 |
-| [Espingarda de cano duplo](#espingarda-de-cano-duplo) | II | 4d6 | x3 | Curto | B | 2 |
+| [Balas curtas](#balas-curtas) | 0 | — | — | — | — | 1 |
+| [Flechas](#flechas) | 0 | — | — | — | — | 1 |
+| [Balas longas](#balas-longas) | I | — | — | — | — | 1 |
+| [Cartuchos](#cartuchos) | I | — | — | — | — | 1 |
+| [Combustível](#combustivel) | I | — | — | — | — | 1 |
+| [Dardos condutores](#dardos-condutores) | I | — | — | — | — | 1 |
+| [Foguete](#foguete) | I | — | — | — | — | 1 |
 
 ## Armas simples — corpo a corpo
 
 ### Categoria 0
+
+#### [Bastão](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6/1d8 | x2 | — | I | 1 |
+
+#### [Cajado](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6/1d6 | x2 | — | I | 2 |
 
 #### [Faca](#lista-de-armas)
 
@@ -117,6 +123,22 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 1d4 | 19 | Curto | C | 1 |
+
+#### [Lança](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6 | x2 | Curto | P | 1 |
+
+#### [Machete](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6 | 19 | — | C | 1 |
 
 #### [Martelo](#lista-de-armas)
 
@@ -133,38 +155,6 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 1d4 | x3 | — | P | 1 |
-
-#### [Bastão](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6/1d8 | x2 | — | I | 1 |
-
-#### [Machete](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6 | 19 | — | C | 1 |
-
-#### [Lança](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6 | x2 | Curto | P | 1 |
-
-#### [Cajado](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6/1d6 | x2 | — | I | 2 |
 
 ## Armas simples — à distância
 
@@ -186,7 +176,31 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 1d8 | 19 | Médio | P | 2 |
 
+#### [Estilingue](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d4 | x2 | Curto | I | 1 |
+
+#### [Pregador pneumático](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d4 | x4 | Curto | P | 1 |
+
 ### Categoria I
+
+#### [Fuzil de Caça](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d8 | 19/x3 | Médio | B | 2 |
 
 #### [Pistola](#lista-de-armas)
 
@@ -204,17 +218,41 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 2d6 | 19/x3 | Curto | B | 1 |
 
-#### [Fuzil de Caça](#lista-de-armas)
+#### [Revólver compacto](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d4 | 19/x3 | Curto | P | 1 |
+
+## Armas táticas — corpo a corpo
+
+### Categoria 0
+
+#### [Baioneta](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d4 | 19 | — | P | 1 |
+
+#### [Corrente](#lista-de-armas)
 
 `OPRPG · p. 58`
 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
-| 2d8 | 19/x3 | Médio | B | 2 |
+| 1d8 | x2 | — | I | 1 |
 
-## Armas táticas — corpo a corpo
+#### [Gancho de carne](#lista-de-armas)
 
-### Categoria 0
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d4 | x4 | — | P | 1 |
 
 #### [Machadinha](#lista-de-armas)
 
@@ -232,47 +270,7 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 1d8 | x2 | — | I | 1 |
 
-#### [Corrente](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d8 | x2 | — | I | 1 |
-
 ### Categoria I
-
-#### [Espada](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d8/1d10 | 19 | — | C | 1 |
-
-#### [Florete](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6 | 18 | — | C | 1 |
-
-#### [Machado](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d8 | x3 | — | C | 1 |
-
-#### [Maça](#lista-de-armas)
-
-`OPRPG · p. 58`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d4 | x2 | — | I | 1 |
 
 #### [Acha](#lista-de-armas)
 
@@ -282,6 +280,38 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 1d12 | x3 | — | C | 2 |
 
+#### [Bastão policial](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6 | x2 | Curto | I | 1 |
+
+#### [Espada](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d8/1d10 | 19 | — | C | 1 |
+
+#### [Faca tática](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6 | 19 | Curto | C | 1 |
+
+#### [Florete](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6 | 18 | — | C | 1 |
+
 #### [Gadanho](#lista-de-armas)
 
 `OPRPG · p. 58`
@@ -289,6 +319,14 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 2d4 | x4 | — | C | 2 |
+
+#### [Garra do Harpia](#lista-de-armas)
+
+`AS 3 · p. 112`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d8 | 19/x2 | Curto | C | 2 |
 
 #### [Katana](#lista-de-armas)
 
@@ -298,6 +336,14 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 1d10 | 19 | — | C | 2 |
 
+#### [Machado](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d8 | x3 | — | C | 1 |
+
 #### [Marreta](#lista-de-armas)
 
 `OPRPG · p. 58`
@@ -305,6 +351,14 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 3d4 | x2 | — | I | 2 |
+
+#### [Maça](#lista-de-armas)
+
+`OPRPG · p. 58`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d4 | x2 | — | I | 1 |
 
 #### [Montante](#lista-de-armas)
 
@@ -321,6 +375,24 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 3d6 | x2 | — | C | 2 |
+
+#### [Picareta](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d6 | x4 | — | P | 1 |
+
+### Categoria II
+
+#### [Machado Tático](#lista-de-armas)
+
+`AS 9 · p. 47`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d8 | x3 | Curto | C | 1 |
 
 ## Armas táticas — à distância
 
@@ -342,14 +414,6 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 1d12 | 19 | Médio | P | 2 |
 
-#### [Submetralhadora](#lista-de-armas)
-
-`OPRPG · p. 59`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d6 | 19/x3 | Curto | B | 1 |
-
 #### [Espingarda](#lista-de-armas)
 
 `OPRPG · p. 58`
@@ -358,7 +422,47 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|:--:|:--:|:--:|:--:|
 | 4d6 | x3 | Curto | B | 2 |
 
+#### [Espingarda Serrada](#lista-de-armas)
+
+`AS 9 · p. 46`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 3d6 | x3 | Curto | B | 1 |
+
+#### [Pistola pesada](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d8 | 18 | Curto | B | 1 |
+
+#### [Shuriken](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 1d4 | x2 | Curto | P | 0,5 |
+
+#### [Submetralhadora](#lista-de-armas)
+
+`OPRPG · p. 59`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d6 | 19/x3 | Curto | B | 1 |
+
 ### Categoria II
+
+#### [Espingarda de cano duplo](#lista-de-armas)
+
+`SaH · p. 38`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 4d6 | x3 | Curto | B | 2 |
 
 #### [Fuzil de Assalto](#lista-de-armas)
 
@@ -367,6 +471,30 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 2d10 | 19/x3 | Médio | B | 2 |
+
+#### [Granadas Portátil](#lista-de-armas)
+
+`AS 9 · p. 47`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| — | — | — | — | 1 |
+
+#### [Lançador de Granadas](#lista-de-armas)
+
+`AS 4 · p. 71`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| — | — | Longo | — | 2 |
+
+#### [Pistola Taser](#lista-de-armas)
+
+`AS 9 · p. 48`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d6 | x3 | Curto | E | 1 |
 
 ### Categoria III
 
@@ -377,6 +505,14 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 2d10 | 19/x3 | Longo | B | 2 |
+
+#### [Marksman Rifle](#lista-de-armas)
+
+`AS 9 · p. 43`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 2d10 | 19/x3 | Médio | B | 3 |
 
 ## Armas pesadas — à distância
 
@@ -407,6 +543,14 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 6d6 | x2 | Curto | Fogo | 2 |
+
+#### [Lança-nitrogênio](#lista-de-armas)
+
+`AS 6 · p. 73`
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 6d6 | x2 | Curto | Frio | 2 |
 
 ## Munições
 
@@ -454,17 +598,17 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 |:--:|
 | 1 |
 
-#### [Foguete](#lista-de-armas)
+#### [Dardos condutores](#lista-de-armas)
 
-`OPRPG · p. 59`
+`AS 9 · p. 48`
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Dardos condutores](#lista-de-armas)
+#### [Foguete](#lista-de-armas)
 
-`AS 9 · p. 48`
+`OPRPG · p. 59`
 
 | Espaços |
 |:--:|
@@ -533,171 +677,3 @@ Ao escolher seu equipamento no início de uma missão, você pode requisitar arm
 #### [Dum Dum](#modificacoes-de-armas)
 
 #### [Explosiva](#modificacoes-de-armas)
-
-## Armas dos Arquivos Secretos
-
-### Categoria I
-
-#### [Garra do Harpia](#lista-de-armas)
-
-`AS 3 · p. 112`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d8 | 19/x2 | Curto | C | 2 |
-
-#### [Espingarda Serrada](#lista-de-armas)
-
-`AS 9 · p. 46`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 3d6 | x3 | Curto | B | 1 |
-
-### Categoria II
-
-#### [Granadas Portátil](#lista-de-armas)
-
-`AS 9 · p. 47`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | — | — | 1 |
-
-#### [Machado Tático](#lista-de-armas)
-
-`AS 9 · p. 47`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d8 | x3 | Curto | C | 1 |
-
-#### [Pistola Taser](#lista-de-armas)
-
-`AS 9 · p. 48`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d6 | x3 | Curto | E | 1 |
-
-### Categoria III
-
-#### [Lança-nitrogênio](#lista-de-armas)
-
-`AS 6 · p. 73`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 6d6 | x2 | Curto | Frio | 2 |
-
-#### [Marksman Rifle](#lista-de-armas)
-
-`AS 9 · p. 43`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d10 | 19/x3 | Médio | B | 3 |
-
-#### [Lançador de Granadas](#lista-de-armas)
-
-`AS 4 · p. 71`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| — | — | Longo | — | 2 |
-
-## Armas de Sobrevivendo ao Horror
-
-### Categoria 0
-
-#### [Baioneta](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d4 | 19 | — | P | 1 |
-
-#### [Estilingue](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d4 | x2 | Curto | I | 1 |
-
-#### [Gancho de carne](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d4 | x4 | — | P | 1 |
-
-#### [Picareta](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6 | x4 | — | P | 1 |
-
-#### [Pregador pneumático](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d4 | x4 | Curto | P | 1 |
-
-### Categoria I
-
-#### [Bastão policial](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6 | x2 | Curto | I | 1 |
-
-#### [Faca tática](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d6 | 19 | Curto | C | 1 |
-
-#### [Pistola pesada](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d8 | 18 | Curto | B | 1 |
-
-#### [Revólver compacto](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 2d4 | 19/x3 | Curto | P | 1 |
-
-#### [Shuriken](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 1d4 | x2 | Curto | P | 0,5 |
-
-### Categoria II
-
-#### [Espingarda de cano duplo](#lista-de-armas)
-
-`SaH · p. 38`
-
-| Dano | Crítico | Alcance | Tipo | Espaços |
-|:--:|:--:|:--:|:--:|:--:|
-| 4d6 | x3 | Curto | B | 2 |

@@ -1,9 +1,8 @@
 ﻿name: Publish documentation
 
+# Publicacao no GitHub Pages pausada: o site fica publico e o compendio deve ir
+# para o Cloudflare com autenticacao. Rode manualmente quando precisar.
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
