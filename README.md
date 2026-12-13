@@ -80,12 +80,19 @@ Primeira publicacao, uma vez so:
 Site publicado: <https://ordem-compendio.jg14253.workers.dev> (pede senha; sem o
 secret `SENHA` definido, ninguem entra).
 
-Para publicar pelo GitHub, cadastre em **Settings > Secrets and variables >
-Actions** os secrets `CLOUDFLARE_API_TOKEN` (token com permissao **Account >
-Workers Scripts > Edit**) e `CLOUDFLARE_ACCOUNT_ID` (o desta conta e
-`3eddf88584aa46493def4ed5c066a90e`). Depois disso, troque o gatilho do workflow
-de `workflow_dispatch` para `push` na branch `main`. Enquanto os secrets nao
-existirem, publique com `npx wrangler deploy`.
+Para publicar pelo GitHub (opcional):
+
+1. Crie um token de API em **Manage account > Account API tokens > Create
+   token** (atalho: <https://dash.cloudflare.com/?to=/:account/api-tokens>).
+   Escolha o template **Edit Cloudflare Workers** e limite o token a esta conta.
+   O valor do token so aparece uma vez, na tela de criacao.
+2. No GitHub, abra **Settings > Secrets and variables > Actions** e cadastre
+   `CLOUDFLARE_API_TOKEN` com esse token e `CLOUDFLARE_ACCOUNT_ID` com
+   `3eddf88584aa46493def4ed5c066a90e`.
+3. Troque o gatilho do workflow de `workflow_dispatch` para `push` na branch
+   `main`.
+
+Enquanto os secrets nao existirem, publique com `npx wrangler deploy`.
 
 Se algum dia a conta tiver um dominio no Cloudflare, da para trocar a senha do
 Worker pelo **Cloudflare Access** (login por PIN no e-mail, um acesso por
