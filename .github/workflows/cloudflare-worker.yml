@@ -1,9 +1,9 @@
 name: Deploy to Cloudflare Workers
 
 on:
-  push:
-    branches:
-      - main
+  # Publicacao automatica so depois de cadastrar CLOUDFLARE_API_TOKEN e
+  # CLOUDFLARE_ACCOUNT_ID nos secrets do repositorio. Ate la, publique na mao
+  # com `npx wrangler deploy`.
   workflow_dispatch:
 
 permissions:
