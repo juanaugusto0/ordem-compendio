@@ -75,12 +75,16 @@ Primeira publicacao, uma vez so:
    assinar o cookie. Trocar `SEGREDO` derruba todas as sessoes abertas.
 
 4. Publique: `npx wrangler deploy`. O endereco fica em
-   `https://ordem-compendio.<seu-subdominio>.workers.dev`.
+   `https://ordem-compendio.jg14253.workers.dev`.
+
+Site publicado: <https://ordem-compendio.jg14253.workers.dev> (pede senha; sem o
+secret `SENHA` definido, ninguem entra).
 
 Para publicar pelo GitHub, cadastre em **Settings > Secrets and variables >
 Actions** os secrets `CLOUDFLARE_API_TOKEN` (token com permissao **Account >
 Workers Scripts > Edit**) e `CLOUDFLARE_ACCOUNT_ID`. A partir dai, cada push na
-`main` publica sozinho.
+`main` publica sozinho. Enquanto esses secrets nao existirem, o workflow falha
+e a publicacao precisa ser feita na mao, com `npx wrangler deploy`.
 
 Se algum dia a conta tiver um dominio no Cloudflare, da para trocar a senha do
 Worker pelo **Cloudflare Access** (login por PIN no e-mail, um acesso por
