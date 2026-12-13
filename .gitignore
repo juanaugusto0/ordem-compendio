@@ -1,0 +1,16 @@
+# PDFs dos livros fonte ficam apenas na maquina local.
+*.pdf
+
+# MkDocs build output
+/site/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema / editor
+Thumbs.db
+desktop.ini
+.DS_Store

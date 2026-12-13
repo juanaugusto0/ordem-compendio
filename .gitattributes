@@ -1,0 +1,7 @@
+# PDFs nunca devem ser normalizados nem versionados
+*.pdf -text -diff
+
+# Imagens
+*.png binary
+*.jpg binary
+*.webp binary

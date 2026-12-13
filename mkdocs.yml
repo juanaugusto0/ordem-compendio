@@ -1,0 +1,23 @@
+site_name: Compendio da Mesa
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: pt
+  features:
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
