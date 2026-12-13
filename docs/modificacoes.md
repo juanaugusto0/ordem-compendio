@@ -5,6 +5,9 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-13 | SaH integrado: 11 armas (tabela 1.4) e 36 equipamentos gerais (tabela 1.5, incluindo medicamentos), mais 9 itens paranormais. |
+| 2026-12-13 | Arquivos Secretos completados com os blocos de item das edições 03, 04, 05, 06, 07 e 09: lançador de granadas, dardos condutores, drone de combate tático, aríete portátil, boroscópio articulado, câmera filmadora, aplicador de adrenalina, granada de gás lacrimogêneo, gaiola do corvo. |
+| 2026-12-13 | Corrigidos nomes de itens dos Arquivos Secretos ("Cajado da Cruz de Sangue", "Dourado", "Marksman Rifle"). |
 | 2026-12-13 | Itens reorganizados em subseções: tipo do livro e, dentro dele, categoria de requisição. |
 | 2026-12-13 | Armas, proteções, equipamento geral, itens paranormais e itens amaldiçoados passaram a usar a descrição transcrita do livro antes da tabela. |
 | 2026-12-13 | Removida a seção de regras de armas, proteções, itens paranormais e itens amaldiçoados. |

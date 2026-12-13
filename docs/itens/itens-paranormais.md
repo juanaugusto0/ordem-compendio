@@ -14,8 +14,26 @@ A Ordem não se dedica apenas a combater o Outro Lado, mas também a compreendê
 | [Medidor de estabilidade da Membrana](#medidor-de-estabilidade-da-membrana) | II | 1 |
 | [Scanner de manifestação paranormal de (elemento)](#scanner-de-manifestacao-paranormal-de-elemento) | II | 1 |
 | [Crânio Dominador](#cranio-dominador) | III | 1 |
+| [Carranca Caçadora](#carranca-cacadora) | I | 2 |
+| [Pé de Coelho](#pe-de-coelho) | I | 1 |
+| [Dourado](#dourado) | I | 1 |
+| [Gaiola do Corvo](#gaiola-do-corvo) | IV | 2 |
 
 #
+
+### Itens paranormais de Sobrevivendo ao Horror {#lista-paranormais-sah}
+
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Ampliador](#ampliador) | I | 0,5 |
+| [Perturbador](#perturbador) | I | 0,5 |
+| [Potencializador](#potencializador) | I | 0,5 |
+| [Prolongador](#prolongador) | I | 0,5 |
+| [Valete da Salvação](#valete-da-salvacao) | I | 0,5 |
+| [Ligação Direta Infernal](#ligacao-direta-infernal) | II | 1 |
+| [Medidor de Condição Vertebral](#medidor-de-condicao-vertebral) | II | 1 |
+| [Pendrive selado](#pendrive-selado) | II | 0,5 |
+| [Pé de Morto](#pe-de-morto) | II | 1 |
 
 ## [Amarras de (elemento)](#lista-de-itens-paranormais)
 
@@ -87,3 +105,111 @@ Este item é composto por um dispositivo conectado a pequenos objetos amaldiçoa
 `AS 3 · p. 112`
 
 O crânio nefasto de quem outrora conheceu a submissão, agora tomado pela podridão e pelas correntes que o aprisionavam em vida, transbordando o desejo de retribuir cada gota de sofrimento. Se estiver empunhando este item, você pode gastar uma ação padrão e 2 PE para invocar correntes que envolvem até dois alvos em alcance curto. Eles ficam paralisados (Reflexos DT Pre evita). A única forma de se libertar é com o rompimento da corrente (Defesa 10, RD 10, 20 PV). O crânio não pode ser usado novamente por 24 horas e quando voltar a ser útil, as correntes já existentes desaparecem.
+
+## Itens paranormais dos Arquivos Secretos
+
+#### [Carranca Caçadora](#lista-de-itens-paranormais)
+
+`AS 7 · p. 78`
+
+#### [Pé de Coelho](#lista-de-itens-paranormais)
+
+`AS 7 · p. 79`
+
+#### [Dourado](#lista-de-itens-paranormais)
+
+`AS 7 · p. 79`
+
+#### [Crânio Dominador](#lista-de-itens-paranormais)
+
+`AS 3 · p. 113`
+
+## Itens paranormais de Sobrevivendo ao Horror
+
+### Categoria I
+
+#### [Ampliador](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Perturbador](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Potencializador](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Prolongador](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Valete da Salvação](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+### Categoria II
+
+#### [Ligação Direta Infernal](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Medidor de Condição Vertebral](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Pendrive selado](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Pé de Morto](#lista-de-itens-paranormais)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+## Outros itens paranormais dos Arquivos Secretos
+
+### Categoria IV
+
+#### [Gaiola do Corvo](#gaiola-do-corvo)
+
+`AS 3 · p. 113`
+
+| Espaços |
+|:--:|
+| 2 |

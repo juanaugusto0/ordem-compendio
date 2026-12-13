@@ -1,20 +1,27 @@
 # Proteções
 
-As proteções do livro básico, com a descrição original e os valores de Defesa e espaços. As modificações de proteção ficam no fim da página.
+Valores de Defesa e espaços de cada proteção. As modificações de proteção ficam no fim da página.
 
 ## Lista de proteções
 
-| Proteção | Categoria | Espaços |
-|:--|:--:|:--:|
-| [Proteção leve](#protecao-leve) | I | 2 |
-| [Proteção pesada](#protecao-pesada) | II | 5 |
-| [Escudo](#escudo) | I | 2 |
+### Livro básico {#lista-protecoes-basico}
+
+| Proteção | Categoria | Defesa | Espaços |
+|:--|:--:|:--:|:--:|
+| [Proteção leve](#protecao-leve) | I | +5 | 2 |
+| [Proteção pesada](#protecao-pesada) | II | +10 | 5 |
+| [Escudo](#escudo) | I | +2 | 2 |
+
+### Proteções dos Arquivos Secretos {#lista-protecoes-arquivos-secretos}
+
+| Proteção | Categoria | Defesa | Espaços |
+|:--|:--:|:--:|:--:|
+| [Capacete Tático](#capacete-tatico) | II | — | 1 |
+| [Escudo Balístico LED](#escudo-balistico-led) | II | +2 | 2 |
 
 ## [Proteção leve](#lista-de-protecoes)
 
 `OPRPG · p. 62`
-
-Jaqueta de couro pesada ou um colete de kevlar. Essa proteção é tipicamente usada por seguranças e policiais.
 
 | Defesa | Espaços |
 |:--:|:--:|
@@ -53,16 +60,36 @@ Assim como armas, proteções podem ser modificadas. Cada modificação aumenta 
 
 ### [Antibombas](#modificacoes-de-protecoes)
 
-Quimicamente tratada para resistir ao calor e revestida de preenchimentos para amortecer estilhaços. Acompanha um capacete com viseira para proteger da luz e barulho de explosões. Fornece +5 em testes de resistência contra efeitos de área. Só pode ser aplicada em proteções pesadas.
++5 em testes de resistência contra efeitos de área.
 
 ### [Blindada](#modificacoes-de-protecoes)
 
-Reforçada com placas de aço e cerâmica costuradas dentro das camadas de kevlar. Aumenta a resistência a dano para 5 e o espaço ocupado em +1. Só pode ser aplicada em proteções pesadas. Discreta. Colete compacto feito com kevlar denso para reduzir o volume. Reduz o número de espaços ocupados em 1, fornece +5 em testes de Crime para ser ocultada e permite que você faça esse teste mesmo que não seja treinado na perícia. Só pode ser aplicada em proteções leves.
+Aumenta RD para 5 e o espaço em +1.
 
 ### [Discreta](#modificacoes-de-protecoes)
 
-Colete compacto feito com kevlar denso para reduzir o volume. Reduz o número de espaços ocupados em 1, fornece +5 em testes de Crime para ser ocultada e permite que você faça esse teste mesmo que não seja treinado na perícia. Só pode ser aplicada em proteções leves.
++5 em testes de ocultar e reduz o espaço em –1.
 
 ### [Reforçada](#modificacoes-de-protecoes)
 
-Aumenta a Defesa fornecida em +2 e o espaço ocupado em +1. Uma proteção não pode ser reforçada e discreta ao mesmo tempo.
+Aumenta a Defesa em +2 e o espaço em +1.
+
+## Proteções dos Arquivos Secretos
+
+### Categoria II
+
+#### [Capacete Tático](#lista-de-protecoes)
+
+`AS 9 · p. 43`
+
+| Defesa | Espaços |
+|:--:|:--:|
+| — | 1 |
+
+#### [Escudo Balístico LED](#lista-de-protecoes)
+
+`AS 9 · p. 46`
+
+| Defesa | Espaços |
+|:--:|:--:|
+| +2 | 2 |

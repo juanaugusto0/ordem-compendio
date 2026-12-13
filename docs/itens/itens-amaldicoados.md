@@ -29,18 +29,26 @@ Maldições aplicáveis a armas, proteções e acessórios, e itens amaldiçoado
 | [Pérola de Sangue](#perola-de-sangue) | Sangue | II | 1 |
 | [Punhos Enraivecidos](#punhos-enraivecidos) | Sangue | II | 1 |
 | [Seringa de Transfiguração](#seringa-de-transfiguracao) | Sangue | II | 1 |
+| [Camiseta Psikolera](#camiseta-psikolera) | Sangue | II | 1 |
+| [Dupla Obsessiva](#dupla-obsessiva) | Sangue | III | 2 |
+| [Granada Ctrl+C Ctrl+V](#granada-ctrlc-ctrlv) | Energia | II | 1 |
+| [Faixas da Vidência](#faixas-da-videncia) | Morte | III | 1 |
+| [Joias da Mente](#joias-da-mente) | Conhecimento | III | 1 |
+| [Larva da Fúria](#larva-da-furia) | Sangue | II | 1 |
+| [Skate Caótico](#skate-caotico) | Energia | II | 2 |
+| [Tênis Lépidos](#tenis-lepidos) | Energia | III | 1 |
+| [Cajado da Cruz de Sangue](#cajado-da-cruz-de-sangue) | Sangue | III | 2 |
+| [Terço Maculado](#terco-maculado) | Sangue | II | 1 |
 
 ## Maldições para armas — Conhecimento
 
-### [Antielemento](#lista-de-maldicoes)
+### [Antielemento](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
-A arma é letal contra criaturas de um elemento. Quando ataca uma criatura desse elemento, você pode gastar 2 PE. Se fizer isso e acertar o ataque, causa +4d8 pontos de dano. Para determinar o elemento aleatoriamente, role 1d4: 1) Conhecimento; 2) Energia; 3) Morte; 4) Sangue.
-
 #
 
-## [Ritualística](#lista-de-maldicoes)
+## [Ritualística](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -48,7 +56,7 @@ Você pode armazenar na arma um ritual que tenha como alvo um ser ou que afete u
 
 #
 
-## [Senciente](#lista-de-maldicoes)
+## [Senciente](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -58,7 +66,7 @@ Você pode gastar uma ação de movimento e 2 PE para imbuir a arma com uma fagu
 
 #
 
-## [Empuxo](#lista-de-maldicoes)
+## [Empuxo](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -66,7 +74,7 @@ Com a capacidade de gerar uma descarga momentânea de Energia, a arma ganha a ca
 
 #
 
-## [Energética](#lista-de-maldicoes)
+## [Energética](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -74,7 +82,7 @@ Você pode gastar 2 PE por ataque para transformar a arma (exceto seu cabo ou em
 
 #
 
-## [Vibrante](#lista-de-maldicoes)
+## [Vibrante](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -84,7 +92,7 @@ A arma vibra constantemente com um fluxo de Energia. Você recebe a habilidade A
 
 #
 
-## [Consumidora](#lista-de-maldicoes)
+## [Consumidora](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -92,7 +100,7 @@ A arma drena a entropia de seres, deixando alvos atingidos lentos até o final d
 
 #
 
-## [Erosiva](#lista-de-maldicoes)
+## [Erosiva](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -100,7 +108,7 @@ A arma acelera o envelhecimento dos alvos, causando +1d8 pontos de dano de Morte
 
 #
 
-## [Repulsora](#lista-de-maldicoes)
+## [Repulsora](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -110,7 +118,7 @@ A arma gera uma aura similar a uma fumaça espiralada que desacelera ataques vin
 
 #
 
-## [Lancinante](#lista-de-maldicoes)
+## [Lancinante](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -118,7 +126,7 @@ A arma inflige ferimentos terríveis, causando +1d8 de dano de Sangue. Este dado
 
 #
 
-## [Predadora](#lista-de-maldicoes)
+## [Predadora](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -126,7 +134,7 @@ A arma tem sede de sangue e persegue seus alvos, anulando penalidades por camufl
 
 #
 
-## [Sanguinária](#lista-de-maldicoes)
+## [Sanguinária](#lista-de-itens-amaldicoados-especiais)
 
 `OPRPG · pp. 145-146`
 
@@ -183,3 +191,51 @@ Um par de soqueiras feitas de um metal vermelho vivo e gravado com vários símb
 `OPRPG · p. 147`
 
 Esta seringa é feita de um material estranho e de aparência orgânica, cheio de veias pulsantes. Você pode gastar uma ação padrão para sugar o sangue de um alvo adjacente e encher a seringa (se o alvo não for voluntário, você precisa acertá-lo com um ataque corpo a corpo). Se houver sangue na seringa, você pode gastar uma ação padrão para injetá-lo em qualquer outra pessoa adjacente, que terá sua aparência transfigurada para a do dono do sangue, como se estivesse sob efeito do ritual Distorcer Aparência, com duração aumentada para um dia. Quando o efeito acabar, o alvo deve rolar 1d6. Em um resultado 1, o processo de voltar à sua aparência é especialmente traumático, danificando seus músculos e órgãos e fazendo com que perca 1 PV permanentemente.
+
+## Itens amaldiçoados dos Arquivos Secretos — Conhecimento
+
+### [Joias da Mente](#lista-de-itens-amaldicoados-especiais)
+
+`AS 5 · p. 60`
+
+## Itens amaldiçoados dos Arquivos Secretos — Energia
+
+### [Granada Ctrl+C Ctrl+V](#lista-de-itens-amaldicoados-especiais)
+
+`AS 4 · p. 70`
+
+### [Skate Caótico](#lista-de-itens-amaldicoados-especiais)
+
+`AS 5 · p. 61`
+
+### [Tênis Lépidos](#lista-de-itens-amaldicoados-especiais)
+
+`AS 5 · p. 61`
+
+## Itens amaldiçoados dos Arquivos Secretos — Morte
+
+### [Faixas da Vidência](#lista-de-itens-amaldicoados-especiais)
+
+`AS 5 · p. 60`
+
+## Itens amaldiçoados dos Arquivos Secretos — Sangue
+
+### [Camiseta Psikolera](#lista-de-itens-amaldicoados-especiais)
+
+`AS 3 · p. 114`
+
+### [Dupla Obsessiva](#lista-de-itens-amaldicoados-especiais)
+
+`AS 3 · p. 114`
+
+### [Larva da Fúria](#lista-de-itens-amaldicoados-especiais)
+
+`AS 5 · p. 61`
+
+### [Cajado da Cruz de Sangue](#lista-de-itens-amaldicoados-especiais)
+
+`AS 7 · p. 78`
+
+### [Terço Maculado](#lista-de-itens-amaldicoados-especiais)
+
+`AS 7 · p. 79`

@@ -11,11 +11,13 @@ theme:
     - search.highlight
     - search.suggest
 
-extra_css:
-  - stylesheets/acesso.css
-
-extra_javascript:
-  - javascripts/acesso.js
+# Trava de acesso desligada durante os testes. Reative estes blocos quando o
+# site estiver atrás do Cloudflare Access.
+# extra_css:
+#   - stylesheets/acesso.css
+#
+# extra_javascript:
+#   - javascripts/acesso.js
 
 plugins:
   - search:

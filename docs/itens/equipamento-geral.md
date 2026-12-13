@@ -8,53 +8,114 @@ Acessórios, explosivos e itens operacionais da Ordem, agrupados por tipo e por 
 
 | Item | Categoria | Espaços |
 |:--|:--:|:--:|
-| [Kit de perícia](#kit-de-pericia) | 0 | 1 |
-| [Utensílio](#utensilio) | I | 1 |
-| [Vestimenta](#vestimenta) | I | 1 |
+| [Kit de perícia](#kit-de-pericia) | — | 1 |
+| [Utensílio](#utensilio) | — | 1 |
+| [Vestimenta](#vestimenta) | — | 1 |
 
 ### Explosivos {#lista-explosivos}
 
 | Item | Categoria | Espaços |
 |:--|:--:|:--:|
-| [Granada de atordoamento](#granada-de-atordoamento) | 0 | 1 |
-| [Granada de fumaça](#granada-de-fumaca) | 0 | 1 |
-| [Granada de fragmentação](#granada-de-fragmentacao) | I | 1 |
-| [Granada incendiária](#granada-incendiaria) | I | 1 |
-| [Mina antipessoal](#mina-antipessoal) | I | 1 |
+| [Granada de atordoamento](#granada-de-atordoamento) | — | 1 |
+| [Granada de fumaça](#granada-de-fumaca) | — | 1 |
+| [Granada de fragmentação](#granada-de-fragmentacao) | — | 1 |
+| [Granada incendiária](#granada-incendiaria) | — | 1 |
+| [Mina antipessoal](#mina-antipessoal) | — | 1 |
 
 ### Itens operacionais {#lista-itens-operacionais}
 
 | Item | Categoria | Espaços |
 |:--|:--:|:--:|
-| [Algemas](#algemas) | 0 | 1 |
-| [Arpéu](#arpeu) | 0 | 1 |
-| [Binóculos](#binoculos) | 0 | 1 |
-| [Corda](#corda) | 0 | 1 |
-| [Equipamento de sobrevivência](#equipamento-de-sobrevivencia) | 0 | 2 |
-| [Máscara de gás](#mascara-de-gas) | 0 | 1 |
-| [Pé de cabra](#pe-de-cabra) | 0 | 1 |
-| [Pistola sinalizadora](#pistola-sinalizadora) | 0 | 1 |
-| [Soqueira](#soqueira) | 0 | 1 |
-| [Bandoleira](#bandoleira) | I | 1 |
-| [Bloqueador de sinal](#bloqueador-de-sinal) | I | 1 |
-| [Cicatrizante](#cicatrizante) | I | 1 |
-| [Lanterna tática](#lanterna-tatica) | I | 1 |
-| [Mochila militar](#mochila-militar) | I | * |
-| [Óculos de visão térmica](#oculos-de-visao-termica) | I | 1 |
-| [Pistola de dardos](#pistola-de-dardos) | I | 1 |
-| [Spray de pimenta](#spray-de-pimenta) | I | 1 |
-| [Taser](#taser) | I | 1 |
-| [Traje hazmat](#traje-hazmat) | I | 2 |
+| [Algemas](#algemas) | — | 1 |
+| [Arpéu](#arpeu) | — | 1 |
+| [Binóculos](#binoculos) | — | 1 |
+| [Corda](#corda) | — | 1 |
+| [Equipamento de sobrevivência](#equipamento-de-sobrevivencia) | — | 2 |
+| [Máscara de gás](#mascara-de-gas) | — | 1 |
+| [Pé de cabra](#pe-de-cabra) | — | 1 |
+| [Pistola sinalizadora](#pistola-sinalizadora) | — | 1 |
+| [Soqueira](#soqueira) | — | 1 |
+| [Bandoleira](#bandoleira) | — | 1 |
+| [Bloqueador de sinal](#bloqueador-de-sinal) | — | 1 |
+| [Cicatrizante](#cicatrizante) | — | 1 |
+| [Lanterna tática](#lanterna-tatica) | — | 1 |
+| [Mochila militar](#mochila-militar) | — | * |
+| [Óculos de visão térmica](#oculos-de-visao-termica) | — | 1 |
+| [Pistola de dardos](#pistola-de-dardos) | — | 1 |
+| [Spray de pimenta](#spray-de-pimenta) | — | 1 |
+| [Taser](#taser) | — | 1 |
+| [Traje hazmat](#traje-hazmat) | — | 2 |
+
+### Equipamentos dos Arquivos Secretos {#lista-equipamentos-dos-arquivos-secretos}
+
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Paçoca](#pacoca) | — | 0,5 |
+| [Bloody Mary Batizada](#bloody-mary-batizada) | — | 1 |
+
+### Acessórios de Sobrevivendo ao Horror {#lista-acessorios-sah}
+
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Amuleto sagrado](#amuleto-sagrado) | 0 | 1 |
+| [Celular](#celular) | 0 | 1 |
+| [Chave de fenda universal](#chave-de-fenda-universal) | 0 | 1 |
+| [Chaves](#chaves) | 0 | 1 |
+| [Notebook](#notebook) | 0 | 2 |
+| [Documentos falsos](#documentos-falsos) | I | 1 |
+| [Manual operacional](#manual-operacional) | I | 1 |
+
+### Explosivos de Sobrevivendo ao Horror {#lista-explosivos-sah}
+
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Galão vermelho](#galao-vermelho) | 0 | 2 |
+| [Dinamite](#dinamite) | I | 1 |
+| [Explosivo plástico](#explosivo-plastico) | I | 1 |
+| [Granada de gás sonífero](#granada-de-gas-sonifero) | I | 1 |
+| [Granada de PEM](#granada-de-pem) | I | 1 |
+
+### Itens Operacionais de Sobrevivendo ao Horror {#lista-itens-operacionais-sah}
+
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Alarme de movimento](#alarme-de-movimento) | 0 | 1 |
+| [Estrepes (saco)](#estrepes-saco) | 0 | 1 |
+| [Isqueiro](#isqueiro) | 0 | 0,5 |
+| [Pá](#pa) | 0 | 2 |
+| [Óculos escuros](#oculos-escuros) | 0 | 1 |
+| [Aplicador de medicamentos](#aplicador-de-medicamentos) | I | 1 |
+| [Braçadeira reforçada](#bracadeira-reforcada) | I | 1 |
+| [Coldre saque rápido](#coldre-saque-rapido) | I | 1 |
+| [Cão adestrado](#cao-adestrado) | I | 1 |
+| [Equipamento de escuta](#equipamento-de-escuta) | I | 1 |
+| [Faixa de pregos](#faixa-de-pregos) | I | 2 |
+| [Paraquedas](#paraquedas) | I | 2 |
+| [Traje de mergulho](#traje-de-mergulho) | I | 2 |
+| [Óculos de visão noturna](#oculos-de-visao-noturna) | I | 1 |
+| [Alimento energético](#alimento-energetico) | II | 1 |
+| [Traje espacial](#traje-espacial) | II | 5 |
+
+### Medicamentos de Sobrevivendo ao Horror {#lista-medicamentos-sah}
+
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Anti-inflamatório](#anti-inflamatorio) | I | 0,5 |
+| [Antibiótico](#antibiotico) | I | 0,5 |
+| [Antiemético](#antiemetico) | I | 0,5 |
+| [Antihistamínico](#antihistaminico) | I | 0,5 |
+| [Antitérmico](#antitermico) | I | 0,5 |
+| [Antídoto](#antidoto) | I | 0,5 |
+| [Broncodilatador](#broncodilatador) | I | 0,5 |
+| [Coagulante](#coagulante) | I | 0,5 |
 
 ## Acessórios
 
 ### Categoria 0
 
-#### [Kit de perícia](#lista-acessorios)
+#### [Kit de perícia](#lista-de-equipamento-geral)
 
 `OPRPG · p. 63`
-
-Um conjunto de ferramentas necessárias para algumas perícias ou usos de perícias. Sem o kit, você sofre –5 no teste. Existe um kit de perícia para cada perícia que exige este item.
 
 | Espaços |
 |:--:|
@@ -62,21 +123,17 @@ Um conjunto de ferramentas necessárias para algumas perícias ou usos de períc
 
 ### Categoria I
 
-#### [Utensílio](#lista-acessorios)
+#### [Utensílio](#lista-de-equipamento-geral)
 
 `OPRPG · p. 63`
-
-Um item comum que tenha uma utilidade específica, como um canivete, uma lupa, um smartphone ou um notebook. Um utensílio fornece +2 em uma perícia (exceto Luta e Pontaria). Por exemplo, um smartphone pode ser usado para acessar a internet e fornecer bônus em Ciências, enquanto um notebook pode ser preparado para invadir sistemas e fornecer bônus em Tecnologia. Você pode inventar itens menos realistas, como um “detector de mentiras portátil” que fornece +2 em Intuição, mas o mestre tem a palavra final se o utensílio é apropriado ou não. Utensílios sempre ocupam 1 espaço e precisam ser empunhados para que o bônus seja aplicado.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Vestimenta](#lista-acessorios)
+#### [Vestimenta](#lista-de-equipamento-geral)
 
 `OPRPG · p. 63`
-
-Uma peça de vestuário que fornece +2 em uma perícia (exceto Luta ou Pontaria). Por exemplo, um par de botas militares pode fornecer +2 em Atletismo, um terno ou vestido elegante pode fornecer +2 em Diplomacia e um manto com glifos pode fornecer +2 em Ocultismo. Assim como utensílios, o benefício de cada vestimenta deve ser aprovado pelo mestre. Você pode receber os bônus de no máximo duas vestimentas ao mesmo tempo. Vestir ou despir uma vestimenta é uma ação completa.
 
 | Espaços |
 |:--:|
@@ -88,21 +145,17 @@ Para usar uma granada, você precisa empunhá-la e então gastar uma ação padr
 
 ### Categoria 0
 
-#### [Granada de atordoamento](#lista-explosivos)
+#### [Granada de atordoamento](#lista-de-equipamento-geral)
 
 `OPRPG · p. 64`
-
-Também chamadas de flash-bang, por criarem um estouro barulhento e luminoso. Seres na área ficam atordoados por 1 rodada (Fortitude DT Agi reduz para ofuscado e surdo por uma rodada).
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Granada de fumaça](#lista-explosivos)
+#### [Granada de fumaça](#lista-de-equipamento-geral)
 
 `OPRPG · p. 64`
-
-Produz uma fumaça espessa e escura. Seres na área ficam cegos e sob camuflagem total. A fumaça dura 2 rodadas.
 
 | Espaços |
 |:--:|
@@ -110,31 +163,25 @@ Produz uma fumaça espessa e escura. Seres na área ficam cegos e sob camuflagem
 
 ### Categoria I
 
-#### [Granada de fragmentação](#lista-explosivos)
+#### [Granada de fragmentação](#lista-de-equipamento-geral)
 
 `OPRPG · p. 64`
-
-Espalha fragmentos perfurantes. Seres na área sofrem 8d6 pontos de dano de perfuração (Reflexos DT Agi reduz à metade).
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Granada incendiária](#lista-explosivos)
+#### [Granada incendiária](#lista-de-equipamento-geral)
 
 `OPRPG · p. 64`
-
-Espalha labaredas incandescentes. Seres na área sofrem 6d6 pontos de dano de fogo e ficam em chamas (Reflexos DT Agi reduz o dano à metade e evita a condição em chamas).
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Mina antipessoal](#lista-explosivos)
+#### [Mina antipessoal](#lista-de-equipamento-geral)
 
 `OPRPG · p. 64`
-
-Esta mina é ativada por controle remoto. Se você estiver a até alcance longo dela, pode gastar uma ação padrão para detoná-la. Ao explodir, a mina dispara centenas de bolas de aço em um cone de 6m, causando 12d6 pontos de dano de perfuração em todos os seres na área (Reflexos DT Int reduz à metade). Você define a direção do cone quando posiciona a mina no chão. Instalar a mina exige uma ação completa e um teste de Tática contra DT 15. Caso falhe, você gasta a mina, mas ela não funciona. Encontrar uma mina instalada exige um teste de Percepção (DT igual ao resultado do seu teste para instalá-la).
 
 | Espaços |
 |:--:|
@@ -144,91 +191,73 @@ Esta mina é ativada por controle remoto. Se você estiver a até alcance longo 
 
 ### Categoria 0
 
-#### [Algemas](#lista-itens-operacionais)
+#### [Algemas](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Um par de algemas de aço. Para prender uma pessoa que não esteja indefesa você precisa empunhar a algema, agarrar a pessoa (veja “Manobras de Combate”, no Capítulo 4) e então vencer um novo teste de agarrar contra ela. Você pode prender os dois pulsos da pessoa (–5 em testes que exijam o uso das mãos, impede conjuração) ou um dos pulsos dela em um objeto imóvel adjacente, caso haja, para impedir que ela se mova. Escapar das algemas exige um teste de Acrobacia contra DT 30 (ou ter as chaves…).
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Arpéu](#lista-itens-operacionais)
+#### [Arpéu](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Um gancho de aço que pode ser amarrado na ponta de uma corda para se fixar em muros, janelas, parapeitos de prédios… Prender um arpéu exige um teste de Pontaria (DT 15). Subir um muro com a ajuda de uma corda fornece +5 no teste de Atletismo.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Binóculos](#lista-itens-operacionais)
+#### [Binóculos](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Estes binóculos militares fornecem +5 em testes de Percepção para observar coisas distantes.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Corda](#lista-itens-operacionais)
+#### [Corda](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Um rolo com 10 metros de corda resistente. Possui diversas utilidades: pode ajudar a descer um buraco ou prédio (+5 em testes de Atletismo nessas situações), amarrar pessoas inconscientes etc.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Equipamento de sobrevivência](#lista-itens-operacionais)
+#### [Equipamento de sobrevivência](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Uma mochila com saco de dormir, panelas, GPS e outros itens úteis para sobreviver no mato. Fornece +5 em testes de Sobrevivência para acampar e orientar-se e permite que você faça esses testes sem treinamento.
 
 | Espaços |
 |:--:|
 | 2 |
 
-#### [Máscara de gás](#lista-itens-operacionais)
+#### [Máscara de gás](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Uma máscara com filtro que cobre o rosto inteiro. Fornece +10 em testes de Fortitude contra efeitos que dependam de respiração.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Pé de cabra](#lista-itens-operacionais)
+#### [Pé de cabra](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Esta barra de ferro fornece +5 em testes de Força para arrombar portas. Pode ser usada em combate como um bastão.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Pistola sinalizadora](#lista-itens-operacionais)
+#### [Pistola sinalizadora](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Esta pistola dispara um sinalizador luminoso, útil para chamar outras pessoas para sua localização. Pode ser usada como uma arma de disparo leve com alcance curto que causa 2d6 pontos de dano de fogo. A pistola vem com 2 cargas. Uma caixa adicional com 2 cargas é um item de categoria 0 que ocupa 1 espaço.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Soqueira](#lista-itens-operacionais)
+#### [Soqueira](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Esta peça de metal é usada entre os dedos e permite socos mais perigosos — fornece +1 em rolagens de dano desarmado e os torna letal. Uma soqueira pode receber modificações e maldições de armas corpo a corpo e aplica os efeitos delas em seus ataques desarmados.
 
 | Espaços |
 |:--:|
@@ -236,101 +265,81 @@ Esta peça de metal é usada entre os dedos e permite socos mais perigosos — f
 
 ### Categoria I
 
-#### [Bandoleira](#lista-itens-operacionais)
+#### [Bandoleira](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Um cinto com bolsos e alças. Uma vez por rodada, você pode sacar ou guardar um item em seu inventário como uma ação livre.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Bloqueador de sinal](#lista-itens-operacionais)
+#### [Bloqueador de sinal](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Este dispositivo compacto emite ondas que “poluem” a frequência de rádio usada por celulares, impedindo que qualquer aparelho desse tipo em alcance médio se conecte.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Cicatrizante](#lista-itens-operacionais)
+#### [Cicatrizante](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Um spray contendo um remédio com potente efeito cicatrizante. Você pode gastar uma ação padrão e este item para curar 2d8+2 PV em você ou em um ser adjacente.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Lanterna tática](#lista-itens-operacionais)
+#### [Lanterna tática](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Ilumina um cone de 9m. Além disso, você pode gastar uma ação de movimento para mirar a luz nos olhos de um ser em alcance curto. Ele fica ofuscado por 1 rodada, mas imune à lanterna pelo resto da cena.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Mochila militar](#lista-itens-operacionais)
+#### [Mochila militar](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Uma mochila leve e de alta qualidade. Ela não usa nenhum espaço e aumenta sua capacidade de carga em 2 espaços.
 
 | Espaços |
 |:--:|
 | * |
 
-#### [Óculos de visão térmica](#lista-itens-operacionais)
+#### [Óculos de visão térmica](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Estes óculos eliminam a penalidade em testes por camuflagem.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Pistola de dardos](#lista-itens-operacionais)
+#### [Pistola de dardos](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Esta arma leve dispara dardos com um sonífero em alcance curto. Para disparar em um ser, faça um ataque à distância contra ele. Se acertá- -lo, ele fica inconsciente até o fim da cena (Fortitude DT Agi reduz para desprevenido e lento por uma rodada). A pistola vem com 2 dardos. Uma caixa adicional com 2 dardos é um item de categoria 0 que ocupa 1 espaço.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Spray de pimenta](#lista-itens-operacionais)
+#### [Spray de pimenta](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Este spray dispara um composto químico que causa dor e lacrimação. Você pode gastar uma ação padrão para atingir um ser adjacente. O ser fica cego por 1d4 rodadas (Fortitude DT Agi evita). A carga do spray dura dois usos.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Taser](#lista-itens-operacionais)
+#### [Taser](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Um dispositivo de eletrochoque capaz de atordoar ou até incapacitar um alvo. Você pode gastar uma ação padrão para atingir um ser adjacente. O alvo sofre 1d6 pontos de dano de eletricidade e fica atordoado por uma rodada (Fortitude DT Agi evita). A bateria do taser dura dois usos.
 
 | Espaços |
 |:--:|
 | 1 |
 
-#### [Traje hazmat](#lista-itens-operacionais)
+#### [Traje hazmat](#lista-de-equipamento-geral)
 
 `OPRPG · pp. 64-66`
-
-Uma roupa impermeável e que cobre o corpo inteiro, usada para impedir o contato do usuário com materiais tóxicos. Fornece +5 em testes de resistência contra efeitos ambientais e resistência a químico 10.
 
 | Espaços |
 |:--:|
@@ -349,19 +358,11 @@ Assim como armas, itens da categoria acessórios podem ser modificados. Cada mod
 
 ### [Aprimorado](#modificacoes-de-acessorios)
 
-Aumenta um dos bônus em perícia para +5.
-
 ### [Discreto](#modificacoes-de-acessorios)
-
-+5 em testes de ocultar e reduz o espaço em –1.
 
 ### [Função adicional](#modificacoes-de-acessorios)
 
-Concede +2 a uma perícia adicional.
-
 ### [Instrumental](#modificacoes-de-acessorios)
-
-O acessório funciona como um kit de perícia.
 
 ## Aprimoramentos (homebrew)
 
@@ -371,10 +372,380 @@ Itens que a mesa permite aprimorar pagando +1 de categoria.
 
 `HB`
 
-A corda pode ser aprimorada (+1 de cat) para permitir testes de atletismo para escalar com agi e fornecer +2 para esse tipo de teste (com FOR ou AGI)
-
 ### [Mochila militar](#aprimoramentos-homebrew)
 
 `HB`
 
-Pode ser aprimorada (+1 de cat) para aumentar a capacidade em 5kg (ao invés de 2).
+## Equipamentos dos Arquivos Secretos
+
+### Categoria 0
+
+#### [Paçoca](#lista-de-equipamento-geral)
+
+`AS 3 · p. 112`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+### Categoria II
+
+#### [Bloody Mary Batizada](#lista-de-equipamento-geral)
+
+`AS 3 · p. 112`
+
+| Espaços |
+|:--:|
+| 1 |
+
+## Equipamentos de Sobrevivendo ao Horror
+
+### Categoria 0
+
+#### [Alarme de movimento](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Amuleto sagrado](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Celular](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Chave de fenda universal](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Chaves](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Estrepes (saco)](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Galão vermelho](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Isqueiro](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Notebook](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Pá](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Óculos escuros](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+### Categoria I
+
+#### [Anti-inflamatório](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Antibiótico](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Antiemético](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Antihistamínico](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Antitérmico](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Antídoto](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Aplicador de medicamentos](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Braçadeira reforçada](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Broncodilatador](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Coagulante](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 0,5 |
+
+#### [Coldre saque rápido](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Cão adestrado](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Dinamite](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Documentos falsos](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Equipamento de escuta](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Explosivo plástico](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Faixa de pregos](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Granada de gás sonífero](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Granada de PEM](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Manual operacional](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Paraquedas](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Traje de mergulho](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Óculos de visão noturna](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+### Categoria II
+
+#### [Alimento energético](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Traje espacial](#lista-de-equipamento-geral)
+
+`SaH · p. 40`
+
+| Espaços |
+|:--:|
+| 5 |
+
+## Outros equipamentos dos Arquivos Secretos
+
+### Categoria 0
+
+#### [Câmera Filmadora](#camera-filmadora)
+
+`AS 5 · p. 60`
+
+| Espaços |
+|:--:|
+| 1 |
+
+### Categoria I
+
+#### [Aplicador de Adrenalina](#aplicador-de-adrenalina)
+
+`AS 6 · p. 73`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Aríete Portátil](#ariete-portatil)
+
+`AS 9 · p. 42`
+
+| Espaços |
+|:--:|
+| 2 |
+
+#### [Boroscópio Articulado](#boroscopio-articulado)
+
+`AS 9 · p. 43`
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Granada de Gás Lacrimogêneo](#granada-de-gas-lacrimogeneo)
+
+`AS 4 · p. 70`
+
+| Espaços |
+|:--:|
+| 1 |
+
+### Categoria III
+
+#### [Drone de Combate Tático](#drone-de-combate-tatico)
+
+`AS 9 · p. 44`
+
+| Espaços |
+|:--:|
+| 2 |
