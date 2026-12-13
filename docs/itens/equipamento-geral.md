@@ -6,45 +6,45 @@ Acessórios, explosivos e itens operacionais da Ordem, agrupados por tipo e por 
 
 ### Acessórios {#lista-acessorios}
 
-| Item | Categoria |
-|:--|:--:|
-| [Kit de perícia](#kit-de-pericia) | 0 |
-| [Utensílio](#utensilio) | I |
-| [Vestimenta](#vestimenta) | I |
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Kit de perícia](#kit-de-pericia) | 0 | 1 |
+| [Utensílio](#utensilio) | I | 1 |
+| [Vestimenta](#vestimenta) | I | 1 |
 
 ### Explosivos {#lista-explosivos}
 
-| Item | Categoria |
-|:--|:--:|
-| [Granada de atordoamento](#granada-de-atordoamento) | 0 |
-| [Granada de fumaça](#granada-de-fumaca) | 0 |
-| [Granada de fragmentação](#granada-de-fragmentacao) | I |
-| [Granada incendiária](#granada-incendiaria) | I |
-| [Mina antipessoal](#mina-antipessoal) | I |
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Granada de atordoamento](#granada-de-atordoamento) | 0 | 1 |
+| [Granada de fumaça](#granada-de-fumaca) | 0 | 1 |
+| [Granada de fragmentação](#granada-de-fragmentacao) | I | 1 |
+| [Granada incendiária](#granada-incendiaria) | I | 1 |
+| [Mina antipessoal](#mina-antipessoal) | I | 1 |
 
 ### Itens operacionais {#lista-itens-operacionais}
 
-| Item | Categoria |
-|:--|:--:|
-| [Algemas](#algemas) | 0 |
-| [Arpéu](#arpeu) | 0 |
-| [Binóculos](#binoculos) | 0 |
-| [Corda](#corda) | 0 |
-| [Equipamento de sobrevivência](#equipamento-de-sobrevivencia) | 0 |
-| [Máscara de gás](#mascara-de-gas) | 0 |
-| [Pé de cabra](#pe-de-cabra) | 0 |
-| [Pistola sinalizadora](#pistola-sinalizadora) | 0 |
-| [Soqueira](#soqueira) | 0 |
-| [Bandoleira](#bandoleira) | I |
-| [Bloqueador de sinal](#bloqueador-de-sinal) | I |
-| [Cicatrizante](#cicatrizante) | I |
-| [Lanterna tática](#lanterna-tatica) | I |
-| [Mochila militar](#mochila-militar) | I |
-| [Óculos de visão térmica](#oculos-de-visao-termica) | I |
-| [Pistola de dardos](#pistola-de-dardos) | I |
-| [Spray de pimenta](#spray-de-pimenta) | I |
-| [Taser](#taser) | I |
-| [Traje hazmat](#traje-hazmat) | I |
+| Item | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Algemas](#algemas) | 0 | 1 |
+| [Arpéu](#arpeu) | 0 | 1 |
+| [Binóculos](#binoculos) | 0 | 1 |
+| [Corda](#corda) | 0 | 1 |
+| [Equipamento de sobrevivência](#equipamento-de-sobrevivencia) | 0 | 2 |
+| [Máscara de gás](#mascara-de-gas) | 0 | 1 |
+| [Pé de cabra](#pe-de-cabra) | 0 | 1 |
+| [Pistola sinalizadora](#pistola-sinalizadora) | 0 | 1 |
+| [Soqueira](#soqueira) | 0 | 1 |
+| [Bandoleira](#bandoleira) | I | 1 |
+| [Bloqueador de sinal](#bloqueador-de-sinal) | I | 1 |
+| [Cicatrizante](#cicatrizante) | I | 1 |
+| [Lanterna tática](#lanterna-tatica) | I | 1 |
+| [Mochila militar](#mochila-militar) | I | * |
+| [Óculos de visão térmica](#oculos-de-visao-termica) | I | 1 |
+| [Pistola de dardos](#pistola-de-dardos) | I | 1 |
+| [Spray de pimenta](#spray-de-pimenta) | I | 1 |
+| [Taser](#taser) | I | 1 |
+| [Traje hazmat](#traje-hazmat) | I | 2 |
 
 ## Acessórios
 

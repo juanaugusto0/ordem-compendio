@@ -4,11 +4,11 @@ As proteções do livro básico, com a descrição original e os valores de Defe
 
 ## Lista de proteções
 
-| Proteção | Categoria |
-|:--|:--:|
-| [Proteção leve](#protecao-leve) | I |
-| [Proteção pesada](#protecao-pesada) | II |
-| [Escudo](#escudo) | I |
+| Proteção | Categoria | Espaços |
+|:--|:--:|:--:|
+| [Proteção leve](#protecao-leve) | I | 2 |
+| [Proteção pesada](#protecao-pesada) | II | 5 |
+| [Escudo](#escudo) | I | 2 |
 
 ## [Proteção leve](#lista-de-protecoes)
 
