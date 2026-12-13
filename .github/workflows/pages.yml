@@ -1,6 +1,9 @@
-name: Publish documentation
+﻿name: Publish documentation
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -11,8 +14,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  deploy:
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -26,23 +36,15 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Build site
         run: zensical build --strict
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: site/
-
-  deploy:
-    needs: build
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
       - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          timeout: 120000
+          error_count: 3
