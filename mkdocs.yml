@@ -11,6 +11,12 @@ theme:
     - search.highlight
     - search.suggest
 
+extra_css:
+  - stylesheets/acesso.css
+
+extra_javascript:
+  - javascripts/acesso.js
+
 plugins:
   - search:
       lang: pt
