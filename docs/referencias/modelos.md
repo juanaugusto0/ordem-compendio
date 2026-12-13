@@ -12,8 +12,8 @@ tipo.
   requisição (`Categoria 0`, `Categoria I`...).
 - Cada item é um título `####` com o nome exato da fonte e um link de volta
   para a lista.
-- Toda entrada tem tabela de dados, inclusive itens paranormais e amaldiçoados,
-  e a tabela sempre mostra os espaços ocupados.
+- A lista do topo é a tabela principal: mostra nome, categoria e espaços (e os
+  dados de combate, no caso das armas) e leva ao item.
 - A primeira linha do item é sempre a etiqueta de fonte:
   `` `FONTE · p. PÁGINA` ``, usando o ponto médio `·` entre obra e página.
 - Depois da etiqueta vem a **descrição transcrita do livro**, sem resumir, sem
@@ -86,11 +86,8 @@ acrescente:
 
 `AS 3 · p. 000`
 
-Descrição completa transcrita do livro.
-
-| Categoria | Espaços |
-|:--:|:--:|
-| III | 1 |
+Descrição completa transcrita do livro, sem tabela embaixo do item: os dados
+ficam na lista do topo da página.
 ```
 
 ## Item amaldiçoado
@@ -104,12 +101,8 @@ Descrição completa transcrita do livro.
 
 Descrição completa transcrita do livro.
 
-| Aplica-se a | Custo de categoria |
-|:--|:--|
-| Armas | Primeira +II, seguintes +I |
-```
+Sem tabela embaixo do item: aplicação e custo ficam na lista do topo.
 
-```markdown
 ## Itens amaldiçoados especiais
 
 ### Nome do item
@@ -118,9 +111,7 @@ Descrição completa transcrita do livro.
 
 Descrição completa transcrita do livro.
 
-| Elemento | Categoria | Espaços |
-|:--:|:--:|:--:|
-| Sangue | II | 1 |
+Sem tabela embaixo do item: elemento, categoria e espaços ficam na lista do topo.
 ```
 
 ## Adicionar uma página de tipo
