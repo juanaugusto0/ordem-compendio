@@ -18,6 +18,12 @@ nav:
       - Veículos: itens/veiculos.md
   - Poderes:
       - Poderes: poderes/index.md
+      - Combatente: poderes/combatente.md
+      - Especialista: poderes/especialista.md
+      - Ocultista: poderes/ocultista.md
+      - Gerais: poderes/gerais.md
+      - Paranormais: poderes/paranormais.md
+      - Sacrifício: poderes/sacrificio.md
   - Progressão:
       - Progressão: progressao/index.md
       - Progressão de NEX: progressao/nex.md

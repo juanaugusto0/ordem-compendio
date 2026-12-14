@@ -12,7 +12,7 @@ usar, com a fonte e a página de cada item.
 | [Origens](origens.md) | As 57 origens de todos os livros, com perícias treinadas e poder |
 | [Trilhas](trilhas/index.md) | As 35 trilhas de combatente, especialista e ocultista |
 | [Rituais](rituais/index.md) | Rituais por elemento e círculo |
-| [Poderes](poderes/index.md) | Poderes de classe, paranormais e de trilha |
+| [Poderes](poderes/index.md) | Poderes de classe (Combatente, Especialista e Ocultista), gerais, paranormais e de sacrifício |
 | [Criaturas](criaturas/index.md) | Criaturas e ameaças |
 | [Regras](regras/index.md) | Regras da casa e opcionais |
 

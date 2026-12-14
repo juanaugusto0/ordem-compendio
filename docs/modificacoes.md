@@ -5,6 +5,7 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-14 | Nova seção Poderes: os 218 poderes dos livros em lista única, separados em Combatente (44), Especialista (37), Ocultista (39), Gerais (51), Paranormais (44, por elemento) e Sacrifício (3), com pré-requisitos e fonte/página. |
 | 2026-12-14 | Descrições das habilidades de classe adicionadas (24 de 24) nas páginas de Combatente, Especialista, Ocultista e Sobrevivente. |
 | 2026-12-14 | Preenchidas as descrições das 24 habilidades de classe com o texto dos livros: Combatente, Especialista e Ocultista (OPRPG) e Sobrevivente (SaH). Cobertura das classes em 24 de 24. |
 | 2026-12-14 | Páginas das classes ganharam a seção 'Habilidades de classe' (blocos vazios para o texto de cada habilidade) e criado `descricoes/classes.md` + cobertura das classes. |
