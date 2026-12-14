@@ -1,16 +1,16 @@
-# Cobertura das descrições
+Cobertura dos itens
 
 Gerado por `ferramentas/importar_descricoes.py`. Não edite à mão.
 
 Preencha as descrições em `descricoes/itens.md` e rode:
 
 ```text
-python ferramentas/importar_descricoes.py --relatorio
+python ferramentas/importar_descricoes.py --paginas docs/itens --arquivo descricoes/itens.md --relatorio CAMINHO
 ```
 
-**185 de 185 itens com descrição.**
+**256 de 259 itens com descrição.**
 
-Nenhum item pendente.
+Faltam 3.
 
 ## armas
 
@@ -60,15 +60,19 @@ Nenhum item pendente.
 | Submetralhadora | I | sim |
 | Espingarda de cano duplo | II | sim |
 | Fuzil de Assalto | II | sim |
-| Granadas Portátil | II | sim |
+| Lançador de Granadas Portátil | II | sim |
 | Lançador de Granadas | II | sim |
 | Pistola Taser | II | sim |
 | Fuzil de Precisão | III | sim |
-| Marksman Rifle | III | sim |
+| Designated Marksman Rifle | III | sim |
 | Metralhadora | II | sim |
 | Bazuca | III | sim |
 | Lança-chamas | III | sim |
 | Lança-nitrogênio | III | sim |
+| Motosserra de sangue (A açogueira) | III | sim |
+| Espada de conhecimento (A gnose) | III | falta |
+| Escopeta de energia (O Cataclísma) | III | sim |
+| Foice da Morte (O Obituário) | III | sim |
 | Balas curtas | 0 | sim |
 | Flechas | 0 | sim |
 | Balas longas | I | sim |
@@ -92,6 +96,7 @@ Nenhum item pendente.
 | Manual operacional | I | sim |
 | Utensílio | I | sim |
 | Vestimenta | I | sim |
+| Granada de Tinta | 0 | sim |
 | Galão vermelho | 0 | sim |
 | Granada de atordoamento | 0 | sim |
 | Granada de fumaça | 0 | sim |
@@ -152,6 +157,9 @@ Nenhum item pendente.
 | Coagulante | I | sim |
 | Paçoca | 0 | sim |
 | Bloody Mary Batizada | II | sim |
+| Corda | — | falta |
+| Mochila militar | — | falta |
+| Modificações para drones | — | sim |
 
 ## itens-amaldicoados
 
@@ -169,22 +177,75 @@ Nenhum item pendente.
 | Lancinante | — | sim |
 | Predadora | — | sim |
 | Sanguinária | — | sim |
+| Abascanta | — | sim |
+| Profética | — | sim |
+| Sombria | — | sim |
+| Cinética | — | sim |
+| Lépida | — | sim |
+| Voltaica | — | sim |
+| Letárgica | — | sim |
+| Repulsiva | — | sim |
+| Regenerativa | — | sim |
+| Sádica | — | sim |
+| Carisma | — | sim |
+| Conjuração | — | sim |
+| Escudo Mental | — | sim |
+| Reflexão | — | sim |
+| Sagacidade | — | sim |
+| Defesa | — | sim |
+| Destreza | — | sim |
+| Potência | — | sim |
+| Esforço Adicional | — | sim |
+| Disposição | — | sim |
+| Pujança | — | sim |
+| Vitalidade | — | sim |
+| Proteção Elemental | — | sim |
+| Aceleração Espiral | — | sim |
+| Esforço Espiral | — | sim |
+| Emulsificante Químico | — | sim |
+| Potencializador Químico | — | sim |
+| Arpão do Pescador | — | sim |
 | Cajado da Cruz de Sangue | — | sim |
 | Camiseta Psikolera | — | sim |
+| Combustível de Sangue | — | sim |
 | Coração Pulsante | — | sim |
 | Coroa de Espinhos | — | sim |
 | Dupla Obsessiva | — | sim |
 | Frasco de Vitalidade | — | sim |
 | Larva da Fúria | — | sim |
-| Punhos Enraivecidos | — | sim |
+| Marreta Transtornada | — | sim |
 | Pérola de Sangue | — | sim |
+| Punhos Enraivecidos | — | sim |
 | Seringa de Transfiguração | — | sim |
 | Terço Maculado | — | sim |
+| Arcabuz dos Moretti | — | sim |
+| Bateria Reversa | — | sim |
 | Granada Ctrl+C Ctrl+V | — | sim |
+| Peitoral da Segunda Chance | — | sim |
+| Relógio de Arnaldo | — | sim |
 | Skate Caótico | — | sim |
+| Talismã da Sorte | — | sim |
+| Teclado de Conexão Neural | — | sim |
+| Tela do Pesadelo | — | sim |
 | Tênis Lépidos | — | sim |
+| Veículo Energizado | — | sim |
+| Amarras Mortais | — | sim |
+| Anel Invertido | — | sim |
+| Casaco de Lodo | — | sim |
+| Coletora | — | sim |
+| Crânio Espiral | — | sim |
 | Faixas da Vidência | — | sim |
+| Frasco de Lodo | — | sim |
+| Vislumbre do Fim | — | sim |
+| Anéis do Elo Mental | — | sim |
 | Joias da Mente | — | sim |
+| Lanterna Reveladora | — | sim |
+| Máscara das Pessoas nas Sombras | — | sim |
+| Munição Jurada | — | sim |
+| Pergaminho da Pertinácia | — | sim |
+| Dedo Decepado | — | sim |
+| Jaqueta de Veríssimo | — | sim |
+| Selos Paranormais | — | sim |
 
 ## itens-paranormais
 
@@ -196,9 +257,11 @@ Nenhum item pendente.
 | Catalisadores ritualísticos: Perturbador | I | sim |
 | Catalisadores ritualísticos: Potencializador | I | sim |
 | Catalisadores ritualísticos: Prolongador | I | sim |
-| Dourado | I | sim |
+| Sal Dourado | I | sim |
 | Pé de Coelho | I | sim |
 | Valete da Salvação | I | sim |
+| Agrupador Ritualístico | II | sim |
+| Amuleto Sinalizador de (elemento) | II | sim |
 | Amarras de (elemento) | II | sim |
 | Câmera de aura paranormal | II | sim |
 | Emissor de pulsos paranormais | II | sim |
@@ -208,6 +271,7 @@ Nenhum item pendente.
 | Medidor de estabilidade da Membrana | II | sim |
 | Pendrive selado | II | sim |
 | Pé de Morto | II | sim |
+| Rubra | II | sim |
 | Scanner de manifestação paranormal de (elemento) | II | sim |
 | Crânio Dominador | III | sim |
 | Gaiola do Corvo | IV | sim |
@@ -221,3 +285,18 @@ Nenhum item pendente.
 | Proteção pesada | — | sim |
 | Escudo | — | sim |
 | Escudo Balístico LED | — | sim |
+| Armaduras dos Couraças | — | sim |
+
+## veiculos
+
+| Item | Categoria | Descrição |
+|:--|:--:|:--:|
+| Arsenal Secreto | — | sim |
+| Aprimoramentos de Velocidade | — | sim |
+| Bancos Reclináveis | — | sim |
+| Estação de Trabalho | — | sim |
+| Janelas Blindadas | — | sim |
+| Lataria Reforçada | — | sim |
+| Para-choques Letais | — | sim |
+| Quadro de Investigação | — | sim |
+| Tração nas Quatro Rodas | — | sim |

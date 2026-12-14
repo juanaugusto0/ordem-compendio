@@ -5,6 +5,13 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-14 | Descrições importadas do texto dos livros: itens passam a 256 de 259 (faltam Espada de conhecimento, e Corda/Mochila militar na seção Aprimoramentos), trilhas a 195 de 196 (falta o bloco de trilha do Maledictólogo). |
+| 2026-12-14 | Página de origens ampliada: 20 origens de Sobrevivendo ao Horror e 11 dos Arquivos Secretos 4, 5, 6, 7 e 9, com perícias treinadas e poderes (114 de 114 descrições). |
+| 2026-12-14 | Nada mais é separado por fonte: as seções de itens amaldiçoados passaram a ser por elemento (Sangue, Energia, Morte, Conhecimento, Medo) e por tipo de maldição, e a página de veículos ficou por tipo (viagem, operacionais, fichas, regalias, modificações). A fonte continua só na etiqueta abaixo do nome. |
+| 2026-12-14 | Criados 21 blocos "alteração da mesa" sob as habilidades alteradas pelo homebrew (Atirador de Elite, Infiltrador, Médico de Campo, Negociador, Conduíte, Flagelador, Graduado, Intuitivo e Lâmina Paranormal), prontos para receber o texto do HB. |
+| 2026-12-14 | Inventário dos Arquivos Secretos 1-11 e do Homebrew conferido item a item (só metadados): confirmados 3 itens do AS 1 (Agrupador Ritualístico, Amuleto Sinalizador de (elemento), Rubra), Granada de Tinta do AS 4 e os veículos do homebrew (Carro, Motocicleta, Caminhão, Veículo Voador e 7 modificações). AS 2, AS 8 e AS 10 ficaram sem PDF/dump na máquina e seguem não verificados. |
+| 2026-12-13 | Auditoria dos itens corrigida: nomes Sal Dourado, Designated Marksman Rifle e Lançador de Granadas Portátil; Picareta categoria 0, Cão adestrado sem espaços; etiquetas de página corrigidas para a página do texto (não a da tabela). |
+| 2026-12-13 | Grupos faltantes adicionados como fichas vazias (sem descrição): maldições para proteções e acessórios, especiais do OPRPG, Anel Invertido e itens do AS 1, Armaduras dos Couraças, 4 itens de categoria IV do homebrew, efeitos das modificações de armas, página de Veículos e Espingarda Serrada já estava no site. |
 | 2026-12-13 | Trilhas expandidas para todas as fontes: 35 fichas nas três classes, cobrindo SaH (9), AS 01, AS 03, AS 04, AS 05, AS 07 e AS 09. Performático aparece nas três classes (trilha geral) e Monstruoso nas três versões. |
 | 2026-12-13 | Importador passou a aceitar `Nome @pagina` para nomes repetidos entre classes. |
 | 2026-12-13 | Criada a página de origens (página única): 26 origens com quadro 2d20, perícias treinadas e poder. |

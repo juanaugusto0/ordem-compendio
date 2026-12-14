@@ -27,6 +27,7 @@ Acessórios, explosivos, itens operacionais e medicamentos, agrupados por tipo e
 | [Galão vermelho](#galao-vermelho) | 0 | 2 |
 | [Granada de atordoamento](#granada-de-atordoamento) | 0 | 1 |
 | [Granada de fumaça](#granada-de-fumaca) | 0 | 1 |
+| [Granada de Tinta](#granada-de-tinta) | 0 | 1 |
 | [Dinamite](#dinamite) | I | 1 |
 | [Explosivo plástico](#explosivo-plastico) | I | 1 |
 | [Granada de fragmentação](#granada-de-fragmentacao) | I | 1 |
@@ -63,7 +64,7 @@ Acessórios, explosivos, itens operacionais e medicamentos, agrupados por tipo e
 | [Braçadeira reforçada](#bracadeira-reforcada) | I | 1 |
 | [Cicatrizante](#cicatrizante) | I | 1 |
 | [Coldre saque rápido](#coldre-saque-rapido) | I | 1 |
-| [Cão adestrado](#cao-adestrado) | I | 1 |
+| [Cão adestrado](#cao-adestrado) | I | – |
 | [Equipamento de escuta](#equipamento-de-escuta) | I | 1 |
 | [Faixa de pregos](#faixa-de-pregos) | I | 2 |
 | [Lanterna tática](#lanterna-tatica) | I | 1 |
@@ -106,7 +107,7 @@ Acessórios, explosivos, itens operacionais e medicamentos, agrupados por tipo e
 
 #### [Amuleto sagrado](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Um utensílio especial (segue todas as regras de utensílios comuns, mas possui efeitos adicionais) na forma de shimenawa, rosário, fio de contas, contas de oração ou qualquer outro objeto que reforce sua fé e ajude a blindá-lo das desgraças do dia a dia. Fornece +2 em Religião e Vontade.
 
@@ -116,7 +117,7 @@ Um utensílio especial (segue todas as regras de utensílios comuns, mas possui 
 
 #### [Celular](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Um utensílio especial (embora comum). Serve para tirar fotos, gravar áudios e vídeos, acessar a internet e até, veja só, ligar para outras pessoas. Se tiver acesso a internet, fornece +2 em testes de perícia que envolvam adquirir informações. Por fim, possui uma lanterna fraca, mas útil na falta de um equipamento melhor, que ilumina em um cone de 4,5m.
 
@@ -126,7 +127,7 @@ Um utensílio especial (embora comum). Serve para tirar fotos, gravar áudios e 
 
 #### [Chave de fenda universal](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Esta ferramenta pode ser considerada um milagre da engenharia humana. Com ela em mãos, você é capaz de resolver quase qualquer problema. Fornece +2 em testes de perícia para criar ou reparar objetos, desde panelas de cozinha até motores de avião. Também fornece o bônus se usada como item de apoio em situações especiais, como lidar com cabos para hackear um servidor.
 
@@ -136,7 +137,7 @@ Esta ferramenta pode ser considerada um milagre da engenharia humana. Com ela em
 
 #### [Chaves](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Molhos de chaves (de casa, veículo, cadeados etc.) são itens comuns. Usar o barulho de um molho de chaves para distrair alguém (jogando as chaves, por exemplo) fornece +2 em testes de Furtividade feitos na mesma rodada.
 
@@ -168,7 +169,7 @@ Um conjunto de ferramentas necessárias para algumas perícias ou usos de períc
 
 #### [Notebook](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Um utensílio especial. Como um celular, se tiver acesso a internet fornece +2 em testes de perícia que envolvem adquirir informações. Além disso, por sua tela maior, pode ser usado para entretenimento de forma mais agradável; ao relaxar em cenas de interlúdio, você recupera 1 ponto adicional de Sanidade. A luz do monitor ilumina em um cone de 4,5m. Tablets estão inclusos como uma variação de notebook.
 
@@ -180,7 +181,7 @@ Um utensílio especial. Como um celular, se tiver acesso a internet fornece +2 e
 
 #### [Documentos falsos](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Um conjunto de documentos (identidade funcional, carteira de habilitação, cartões de crédito etc.) em nome de uma identidade falsa. Você recebe +2 em testes de Diplomacia, Enganação e Intimidação para se passar pela pessoa representada pelos documentos.
 
@@ -190,7 +191,7 @@ Um conjunto de documentos (identidade funcional, carteira de habilitação, cart
 
 #### [Manual operacional](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 39`
 
 Um livro com lições práticas sobre um assunto. Existe um manual operacional para cada perícia; gastar uma ação de interlúdio lendo um manual permite que você use essa perícia como se fosse treinado nela até o próximo interlúdio. Um manual operacional aprimorado (veja OPRPG, p. 64) também fornece +5 na perícia. Você só pode receber o benefício de um manual operacional por vez.
 
@@ -222,9 +223,19 @@ Uma peça de vestuário que fornece +2 em uma perícia (exceto Luta ou Pontaria)
 
 ### Categoria 0
 
+#### [Granada de Tinta](#lista-de-equipamento-geral)
+
+`AS 4 · p. 70`
+
+Uma granada caseira que espalha tintas coloridas e fosforescentes pelo ambiente, marcando os alvos e os tornando mais visíveis. Seres em um raio de 6m a partir do ponto de impacto ficam vulneráveis e sofrem –2d20 em Furtividade até o fim da cena (Reflexos DT Agi evita condição).
+
+| Espaços |
+|:--:|
+| 1 |
+
 #### [Galão vermelho](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 41`
 
 Galões vermelhos, ou marcados com um símbolo de chama, carregam substâncias inflamáveis. Apesar de serem mais frequentes em ambientes industriais, também são encontrados em ambientes inusitados quando menos se espera. Ao sofrer dano de fogo ou balístico, um galão vermelho explode, atingindo uma esfera de 6m de raio. Seres na área sofrem 12d6 pontos de dano de fogo e ficam em chamas (Reflexos DT 25 reduz à metade e evita a condição). A área afetada pelo raio da explosão fica em chamas (1d6 pontos de dano de fogo por rodada em seres e objetos) até ser apagada ou a cena acabar. Veja mais sobre as consequências de um galão vermelho em Fogo e Fumaça (OPRPG, p. 292).
 
@@ -260,7 +271,7 @@ Produz uma fumaça espessa e escura. Seres na área ficam cegos e sob camuflagem
 
 #### [Dinamite](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 41`
 
 Dinamite é um artefato explosivo à base de nitroglicerina, ajeitado em um bastão com 20 cm de comprimento. Com a mesma ação padrão é possível acender seu pavio com uma das mãos e arremessá-la com a outra em um ponto à sua escolha em alcance médio. A dinamite afeta um raio de 6m a partir do ponto de impacto; seres e objetos soltos na área sofrem 4d6 pontos de dano de impacto e 4d6 pontos de dano de fogo e ficam em chamas (Reflexos DT Agi reduz à metade e evita condição em chamas).
 
@@ -270,7 +281,7 @@ Dinamite é um artefato explosivo à base de nitroglicerina, ajeitado em um bast
 
 #### [Explosivo plástico](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 41`
 
 Essa massa adesiva do tamanho de uma esponja é acompanhada de pinos de ignição e um detonador remoto. Para utilizá-la, você precisa gastar duas rodadas para preparar os pinos e grudar o explosivo em uma superfície. Por fim, você pode detonar o explosivo acionando um detonador (uma ação livre que pode ser feita de alcance longo) ou causando pelo menos 1 ponto de dano de fogo ou eletricidade nele. Quando detonado, o explosivo plástico causa 16d6 pontos de dano de impacto em todos os seres e objetos em um raio de 3m (Reflexos DT Int reduz à metade). Se usado por um especialista em explosivos (alguém treinado em Crime ou uma Profissão adequada, a critério do mestre), causa o dobro de dano em objetos e estruturas e ignora sua RD.
 
@@ -304,7 +315,7 @@ Seres em um raio de 6m a partir do ponto de impacto sofrem 4d6 pontos de dano qu
 
 #### [Granada de gás sonífero](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 41`
 
 Esta granada libera uma fumaça branca que preenche um raio de 6m a partir do ponto de impacto. Seres que comecem seus turnos na área ficam inconscientes e caídos ou, se estiverem envolvidos em atividade física intensa (como combate), ficam exaustos por 1 rodada, depois fatigados (em ambos os casos, Fortitude DT Agi reduz para fatigado por 1d4 rodadas). O gás permanece na área por 2 rodadas.
 
@@ -314,7 +325,7 @@ Esta granada libera uma fumaça branca que preenche um raio de 6m a partir do po
 
 #### [Granada de PEM](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 41`
 
 Esta granada emite um poderoso pulso eletromagnético que desativa todos os equipamentos elétricos em um raio de 18m até o fim da cena. Criaturas de Energia na área sofrem 6d6 pontos de dano de impacto e ficam paralisadas por 1 rodada (apenas uma vez por cena, Fortitude DT Agi reduz à metade e evita a condição).
 
@@ -350,7 +361,7 @@ Esta mina é ativada por controle remoto. Se você estiver a até alcance longo 
 
 #### [Alarme de movimento](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Este pequeno objeto de fácil aquisição pode ser controlado por um dispositivo móvel específico ou um aplicativo de celular. Você pode gastar uma ação completa para posicionar e ativar o alarme; após isso, sempre que houver movimento significativo em um cone de 30m para onde ele foi apontado, ele irá sinalizar o dispositivo de controle. Ao acionar o alarme você pode regular sua sensibilidade ao movimento (como padrão, ele é acionado sempre que um ser Pequeno ou maior se move na área). A sinalização pode ser discreta, apenas no dispositivo, ou barulhenta, acionando um alarme sonoro alto e agudo.
 
@@ -360,7 +371,7 @@ Este pequeno objeto de fácil aquisição pode ser controlado por um dispositivo
 
 #### [Algemas](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 64`
 
 Um par de algemas de aço. Para prender uma pessoa que não esteja indefesa você precisa empunhar a algema, agarrar a pessoa (veja “Manobras de Combate”, no Capítulo 4) e então vencer um novo teste de agarrar contra ela. Você pode prender os dois pulsos da pessoa (–5 em testes que exijam o uso das mãos, impede conjuração) ou um dos pulsos dela em um objeto imóvel adjacente, caso haja, para impedir que ela se mova. Escapar das algemas exige um teste de Acrobacia contra DT 30 (ou ter as chaves…).
 
@@ -370,7 +381,7 @@ Um par de algemas de aço. Para prender uma pessoa que não esteja indefesa voc�
 
 #### [Arpéu](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Um gancho de aço que pode ser amarrado na ponta de uma corda para se fixar em muros, janelas, parapeitos de prédios… Prender um arpéu exige um teste de Pontaria (DT 15). Subir um muro com a ajuda de uma corda fornece +5 no teste de Atletismo.
 
@@ -380,7 +391,7 @@ Um gancho de aço que pode ser amarrado na ponta de uma corda para se fixar em m
 
 #### [Binóculos](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Estes binóculos militares fornecem +5 em testes de Percepção para observar coisas distantes.
 
@@ -390,7 +401,7 @@ Estes binóculos militares fornecem +5 em testes de Percepção para observar co
 
 #### [Corda](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Um rolo com 10 metros de corda resistente. Possui diversas utilidades: pode ajudar a descer um buraco ou prédio (+5 em testes de Atletismo nessas situações), amarrar pessoas inconscientes etc.
 
@@ -400,7 +411,7 @@ Um rolo com 10 metros de corda resistente. Possui diversas utilidades: pode ajud
 
 #### [Equipamento de sobrevivência](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Uma mochila com saco de dormir, panelas, GPS e outros itens úteis para sobreviver no mato. Fornece +5 em testes de Sobrevivência para acampar e orientar-se e permite que você faça esses testes sem treinamento.
 
@@ -410,7 +421,7 @@ Uma mochila com saco de dormir, panelas, GPS e outros itens úteis para sobreviv
 
 #### [Estrepes (saco)](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Uma ferramenta medieval cuja utilidade a manteve ativa até os dias de hoje, um estrepe é uma peça de metal com quatro pontas afiadas, construída de modo que uma ponta sempre fique voltada para cima. Usar um saco de estrepes em combate exige uma ação padrão para cobrir um quadrado de 1,5m de lado. Um ser que pise numa área coberta de estrepes sofre 1d4 pontos de dano de perfuração e fica lento por um dia. Em uma cena de perseguição, você pode aplicar os estrepes como parte de sua ação, mas sofre –5 em seu teste nessa rodada. Um perseguidor que pise nos estrepes sofre –5 em testes de perseguição até o fim da cena. Tanto em combate quanto em perseguição, passar em um teste de Reflexos (DT Agi) evita os estrepes. Os estrepes não afetam seres capazes de resistir a todo o seu dano.
 
@@ -420,7 +431,7 @@ Uma ferramenta medieval cuja utilidade a manteve ativa até os dias de hoje, um 
 
 #### [Isqueiro](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Existem isqueiros de vários tipos, desde os sofisticados de metal até os descartáveis de plástico. Todos seguem o mesmo princípio; você pode gastar uma ação de movimento para produzir uma pequena chama. Além de incendiar objetos inflamáveis, emite luz em um raio de 3m.
 
@@ -430,7 +441,7 @@ Existem isqueiros de vários tipos, desde os sofisticados de metal até os desca
 
 #### [Máscara de gás](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Uma máscara com filtro que cobre o rosto inteiro. Fornece +10 em testes de Fortitude contra efeitos que dependam de respiração.
 
@@ -440,7 +451,7 @@ Uma máscara com filtro que cobre o rosto inteiro. Fornece +10 em testes de Fort
 
 #### [Pistola sinalizadora](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Esta pistola dispara um sinalizador luminoso, útil para chamar outras pessoas para sua localização. Pode ser usada como uma arma de disparo leve com alcance curto que causa 2d6 pontos de dano de fogo. A pistola vem com 2 cargas. Uma caixa adicional com 2 cargas é um item de categoria 0 que ocupa 1 espaço.
 
@@ -450,7 +461,7 @@ Esta pistola dispara um sinalizador luminoso, útil para chamar outras pessoas p
 
 #### [Pá](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Esta pesada ferramenta fornece +5 em testes de Força para cavar buracos e mover detritos. Pode ser usada em combate como um bastão.
 
@@ -460,7 +471,7 @@ Esta pesada ferramenta fornece +5 em testes de Força para cavar buracos e mover
 
 #### [Pé de cabra](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Esta barra de ferro fornece +5 em testes de Força para arrombar portas. Pode ser usada em combate como um bastão.
 
@@ -470,7 +481,7 @@ Esta barra de ferro fornece +5 em testes de Força para arrombar portas. Pode se
 
 #### [Soqueira](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Esta peça de metal é usada entre os dedos e permite socos mais perigosos — fornece +1 em rolagens de dano desarmado e os torna letal. Uma soqueira pode receber modificações e maldições de armas corpo a corpo e aplica os efeitos delas em seus ataques desarmados.
 
@@ -480,7 +491,7 @@ Esta peça de metal é usada entre os dedos e permite socos mais perigosos — f
 
 #### [Óculos escuros](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Um personagem vestindo óculos escuros não pode ser ofuscado.
 
@@ -504,7 +515,7 @@ Você pode gastar uma ação padrão e este item para injetar a epinefrina em vo
 
 #### [Aplicador de medicamentos](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Essa adaptação portátil de bombas injetoras hospitalares pode ser presa ao redor do braço ou perna para aplicar uma substância, como um cicatrizante ou medicamento, com uma ação de movimento. O aplicador tem espaço para três doses de substâncias (já contabilizadas no espaço do item). Carregar uma dose de uma substância no aplicador é uma ação padrão.
 
@@ -526,7 +537,7 @@ Empunhar esse item operacional exige as duas mãos. Quando fizer um teste para a
 
 #### [Bandoleira](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Um cinto com bolsos e alças. Uma vez por rodada, você pode sacar ou guardar um item em seu inventário como uma ação livre.
 
@@ -536,7 +547,7 @@ Um cinto com bolsos e alças. Uma vez por rodada, você pode sacar ou guardar um
 
 #### [Bloqueador de sinal](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Este dispositivo compacto emite ondas que “poluem” a frequência de rádio usada por celulares, impedindo que qualquer aparelho desse tipo em alcance médio se conecte.
 
@@ -558,7 +569,7 @@ Empunhar esse item operacional exige as duas mãos. Seu uso garante a visualiza�
 
 #### [Braçadeira reforçada](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Semelhante às proteções usadas em artes marciais e outros esportes de contato, estas braçadeiras ajudam a absorver o impacto ao bloquear golpes com o braço. Elas aumentam em +2 a RD que você recebe por usar um bloqueio.
 
@@ -568,7 +579,7 @@ Semelhante às proteções usadas em artes marciais e outros esportes de contato
 
 #### [Cicatrizante](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Um spray contendo um remédio com potente efeito cicatrizante. Você pode gastar uma ação padrão e este item para curar 2d8+2 PV em você ou em um ser adjacente.
 
@@ -578,7 +589,7 @@ Um spray contendo um remédio com potente efeito cicatrizante. Você pode gastar
 
 #### [Coldre saque rápido](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Este coldre é projetado para que a arma possa ser sacada ou armazenada com um movimento mínimo. Uma vez por rodada, você pode sacar ou guardar uma arma de fogo leve como uma ação livre.
 
@@ -588,7 +599,7 @@ Este coldre é projetado para que a arma possa ser sacada ou armazenada com um m
 
 #### [Cão adestrado](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Um cachorro pode ser um parceiro (e amigo!) valioso para um agente. Um personagem treinado em Adestramento pode usar um cão adestrado como um aliado (veja o quadro abaixo).
 
@@ -600,11 +611,11 @@ Um cachorro pode ser um parceiro (e amigo!) valioso para um agente. Um personage
 
 | Espaços |
 |:--:|
-| 1 |
+| – |
 
 #### [Equipamento de escuta](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Este conjunto contém um receptor, com alcance de 90m, e três minúsculos transmissores capazes de captar conversas e outros sons em um raio de 9m. Instalar um transmissor demora alguns minutos e exige um teste de Crime contra DT 20 (uma falha indica que a escuta não irá transmitir). O resultado desse teste é também a DT para outras pessoas encontrarem o transmissor. É possível instalar um transmissor discretamente com outras pessoas presentes; fazer isso é uma ação completa, requer um teste de Furtividade oposto à Percepção dos presentes e aumenta a DT do teste de Crime em +5.
 
@@ -614,7 +625,7 @@ Este conjunto contém um receptor, com alcance de 90m, e três minúsculos trans
 
 #### [Faixa de pregos](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · pp. 42-43`
 
 Este aparato compacto é uma trilha de hastes metálicas sanfonadas com pregos em toda sua extensão. Utilizado primariamente para parar veículos, pode ser empregado contra outros oponentes. Uma faixa de pregos funciona como estrepes, exceto que ocupa uma linha de 9m. Além disso, veículos com pneus de borracha que passem pela faixa têm seus pneus automaticamente perfurados, o que reduz seu deslocamento pela metade.
 
@@ -624,7 +635,7 @@ Este aparato compacto é uma trilha de hastes metálicas sanfonadas com pregos e
 
 #### [Lanterna tática](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 65`
 
 Ilumina um cone de 9m. Além disso, você pode gastar uma ação de movimento para mirar a luz nos olhos de um ser em alcance curto. Ele fica ofuscado por 1 rodada, mas imune à lanterna pelo resto da cena.
 
@@ -634,7 +645,7 @@ Ilumina um cone de 9m. Além disso, você pode gastar uma ação de movimento pa
 
 #### [Mochila militar](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Uma mochila leve e de alta qualidade. Ela não usa nenhum espaço e aumenta sua capacidade de carga em 2 espaços.
 
@@ -644,7 +655,7 @@ Uma mochila leve e de alta qualidade. Ela não usa nenhum espaço e aumenta sua 
 
 #### [Paraquedas](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Anula o dano de queda. Personagens com grau de treinamento veterano em Acrobacia, Pilotagem, Reflexos, Tática ou uma Profissão específica sabem usar paraquedas. Caso contrário, ou em quedas muito curtas, usar o paraquedas requer um teste de Reflexos (DT 20). Se falhar, o paraquedas não funciona adequadamente, reduzindo o dano de queda apenas à metade.
 
@@ -654,7 +665,7 @@ Anula o dano de queda. Personagens com grau de treinamento veterano em Acrobacia
 
 #### [Pistola de dardos](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Esta arma leve dispara dardos com um sonífero em alcance curto. Para disparar em um ser, faça um ataque à distância contra ele. Se acertá-lo, ele fica inconsciente até o fim da cena (Fortitude DT Agi reduz para desprevenido e lento por uma rodada). A pistola vem com 2 dardos. Uma caixa adicional com 2 dardos é um item de categoria 0 que ocupa 1 espaço.
 
@@ -664,7 +675,7 @@ Esta arma leve dispara dardos com um sonífero em alcance curto. Para disparar e
 
 #### [Spray de pimenta](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Este spray dispara um composto químico que causa dor e lacrimação. Você pode gastar uma ação padrão para atingir um ser adjacente. O ser fica cego por 1d4 rodadas (Fortitude DT Agi evita). A carga do spray dura dois usos.
 
@@ -674,7 +685,7 @@ Este spray dispara um composto químico que causa dor e lacrimação. Você pode
 
 #### [Taser](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Um dispositivo de eletrochoque capaz de atordoar ou até incapacitar um alvo. Você pode gastar uma ação padrão para atingir um ser adjacente. O alvo sofre 1d6 pontos de dano de eletricidade e fica atordoado por uma rodada (Fortitude DT Agi evita). A bateria do taser dura dois usos.
 
@@ -684,7 +695,7 @@ Um dispositivo de eletrochoque capaz de atordoar ou até incapacitar um alvo. Vo
 
 #### [Traje de mergulho](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Uma roupa impermeável e que cobre quase o corpo inteiro, usada para garantir a segurança do mergulhador debaixo d’água. Vem acompanhado de tanque e máscara que garantem 1 hora de oxigênio. Fornece +5 em testes de resistência contra efeitos ambientais e resistência a dano químico 5. Ocupa o espaço de uma vestimenta e vesti-lo ou despi-lo é uma ação completa.
 
@@ -694,7 +705,7 @@ Uma roupa impermeável e que cobre quase o corpo inteiro, usada para garantir a 
 
 #### [Traje hazmat](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Uma roupa impermeável e que cobre o corpo inteiro, usada para impedir o contato do usuário com materiais tóxicos. Fornece +5 em testes de resistência contra efeitos ambientais e resistência a químico 10.
 
@@ -704,7 +715,7 @@ Uma roupa impermeável e que cobre o corpo inteiro, usada para impedir o contato
 
 #### [Óculos de visão noturna](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Alimentados por uma bateria, estes óculos permitem enxergar no escuro, como se o personagem tivesse visão no escuro. Entretanto, o usuário recebe –5 em testes de resistência contra a condição ofuscado e efeitos baseados em luz (como uma granada de atordoamento).
 
@@ -714,7 +725,7 @@ Alimentados por uma bateria, estes óculos permitem enxergar no escuro, como se 
 
 #### [Óculos de visão térmica](#lista-de-equipamento-geral)
 
-`OPRPG · pp. 64-66`
+`OPRPG · p. 66`
 
 Estes óculos eliminam a penalidade em testes por camuflagem.
 
@@ -726,7 +737,7 @@ Estes óculos eliminam a penalidade em testes por camuflagem.
 
 #### [Alimento energético](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 42`
 
 Existem diversos alimentos e suplementos de alta tecnologia capazes de recuperar as energias mentais de um agente. Você pode gastar uma ação padrão para consumir este item e recuperar 1d4 PE.
 
@@ -736,7 +747,7 @@ Existem diversos alimentos e suplementos de alta tecnologia capazes de recuperar
 
 #### [Traje espacial](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Uma roupa impermeável e que cobre o corpo inteiro, usada para garantir a segurança do astronauta no vácuo do espaço. Possui um suprimento de água e oxigênio de oito horas, e protege contra os raios cósmicos e de minúsculas rochas errantes no espaço. Fornece +10 em testes de resistência contra efeitos ambientais e resistência a dano químico 20. Ocupa o espaço de uma vestimenta e vesti-lo, ou despi-lo, demora duas rodadas.
 
@@ -748,7 +759,7 @@ Uma roupa impermeável e que cobre o corpo inteiro, usada para garantir a segura
 
 #### [Drone de Combate Tático](#lista-de-equipamento-geral)
 
-`AS 9 · p. 44`
+`AS 9 · pp. 44-45`
 
 Um pequeno veículo aéreo não tripulado, com inteligência artificial adaptada para combate, equipado com câmera e controle remoto.
 
@@ -786,7 +797,7 @@ Veja os tipos de aliados drones a seguir:
 
 #### [Anti-inflamatório](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -798,7 +809,7 @@ Reduz reações inflamatórias, diminuindo dor e inchaço. Fornece 1d8+2 PV temp
 
 #### [Antibiótico](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -810,7 +821,7 @@ Fortalece a imunidade contra vírus e bactérias. Fornece +5 no próximo teste d
 
 #### [Antiemético](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -822,7 +833,7 @@ Remove a condição enjoado e fornece +5 em testes para evitar essa condição a
 
 #### [Antihistamínico](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -834,7 +845,7 @@ Reduz reações alérgicas perigosas. Fornece +5 no próximo teste contra efeito
 
 #### [Antitérmico](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -846,7 +857,7 @@ Reduz reações febris perigosas e alivia dores de cabeça, permitindo um novo t
 
 #### [Antídoto](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -858,7 +869,7 @@ Ajuda o corpo a lidar com venenos. Fornece +5 no próximo teste de Fortitude con
 
 #### [Broncodilatador](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -870,7 +881,7 @@ Auxilia na respiração. Fornece +5 em testes para evitar as condições asfixia
 
 #### [Coagulante](#lista-de-equipamento-geral)
 
-`SaH · p. 40`
+`SaH · p. 43`
 
 Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.
 
@@ -929,14 +940,20 @@ Assim como armas, itens da categoria acessórios podem ser modificados. Cada mod
 
 ### [Instrumental](#modificacoes-de-acessorios)
 
-## Aprimoramentos (homebrew)
+## Aprimoramentos
 
 Itens que a mesa permite aprimorar pagando +1 de categoria.
 
-### [Corda](#aprimoramentos-homebrew)
+### [Corda](#aprimoramentos)
 
-`HB`
+`OPRPG · p. 65`
 
-### [Mochila militar](#aprimoramentos-homebrew)
+### [Mochila militar](#aprimoramentos)
 
-`HB`
+`OPRPG · p. 66`
+
+### [Modificações para drones](#modificacoes-para-drones)
+
+`AS 9 · p. 46`
+
+Quando um drone de combate tático é modificado, ele recebe um novo efeito de aliado drone. Por exemplo, um aliado drone espião pode receber a modificação drone inteligente e, com isso, ele passa a fornecer os bônus e as habilidades dos dois tipos. Cada modificação aumenta a categoria do drone de combate tático em I (até o limite de IV). Modificações com efeitos semelhantes não se acumulam.

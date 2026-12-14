@@ -213,7 +213,7 @@ Geralmente usada para caça, essa versão da espingarda conta com dois canos par
 
 A arma de fogo padrão da maioria dos exércitos modernos. É uma arma automática.
 
-## Granadas Portátil
+## Lançador de Granadas Portátil
 
 Uma versão compacta, popular em forças militares que precisam marchar longas distâncias.
 
@@ -239,7 +239,7 @@ A pistola taser é uma arma de disparo, de uma mão, com alcance curto, que caus
 
 Esta arma de fogo de uso militar é projetada para disparos longos e precisos. Se for veterano em Pontaria e mirar com um fuzil de precisão (veja a página 87), você recebe +5 na margem de ameaça de seu ataque.
 
-## Marksman Rifle
+## Designated Marksman Rifle
 
 Também conhecido como Rifle de Atirador Designado, a DMR foi projetada para permitir uma maior precisão em confrontos de longo alcance, mas mantendo algum nível de combatividade em confrontos próximos.
 
@@ -831,7 +831,7 @@ Componentes ritualísticos que já foram alterados através de exposição paran
 
 A duração do ritual dobra. Por exemplo, um Distorcer Aparência prolongado tem sua duração aumentada para duas cenas. Não funciona para rituais instantâneos ou sustentados.
 
-## Dourado
+## Sal Dourado
 
 Arquivos antigos relatam que, em uma missão, agentes da Ordo Realitas conseguiram afastar criaturas de Energia usando uma receita de sal produzido com ouro usado em rituais de Conhecimento. Não é muito poderosa, mas pode salvar vidas.
 
@@ -926,3 +926,243 @@ Um escudo medieval ou moderno, como aqueles usados por tropas de choque. Precisa
 Escudos largos e reforçados, feitos para cobrir a maior parte do corpo do operador contra projéteis, além de ter uma lanterna frontal.
 
 Esse escudo especial é um item do tipo proteção pesada. Precisa ser empunhado em uma mão e fornece +2 na Defesa e resistência a balístico 10. Além disso, você pode gastar uma ação de movimento para fornecer cobertura leve para si e qualquer ser Médio ou menor atrás de você, mas você anula esse efeito quando se deslocar. Finalmente, o escudo conta com uma lanterna tática ativada por um gatilho na empunhadura. Ela ilumina um cone de 9m e você pode gastar uma ação de movimento para mirar a luz nos olhos de um ser em alcance curto. Ele fica ofuscado por 1 rodada, mas imune à lanterna pelo resto da cena.
+
+## Abascanta
+Você recebe +5 em testes de resistência contra rituais. Uma vez por cena, quando você é alvo de um ritual, pode gastar uma reação e PE igual ao custo dele para refleti-lo de volta ao conjurador. As características do ritual (efeitos, DT…) se mantêm, mas você toma quaisquer decisões exigidas por ele.
+
+## Profética
+A proteção concede vislumbres de um possível futuro imediato. Você recebe resistência a Conhecimento 10 e, quando faz um teste de resistência, pode gastar 2 PE para rolá-lo novamente.
+
+## Sombria
+A proteção confunde os sentidos. Você recebe +5 em Furtividade e ignora a penalidade de carga em testes dessa perícia. Além disso, você pode gastar uma ação de movimento e 1 PE para fazer o item adquirir a aparência de uma roupa comum, mas mantendo suas propriedades (bônus na Defesa, espaço ocupado, penalidade em perícias…).
+
+## Cinética
+A proteção produz uma barreira invisível que desvia ataques, concedendo +2 em Defesa e resistência a dano 2 (para proteção leve ou escudo) ou 5 (para proteção pesada).
+
+## Lépida
+A proteção amplifica sua mobilidade, concedendo +10 em testes de Atletismo e +3m de deslocamento. Você pode gastar 2 PE para se mover de forma sobrenatural. Até o final do turno, você ignora terreno difícil, recebe deslocamento de escalada igual a seu deslocamento terrestre e fica imune a dano por queda de até 9m.
+
+## Voltaica
+Você recebe resistência a Energia 10 e pode gastar uma ação de movimento e 2 PE para fazer a proteção emitir arcos de Energia até o fim da cena. Se fizer isso, no fim de cada um de seus turnos você causa 2d6 pontos de dano de Energia em todos os seres adjacentes.
+
+## Letárgica
+A proteção desacelera ataques perigosos, concedendo +2 em Defesa. Além disso, você recebe 25% de chance (para proteção leve ou escudo) e 50% de chance (para pesada) de ignorar o dano extra de acertos críticos e ataques furtivos.
+
+## Repulsiva
+Você recebe resistência a Morte 10 e pode gastar uma ação de movimento e 2 PE para cobrir seu corpo com uma camada de Lodo preto até o final da cena. Se fizer isso, qualquer ser que o ataque em corpo a corpo sofre 2d8 pontos de dano de Morte.
+
+## Regenerativa
+A proteção melhora sua capacidade de resistência e regeneração. Você recebe resistência a Sangue 10 e pode gastar uma ação de movimento e 1 PE para recuperar 1d12 pontos de vida.
+
+## Sádica
+No início de seu turno, você recebe +1 em testes de ataque e rolagens de dano para cada 10 pontos de dano que sofreu desde o fim de seu último turno. Por exemplo, se tiver sofrido 45 pontos de dano, recebe +4 em testes de ataque e rolagens de dano. As maldições a seguir podem ser aplicadas a utensílios e vestimentas.
+
+## Carisma
+O acessório gera uma aura que torna você mais carismático e autoconfiante. Você recebe +1 em Presença (este aumento não fornece PE adicionais).
+
+## Conjuração
+O acessório tem um ritual de 1º círculo. Se estiver empunhando o item, você pode conjurar o ritual como se o conhecesse. Caso conheça o ritual, seu custo diminui em –1 PE.
+
+## Escudo Mental
+O acessório gera uma barreira psíquica. Você recebe resistência mental 10.
+
+## Reflexão
+Uma vez por rodada, quando você é alvo de um ritual, pode gastar PE igual ao custo dele para refleti-lo de volta ao seu conjurador. As características do ritual (efeitos, DT…) se mantêm, mas você toma quaisquer decisões exigidas por ele.
+
+## Sagacidade
+Sua mente é acelerada pelo Conhecimento, fornecendo a você +1 em Intelecto (este aumento não fornece perícias e graus de treinamento).
+
+## Defesa
+Uma barreira de energia invisível gerada por este acessório fornece +5 de Defesa.
+
+## Destreza
+Este acessório aprimora sua coordenação e velocidade, fornecendo +1 em Agilidade.
+
+## Esforço Adicional
+Este acessório fornece +5 PE. Este efeito só se ativa após um dia de uso.
+
+## Disposição
+Valendo-se do poder do Sangue, você recebe +1 em Vigor.
+
+## Pujança
+O acessório aumenta sua potência muscular, fornecendo +1 em Força.
+
+## Vitalidade
+Este acessório fornece +15 PV. Este efeito só se ativa após um dia de uso.
+
+## Proteção Elemental
+Você recebe resistência 10 contra um elemento. Este acessório conta como um item do elemento contra o qual fornece resistência.
+
+## Aceleração Espiral
+Aceleração Espiral. Além dos efeitos normais do medicamento, você pode gastar 3 PE para fazer uma única ação padrão adicional. Esta ação não pode ser usada para conjurar rituais. O efeito termina quando você fizer a ação padrão adicional ou quando a cena acabar, o que acontecer primeiro. Contudo, se usar um item com esta maldição, deve fazer um teste de Fortitude (DT 20). Se falhar, um de seus órgãos envelhece mais do que deveria (você perde 2d8 PV).
+
+## Esforço Espiral
+Esforço Espiral.  Além dos efeitos normais do medicamento, você também recupera 1d8+1 PE. Entretanto, se usar um item com esta maldição, deve fazer um teste de Fortitude (DT 20). Se falhar, envelhece 1 ano e fica frustrado até o fim da cena. MODIFICAÇÕES PARA MEDICAMENTOS Cada modificação a seguir aumenta a categoria do medicamento (SaH, p. 43) em I e fornece certos benefícios. Modificações iguais não se acumulam. Considere o cicatrizante e similares como medicamentos.
+
+## Amarras Mortais
+Amarras Mortais Um par de correntes de ferro negro que se enrolam nos antebraços do usuário como um bracelete. Uma vez por rodada, você pode gastar uma ação padrão e 2 PE para usar a manobra agarrar contra um alvo
+
+Grande ou menor em alcance curto, recebendo +10 em seu teste oposto. Você também pode usar uma ação de movimento para puxar um alvo agarrado para perto, deixando-o adjacente.
+
+## Casaco de Lodo
+Casaco de Lodo Um sobretudo preto fosco que tem uma cor inexplicavelmente opaca, como se absorvesse a luz por completo. Essa vestimenta é na verdade feita de Lodo ativo, protegendo o usuário contra ataques ao amortecer o impacto deles. O usuário recebe resistência a corte, impacto, Morte e perfuração 5, mas recebe vulnerabilidade a dano balístico e de Energia.
+
+## Coletora
+Coletora Este punhal possui a lâmina completamente negra e a empunhadura em espiral. Você pode gastar uma ação completa para apunhalar uma pessoa que esteja morrendo. Ao fazer isso, você mata o alvo e a Coletora absorve os resquícios do tempo de vida dela, armazenando 1d8 PE. O punhal pode armazenar um total de 20 PE, que você pode usar como se fossem seus desde que esteja portando a adaga a pelo menos uma semana. Enquanto portar a adaga, você é acometido por pesadelos sobre o sofrimento final de suas vítimas e sempre tem condições de descanso ruins, independente de onde ou como descansar.
+
+## Crânio Espiral
+Crânio Espiral Um crânio envelhecido, apodrecido e distorcido em um formato espiral. Lodo escorre de seus olhos vazios, como lágrimas negras. Uma vez por rodada, se estiver empunhando o crânio, você pode gastar uma ação livre para ativá-lo. Quando faz isso, você recebe uma ação padrão adicional na rodada. Sempre que usa o crânio, você deve fazer um teste de Vontade (DT 15 + 5 por uso adicional no mesmo dia). Se falhar, você recebe os benefícios do item, mas envelhece 1d4 anos e não pode mais usá-lo nesse dia.
+
+## Frasco de Lodo
+Frasco de Lodo Um pequeno frasco contendo Lodo da Morte. Aplicar o conteúdo do frasco em um ferimento é uma ação padrão. Se aplicado em um ferimento recente (sofrido até uma rodada atrás) o Lodo recupera 6d8+20 pontos de vida. Caso a ferida seja anterior à rodada passada, role um dado: em um resultado par, o Lodo recupera 3d8+10 PV; em um resultado ímpar, a ferida infecciona, causando 3d8+10 pontos de dano de Morte. O frasco possui Lodo para uma única ativação.
+
+## Vislumbre do Fim
+Vislumbre do Fim Um par de óculos escuros repleto de símbolos e espirais em sua armação metálica. Você pode gastar uma ação de movimento para se concentrar em um ser que esteja vendo e obter informações sobre a morte dele. Em pessoas comuns, essa informação se traduz em um contador de tempo, que pode se alterar conforme as ações de um Marcado modificam seu futuro. Em Marcados ou criaturas, essas informações se traduzem na informação de qual é o pior valor de resistência do alvo (entre Fortitude, Reflexos ou Vontade) e de quaisquer vulnerabilidades que o alvo possua.
+
+## Anéis do Elo Mental
+Anéis do Elo Mental Um par de anéis dourados, cada um contendo um dos símbolos do ritual Ligação Telepática. Os anéis devem ser usados por duas pessoas por 24h para serem ativados. Após esse período, os dois são conectados por um ritual de Invadir Mente (ligação telepática) que dura enquanto estiverem usando os anéis. Enquanto a ligação estiver ativa, as duas pessoas fazem testes de Vontade usando a melhor quantidade de dados e bônus entre as duas. Porém, qualquer dano mental sofrido por uma delas será sofrido pela outra (ou seja, se numa rodada ambas sofrerem 10 pontos de dano mental, cada uma irá perder 20 pontos de sanidade) e qualquer condição mental ou de medo que afetar uma delas automaticamente afetará a outra.
+
+## Lanterna Reveladora
+Lanterna Reveladora Uma lanterna dourada decorada com sigilos do Outro Lado. Ativar a lanterna gasta uma ação padrão e 1 PE. Ela fica ligada por uma cena e emite luz com as propriedades do ritual Terceiro Olho. A luz da lanterna incomoda criaturas de Sangue. Se elas foram iluminadas pela luz dela, irão atacá-lo em detrimento de quaisquer outros alvos na mesma categoria de alcance.
+
+## Máscara das Pessoas nas Sombras
+Máscara das Pessoas nas Sombras Principal ferramenta e marca registrada da Seita das Máscaras, esse item quando usado por alguém que não pertence à Seita ainda carrega grande poder. O usuário recebe resistência a Conhecimento 10 e pode gastar uma ação de movimento e 2 PE para “entrar” em uma sombra adjacente e se transportar instantaneamente para outra sombra que possa ver em alcance médio. Vestir a Máscara é como assinar um acordo e pode ter consequências severas se seu portador despertar o interesse da mente única das Máscaras…
+
+## Munição Jurada
+Munição Jurada Uma bala de arma de fogo com um sigilo gravado. O usuário pode fazer um ritual de uma hora para vincular essa munição a um ser que conheça. Se usada contra esse ser, a bala fornece +10 no teste de ataque, dobra a margem de ameaça da arma e causa +6d12 pontos de dano de Conhecimento. Possuir uma munição jurada deixa o usuário obcecado em abater seu alvo, impondo –2 em Defesa e em testes de ataque contra quaisquer outros alvos.
+
+## Pergaminho da Pertinácia
+Pergaminho da Pertinácia Um pergaminho amarelado e antigo. Mesmo enrolado, é possível vislumbrar sigilos dourados brilhando na parte interior. Você pode gastar uma ação padrão para encarar os sigilos do Outro Lado inscritos no pergaminho, recebendo 5 PE temporários até o fim da cena. Sempre que usa este item, você deve fazer um teste de Ocultismo (DT 15 + 5 por uso adicional no mesmo dia). Se falhar, o pergaminho se desfaz.
+
+## Arcabuz dos Moretti
+Arcabuz dos Moretti Uma arma muito antiga, reminiscente do século XV, mas que de alguma forma ainda se mantém funcionando perfeitamente, apesar das rachaduras que cercam toda a superfície do objeto e emitem uma suave luz rosada do interior de suas fissuras. Em seu cabo de madeira está gravado um selo contendo a letra M. O arcabuz é uma arma simples, de fogo e de uma mão que fornece +2 em testes de ataque e causa dano de Energia. Quando dispara esta arma, o usuário deve rolar 1d6. O resultado do d6 define o dano básico da arma nesse disparo: 1) 2d4, 2) 2d6, 3) 2d8, 4) 2d10, 5) 2d12, 6) 2d20. A arma tem alcance curto, crítico x3 e não precisa de munição.
+
+## Bateria Reversa
+Bateria Reversa Uma pequena bateria elétrica repleta de sigilos paranormais. Você pode gastar uma ação padrão e 2 PE para fazer a bateria absorver a carga de qualquer dispositivo eletrônico em alcance curto — celular, notebook ou mesmo um automóvel —, fazendo-o ficar automaticamente descarregado. Se a bateria estiver cheia, você pode gastar uma ação padrão para transferir a carga dela para um dispositivo eletrônico descarregado em alcance curto, que é instantaneamente reenergizado. Sempre que usa a bateria, você deve fazer um teste de Ocultismo (DT 15 + 5 por uso adicional no mesmo dia). Se falhar, ela explode, causando 12d6 pontos de dano de Energia em todos os seres a até 3 metros.
+
+## Peitoral da Segunda Chance
+Peitoral da Segunda Chance Um dispositivo que pode ser vestido como um pequeno colete que pode ser prendido ao redor do peito, contendo uma peça central em cima do coração formada por um amontoado de partes eletrônicas seguradas por fios metálicos entrelaçados, passando por baixo dos braços e levando até um fecho na parte das costas. Se você for reduzido a 0 pontos de vida, o colete automaticamente gasta 5 PE seus para reanimá-lo com 4d10 PV através de um surto de Energia por todo o seu corpo. A reanimação falha se você não tiver PE suficiente. Cada vez que o item é ativado, existe uma chance (1 em 1d10) da descarga energética ser forte demais e matá-lo instantaneamente, transformando seu corpo e equipamento em plasma de Energia pura (exceto pelo colete).
+
+## Relógio de Arnaldo
+Relógio de Arnaldo Um relógio de ouro, meio manchado e com um aspecto levemente queimado no exterior. Ao abrir, é possível enxergar a foto de um homem de barba e óculos ao lado de uma criança simpática, também segurando um relógio de ouro. Uma vez por rodada, você pode gastar 1 PE para rolar novamente qualquer dado com o resultado 1. O custo para usar o relógio aumenta em +1 para cada vez que for ativado no mesmo dia. Este é um item único (apenas um agente pode escolhê-lo).
+
+## Talismã da Sorte
+Talismã da Sorte Uma moeda, pé de coelho ou qualquer outro badulaque modificado por um ritual. Sempre que você estiver vestindo o talismã e sofrer dano, pode gastar uma reação e 3 PE para rolar 1d4. Em um resultado 2 ou 3, você evita completamente o dano. Em um resultado 4, você evita o dano, mas o talismã queima e vira cinzas. Por fim, em um resultado 1, a sorte se reverte em azar: em vez de evitar o dano, você sofre o dobro do dano que sofreria e o talismã queima e vira cinzas.
+
+## Teclado de Conexão Neural
+Teclado de Conexão Neural Um teclado USB coberto de glifos de Energia. Sempre que você plugar o teclado a um computador (uma ação de movimento), o item irá gerar ondas eletromagnéticas que enviam os sinais do sistema direto para as sinapses de seu cérebro, efetivamente conectando a sua mente com a máquina. Você pode usar o computador sem nenhum impedimento tecnológico ou de idioma, recebe +10 em testes
+
+para hackear e gasta metade do tempo normal para localizar arquivos. Porém, devido ao estresse que seu cérebro sofre por se conectar diretamente a um sistema digital, você sofre 1d6 pontos de dano mental por rodada que usar o teclado.
+
+## Tela do Pesadelo
+Tela do Pesadelo Este dispositivo com tela (celular, tablet, TV…) contém diversos sigilos minúsculos em suas bordas. Você pode gastar uma ação padrão e 2 PE para ativar a tela. A próxima pessoa que tocá-la verá uma imagem horrível saindo da tela e avançando contra ela. A imagem é apenas uma ilusão, mas os traumas que ela causa são reais! A pessoa deve fazer um teste de Vontade (DT determinada pelo usuário da tela +5). Se falhar, fica atordoada, sofre 4d6 pontos de dano mental e precisa repetir o teste na próxima rodada. O efeito continua até a pessoa passar no teste ou enlouquecer (ou outra pessoa destruir a tela). Uma vez que gere esse efeito, a tela fica inerte até você ativá-la novamente.
+
+## Veículo Energizado
+Veículo Energizado O motor deste veículo foi modificado paranormalmente para não precisar de combustível. Além disso, um motorista pode gastar uma reação e fazer um teste de Pilotagem (DT 25) para fazer o carro e seus ocupantes assumirem uma forma de energia pura por um instante, suficiente para evitar colidir com um objeto, atravessando-o como se fossem incorpóreos.
+
+## Jaqueta de Veríssimo
+Jaqueta de Veríssimo Uma jaqueta de estilo aviador feita de couro marrom com a gola forrada de pele branca. Esta vestimenta de aparência comum já foi usada por vários agentes importantes e experientes da Ordem, e presenciou inúmeras batalhas e sacrifícios. Ao longo de sua história, a jaqueta foi passada de um agente para o outro como presente ou herança diversas vezes. Você recebe resistência a dano paranormal 15. Além disso, sempre que um aliado adjacente for sofrer dano de qualquer tipo, você pode gastar uma reação e 2 PE para se tornar o alvo do dano no lugar. Este é um item único (apenas um agente pode escolhê-la) de categoria IV.
+
+## Dedo Decepado
+Dedo Decepado Este item grotesco é um dedo decepado e seco de alguém com alto nível de exposição paranormal. Você recebe um poder paranormal que o dono do dedo possuía. O elemento do poder define o elemento da maldição. Sempre que usar as ações dormir ou relaxar em um interlúdio, role 1d4. Em um resultado 1, você é assombrado por memórias do dono do dedo e não recupera nenhum PV, PE ou sanidade. Além disso, ser visto usando esse item causa uma penalidade de –10 em testes de Diplomacia e pode causar reações severas de NPCs, a critério do mestre. Você precisa vestir o item por uma semana para que seu efeito comece a funcionar.
+
+## Selos Paranormais
+Selos Paranormais Um conjunto de sigilos gravados em um objeto pequeno, como um pergaminho, moeda, pedra preciosa, osso humano… Cada selo contém um ritual. Para ativar um selo, você deve empunhá-lo e ler os sigilos em voz alta. Isso exige uma ação padrão ou a ação necessária para conjurar o ritual, o que for maior. Você também deve conhecer o ritual inscrito nele ou passar em um teste de Ocultismo (DT 20 + custo em PE do ritual). Quando o selo é ativado, o ritual é conjurado e o selo se desfaz em cinzas. Você sofre os efeitos das regras “O Custo do Paranormal” e “Invocando o Medo” (veja a página 121), caso aplicáveis, e toma quaisquer decisões exigidas pelo ritual, como se o tivesse conjurado você mesmo. Caso conheça o ritual, você pode aplicar quaisquer habilidades que possua que se aplicariam aos seus próprios rituais, e pode usar versões avançadas dele, pagando o custo adicional em pontos de esforço (e apenas o custo adicional). Você não precisa de componentes ritualísticos para ativar um selo, o que o torna um objeto bastante útil para ocultistas em certas situações. A categoria de um selo é igual ao círculo do ritual contido nele: categoria I para rituais de 1º círculo, categoria II para rituais de 2º círculo, e assim por diante.
+
+## Arpão do Pescador
+Um arpão de pesca rústico, sujo de sangue originado de um pacto com o Diabo. É uma arma simples corpo a corpo e de uma mão, que pode ser arremessada em alcance curto. Ela causa 1d8 pontos de dano de perfuração mais 1d12 pontos de dano de Sangue e tem crítico 20/x3. Se acertar um ataque de arremesso com o arpão, você dificulta a movimentação do alvo. Ele fica lento até remover o arpão de seu corpo, o que exige gastar uma ação padrão e passar em um teste de Atletismo (DT For).
+
+## Combustível de Sangue
+Um tanque com combustível inflamável misturado com Sangue. Fabricar um combustível desse é um trabalho grotesco, mas o resultado é uma ferramenta poderosa contra criaturas de Conhecimento. Você pode gastar o Combustível de Sangue como munição para lança-chamas ou para encher galões. Fazer isso troca todo o dano do lança-chamas ou do galão (veja SaH, p. 41) para Sangue e aumenta todos os dados de dano em uma categoria (d6 vira d8, por exemplo).
+
+## Marreta Transtornada
+Uma marreta banhada em fluidos humanos e enrolada em espinhos foi amaldiçoada 6 vezes, através de 6 sacrifícios humanos, ao longo de 6 rituais de Sangue. Ela foi adorada, admirada e alimentada como um bebê do inferno. Uma arma tática corpo a corpo e de duas mãos. Ela causa 2d10 pontos de dano de impacto mais 2d12 pontos de dano de Sangue e tem crítico 20/x4, mas sempre que você empunha ou ataca com a arma, perde 1d6 PV. Quando faz um acerto crítico com essa arma, o alvo deve fazer um teste de Fortitude (DT For). Se falhar, algum osso na parte atingida se quebra, deixando o alvo fraco até receber cuidados prolongados em uma cena de interlúdio. Se ficar fraco novamente por causa desta arma, em vez disso, o alvo fica debilitado. Arpão do Pescador III Combustível de Sangue III Marreta Transtornada IV
+
+## Anel Invertido
+Um anel de aparência sinistra. Parece querer se prender ao seu dedo e torná-lo mais forte para que possa observá-lo sofrer por períodos mais longos. Se estiver usando o anel, quando sofrer dano causado por um nidere, você pode gastar uma reação e 2 PE para receber RD 4d10 contra esse dano.
+
+## Armaduras dos Couraças
+Armaduras dos Couraças As armaduras dos Couraças, chamadas de Armaduras de Guevara, contam como proteções pesadas amaldiçoadas de Sangue com aparências diversas e as seguintes características específicas: Defesa: +10, além de +1 para cada semana usando a armadura até o limite de +20. Categoria: III. Espaços: a armadura se movimenta com vontade própria, não pesando sobre o usuário e ocupando 0 espaços. Proficiência: a armadura se adapta ao alvo, dispensando a necessidade de ser proficiente em proteções pesadas. Resistências: usuário recebe RD balístico, impacto, perfuração 5, Sangue 10. Vulnerabilidade: usuário fica vulnerável a Morte. Especial: uma pessoa que toque uma dessas armaduras precisa fazer um teste de Vontade (role 6d6 para determinar a DT). Se falhar, um desejo incontrolável força a pessoa a equipá-la. Se passar, pode escolher equipá-la ou não. Uma pessoa equipada com a armadura precisa fazer um teste de Fortitude (DT 6d6). Se falhar, o Sangue poderá, inesperadamente, controlar a pessoa como e quando achar melhor. Se passar, fica imune ao controle do Sangue. Tentar tirar a armadura equipada é quase impossível. Um dos métodos envolve o usuário sofrer dano de Morte até ficar com 0 PV e ser removido de dentro da proteção maldita. Independente de sucessos ou falhas, todos os testes envolvendo a armadura devem ser repetidos após uma semana ou no início de uma nova missão (o que acontecer primeiro).
+
+## Motosserra de sangue (A açogueira)
+Essa motosserra inteiramente feita de carne, veias, órgãos e sangue de aparência grotesca e nojenta é uma arma de tortura e carnificina que causou mais dor do que qualquer outro objeto da história da humanidade, ao longo de gerações ela foi usada em um culto que tentava manifestar a besta do apocalipse, juntando centenas de toneladas de carne e restos humanos em uma pilha, e cada gota de sangue, cada célula e cada segundo de dor que constituia essa pilha, é obra da açogueira
+
+## Espada de conhecimento (A gnose)
+
+<!-- descricao pendente -->
+
+## Escopeta de energia (O Cataclísma)
+Essa escopeta translúcida feita de um plasma caótico é o resultado de um único soldado que durante a primeira guerra mundial perdeu sua sanidade por completo, ele passou dias e dias consecutivos rindo e matando tudo e todos que via, após tanta destruição e caos a escopeta se transformou, tremendo incontrolavelmente enquanto emana um brilho ofuscante, cada tiro dessa escopeta gera um resultado destruidor ou caótico, e há lendas que dizem que o portador dessa arma entrou em uma porta e nunca mais voltou... Essa escopeta tem alcance curto e causa 5d8 de dano de energia, ela possui crítico 17/x3, não usa munições e possui as seguintes habilidades EBAAAAA!: Quando você erra um ataque com o Cataclísma, ele dispara confetis ao inves de um tiro, isso restaura 1PE de quem o disparou e essa habilidade funciona apenas em cenas de combate KAABOOOM!: Quando você aperta o gatilho com mais força que o normal, o Cataclisma dispara uma explosão de energia ao invés de um tiro, todos os seres em um cone de 6m devem fazer um teste de reflexos, em caso de fracasso recebem 8d8 pontos de dano de energia, em caso de sucesso recebem apenas metade
+
+## Foice da Morte (O Obituário)
+Essa foice feita de ossos podres com uma lâmina totalmente negrac quarta-feira, 11 de fevereiro de 2026 15:38
+
+Expandindo o outro lado Página 33
+
+## Agrupador Ritualístico
+Um item pequeno — não maior que uma faca — e de aparência variada. Você pode gastar uma ação padrão para prender um componente ou um catalisador nele, e pode ter até quatro desses itens presos nele. Componentes e catalisadores presos no agrupador contam como empunhados, desde que o agrupador esteja sendo empunhado. Se você estiver empunhando o agrupador ritualístico, todos os componentes e catalisadores presos nele também contam como empunhados. Ocultistas usam este item para segurar vários componentes e catalisadores com uma só mão.
+
+## Amuleto Sinalizador de (elemento)
+Ao adquirir este amuleto preso a um cordão ou corrente, escolha um elemento (exceto Medo). Este item vestido emite um tênue sinal — pinga gotas vermelhas para Sangue, larga um rastro de fumaça para Morte (como um incenso), emite luz dourada para Conhecimento e muda de cor bruscamente para Energia — quando uma criatura do elemento respectivo entra em alcance longo dele, mesmo tendo paredes ou outros objetos no caminho.
+
+## Rubra
+Esta droga paranormal tem a aparência de um pó viscoso vermelho amarronzado. Você pode gastar uma ação de movimento para esfregar uma dose de rubra em uma ferida aberta (precisa estar com pelo menos 1 ponto de dano). Se fizer isso, a droga é absorvida e você recebe +5 em testes baseados em Força, Agilidade e Vigor e 10 pontos de vida temporários. No fim da cena, os bônus terminam e, a menos que consuma outra dose de rubra, você perde 1d3 pontos de atributos físicos (role 1d6 para cada ponto perdido; 1 - 2 Força, 3 - 4 Agilidade, 5 - 6 Vigor). Os pontos retornam após dormir em uma cena de interlúdio. Sempre que usa a droga, você deve fazer um teste de Vontade (DT 15 +2 para cada vez além da primeira que tiver usado a droga). Se falhar, fica insano por 1d3 rodadas, durante as quais vai tentar atacar os seres mais próximos de você, independente de quem sejam (ou gastar suas ações se aproximando deles, caso não consiga atacá-los de onde estiver). Se falhar no teste de Vontade por 10 ou mais, sua mente é destruída pela droga. Seu personagem passa a tentar atacar de forma animalesca qualquer pessoa próxima a ele, sem esperanças de voltar ao que era, e, se estiver em um local no qual a Membrana esteja fragilizada, pode até mesmo se tornar uma criatura do Outro Lado. Agrupador Ritualístico II Amuleto Sinalizador de <Elemento> II Rubra II
+
+## Granada de Tinta
+Uma granada caseira que espalha tintas coloridas e fosforescentes pelo ambiente, marcando os alvos e os tornando mais visíveis. Seres em um raio de 6m a partir do ponto de impacto ficam vulneráveis e sofrem –2d20 em Furtividade até o fim da cena (Reflexos DT Agi evita condição).
+
+## Emulsificante Químico
+Emulsificante Químico. Um emulsificante é uma substância que permite a mistura estável entre ingredientes que naturalmente não se misturam. O medicamento tem um efeito adicional. Ao aplicar essa modificação, você escolhe um efeito de outro medicamento de categoria igual ou menor que a deste medicamento (exceto itens amaldiçoados) que se ativará junto com o efeito principal. O efeito adicional deve ser diferente do efeito principal.
+
+## Potencializador Químico
+Potencializador Químico. Um potencializador é uma substância administrada em conjunto com um medicamento primário para aumentar a sua eficácia. Escolha uma das opções a seguir para melhorar o efeito do medicamento:
+
+o Se o medicamento fornecer bônus em testes, esse bônus aumenta em +5.
+
+o Se o medicamento fornecer pontos de vida temporários, o efeito aumenta em +2d8 PV temporários.
+
+o Se o medicamento recupera pontos de vida, o efeito aumenta em +2d8 PV.
+
+o Se o medicamento só funciona uma vez por cena, passa a funcionar duas vezes por cena.
+
+## Modificações para drones
+Quando um drone de combate tático é modificado, ele recebe um novo efeito de aliado drone. Por exemplo, um aliado drone espião pode receber a modificação drone inteligente e, com isso, ele passa a fornecer os bônus e as habilidades dos dois tipos. Cada modificação aumenta a categoria do drone de combate tático em I (até o limite de IV). Modificações com efeitos semelhantes não se acumulam.
+
+## Potência
+Este acessório aumenta a DT contra suas habilidades, poderes e rituais em +1.
+
+## Arsenal Secreto
+
+Durante uma missão, os agentes podem consultar o arsenal do veículo e repor seus equipamentos. Os personagens podem, mesmo após definirem seus equipamentos iniciais, visitar a van e escolher um único item entre armas, proteções, equipamentos gerais ou itens amaldiçoados de uma patente que possam acessar. O item escolhido será então entregue para o agente, como se tivesse sido guardado anteriormente. Essa ação pode ser feita somente três vezes por missão e os itens escolhidos não ocupam espaço na carga do veículo.
+
+## Aprimoramentos de Velocidade
+
+Em viagens, perseguições ou para determinar velocidade de deslocamento de manobra, o veículo fornece +5 em Pilotagem.
+
+## Bancos Reclináveis
+
+dormir dentro do veículo em um interlúdio é considerado como um descanso confortável, em vez de precário.
+
+## Estação de Trabalho
+
+escolha uma perícia (exceto Luta, Pilotagem e Pontaria). Todo teste realizado dentro do veículo que utilize a perícia escolhida recebe +2.
+
+## Janelas Blindadas
+
+Aumenta a RD do veículo em 5. Seres dentro do automóvel recebem cobertura total (em vez de apenas cobertura leve) mesmo após o veículo ser danificado, desde que ele esteja todo fechado.
+
+## Lataria Reforçada
+
+aumenta a Defesa do veículo em 5. Essa regalia pode ser adquirida duas vezes, para um total de +10 na Defesa.
+
+## Para-choques Letais
+
+Muda o dano causado ao atropelar um alvo para +2d6 por 1,5m percorrido. Além disso, aumenta a DT para desviar do atropelamento em +5. Se quiser, pode mudar o tipo de dano de impacto para corte ou perfuração no momento em que aplica essa regalia.
+
+## Quadro de Investigação
+
+fornece +5 em testes para revisar o caso durante um interlúdio.
+
+## Tração nas Quatro Rodas
+
+o veículo pode ignorar a penalidade em deslocamento por terreno difícil

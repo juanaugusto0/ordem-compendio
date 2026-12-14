@@ -12,9 +12,12 @@ Itens ligados ao Outro Lado, agrupados por categoria de requisição. A fonte e 
 | [Catalisadores ritualísticos: Perturbador](#catalisadores-ritualisticos-perturbador) | I | 0,5 |
 | [Catalisadores ritualísticos: Potencializador](#catalisadores-ritualisticos-potencializador) | I | 0,5 |
 | [Catalisadores ritualísticos: Prolongador](#catalisadores-ritualisticos-prolongador) | I | 0,5 |
-| [Dourado](#dourado) | I | 1 |
+| [Sal Dourado](#sal-dourado) | I | 1 |
 | [Pé de Coelho](#pe-de-coelho) | I | 1 |
 | [Valete da Salvação](#valete-da-salvacao) | I | 0,5 |
+| [Agrupador Ritualístico](#agrupador-ritualistico) | II | 1 |
+| [Amuleto Sinalizador de (elemento)](#amuleto-sinalizador-de-elemento) | II | 1 |
+| [Rubra](#rubra) | II | 1 |
 | [Amarras de (elemento)](#amarras-de-elemento) | II | 1 |
 | [Câmera de aura paranormal](#camera-de-aura-paranormal) | II | 1 |
 | [Emissor de pulsos paranormais](#emissor-de-pulsos-paranormais) | II | 1 |
@@ -24,6 +27,7 @@ Itens ligados ao Outro Lado, agrupados por categoria de requisição. A fonte e 
 | [Medidor de estabilidade da Membrana](#medidor-de-estabilidade-da-membrana) | II | 1 |
 | [Pendrive selado](#pendrive-selado) | II | 0,5 |
 | [Pé de Morto](#pe-de-morto) | II | 1 |
+| [Rubra](#rubra) | II | 1 |
 | [Scanner de manifestação paranormal de (elemento)](#scanner-de-manifestacao-paranormal-de-elemento) | II | 1 |
 | [Crânio Dominador](#cranio-dominador) | III | 1 |
 | [Gaiola do Corvo](#gaiola-do-corvo) | IV | 2 |
@@ -64,7 +68,7 @@ Quando você coloca algum material relacionado à uma criatura paranormal (roupa
 
 #### [Catalisadores ritualísticos: Ampliador](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Componentes ritualísticos que já foram alterados através de exposição paranormal e por isso são mais eficientes. Ao contrário de componentes comuns, um catalisador é consumido ao ser usado. Existem diversos tipos de catalisadores, uma para cada elemento. Você precisa estar empunhando um catalisador para usá-lo e só pode usar um catalisador por ritual. Por sua natureza, catalisadores não podem ser improvisados, como pela habilidade Improvisar Componentes, mas ainda podem ser fabricados em campo (SaH, p. 94).
 
@@ -76,7 +80,7 @@ Aumenta o alcance do ritual em um passo (apenas de curto para médio, de médio 
 
 #### [Catalisadores ritualísticos: Perturbador](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Componentes ritualísticos que já foram alterados através de exposição paranormal e por isso são mais eficientes. Ao contrário de componentes comuns, um catalisador é consumido ao ser usado. Existem diversos tipos de catalisadores, uma para cada elemento. Você precisa estar empunhando um catalisador para usá-lo e só pode usar um catalisador por ritual. Por sua natureza, catalisadores não podem ser improvisados, como pela habilidade Improvisar Componentes, mas ainda podem ser fabricados em campo (SaH, p. 94).
 
@@ -88,7 +92,7 @@ A DT para resistir ao ritual aumenta em +2.
 
 #### [Catalisadores ritualísticos: Potencializador](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Componentes ritualísticos que já foram alterados através de exposição paranormal e por isso são mais eficientes. Ao contrário de componentes comuns, um catalisador é consumido ao ser usado. Existem diversos tipos de catalisadores, uma para cada elemento. Você precisa estar empunhando um catalisador para usá-lo e só pode usar um catalisador por ritual. Por sua natureza, catalisadores não podem ser improvisados, como pela habilidade Improvisar Componentes, mas ainda podem ser fabricados em campo (SaH, p. 94).
 
@@ -100,7 +104,7 @@ O dano do ritual aumenta em um dado do mesmo tipo.
 
 #### [Catalisadores ritualísticos: Prolongador](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Componentes ritualísticos que já foram alterados através de exposição paranormal e por isso são mais eficientes. Ao contrário de componentes comuns, um catalisador é consumido ao ser usado. Existem diversos tipos de catalisadores, uma para cada elemento. Você precisa estar empunhando um catalisador para usá-lo e só pode usar um catalisador por ritual. Por sua natureza, catalisadores não podem ser improvisados, como pela habilidade Improvisar Componentes, mas ainda podem ser fabricados em campo (SaH, p. 94).
 
@@ -110,7 +114,7 @@ A duração do ritual dobra. Por exemplo, um Distorcer Aparência prolongado tem
 |:--:|
 | 0,5 |
 
-#### [Dourado](#lista-de-itens-paranormais)
+#### [Sal Dourado](#lista-de-itens-paranormais)
 
 `AS 7 · p. 79`
 
@@ -136,7 +140,7 @@ Este item deve ser vestido como uma vestimenta para ser usado. Uma vez por cena,
 
 #### [Valete da Salvação](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 45`
 
 Assim como um valete servia a seus senhores, esta carta — um valete de ouros pintada de dourado e coberta com sigilos de Conhecimento — serve para salvá-lo de uma situação complicada. Para usá-la, você deve gastar uma ação padrão para atirá-la ao ar. Ela então irá voar em alcance médio, apontando para a melhor rota de fuga dentro deste alcance, e deixará de existir. Se a carta for gasta em uma cena de perseguição (p. 90), você é bem-sucedido em uma ação de cortar caminho.
 
@@ -145,6 +149,26 @@ Assim como um valete servia a seus senhores, esta carta — um valete de ouros p
 | 0,5 |
 
 ### Categoria II
+
+#### [Agrupador Ritualístico](#lista-de-itens-paranormais)
+
+`AS 1 · p. 54`
+
+Um item pequeno — não maior que uma faca — e de aparência variada. Você pode gastar uma ação padrão para prender um componente ou um catalisador nele, e pode ter até quatro desses itens presos nele. Componentes e catalisadores presos no agrupador contam como empunhados, desde que o agrupador esteja sendo empunhado. Se você estiver empunhando o agrupador ritualístico, todos os componentes e catalisadores presos nele também contam como empunhados. Ocultistas usam este item para segurar vários componentes e catalisadores com uma só mão.
+
+| Espaços |
+|:--:|
+| 1 |
+
+#### [Amuleto Sinalizador de (elemento)](#lista-de-itens-paranormais)
+
+`AS 1 · p. 54`
+
+Ao adquirir este amuleto preso a um cordão ou corrente, escolha um elemento (exceto Medo). Este item vestido emite um tênue sinal — pinga gotas vermelhas para Sangue, larga um rastro de fumaça para Morte (como um incenso), emite luz dourada para Conhecimento e muda de cor bruscamente para Energia — quando uma criatura do elemento respectivo entra em alcance longo dele, mesmo tendo paredes ou outros objetos no caminho.
+
+| Espaços |
+|:--:|
+| 1 |
 
 #### [Amarras de (elemento)](#lista-de-itens-paranormais)
 
@@ -172,7 +196,7 @@ Esta câmera amaldiçoada com Energia possui sigilos de Conhecimento para captur
 
 #### [Emissor de pulsos paranormais](#lista-de-itens-paranormais)
 
-`OPRPG · p. 66`
+`OPRPG · p. 67`
 
 Esta pequena caixa coberta de sigilos foi desenvolvida para servir como uma “isca” de criaturas paranormais. Ativar a caixa gasta uma ação completa e 1 PE. A caixa emite um pulso de um elemento definido pelo ativador, que atrai criaturas do mesmo elemento e afasta criaturas do elemento oposto. As criaturas afetadas têm direito a um teste de Vontade (DT Pre) para evitar o efeito.
 
@@ -182,7 +206,7 @@ Esta pequena caixa coberta de sigilos foi desenvolvida para servir como uma “i
 
 #### [Escuta de ruídos paranormais](#lista-de-itens-paranormais)
 
-`OPRPG · p. 66`
+`OPRPG · p. 67`
 
 Este microfone funciona como um aparato espião, com a diferença que consegue captar ruídos paranormais. Ativar a escuta gasta uma ação completa e 2 PE e faz com que ela grave ruídos por até 24 horas. Ouvir a escuta fornece +5 em testes de Ocultismo para identificar criatura.
 
@@ -192,7 +216,7 @@ Este microfone funciona como um aparato espião, com a diferença que consegue c
 
 #### [Ligação Direta Infernal](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 44`
 
 Um amontoado de fios de cobre contaminados com Sangue e Energia. Você pode gastar uma ação completa para usar os fios para ligar um veículo automaticamente. Isso faz os fios invadirem os controles do veículo animando-o de forma paranormal; o veículo recebe resistência a dano 20 (cumulativa com qualquer RD que já possua) e imunidade a Sangue, e você recebe +5 em testes de Pilotagem para conduzi-lo. Entretanto, nesse estado o veículo tentará causar o máximo de confusão possível; as consequências de qualquer falha nos testes de Pilotagem são amplificadas a critério do mestre (de forma geral, qualquer dano ou penalidade causado por uma falha é dobrado). Remover a ligação direta infernal de um veículo é uma ação completa.
 
@@ -202,7 +226,7 @@ Um amontoado de fios de cobre contaminados com Sangue e Energia. Você pode gast
 
 #### [Medidor de Condição Vertebral](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · pp. 44-45`
 
 Este item grotesco é uma coluna vertebral sustentada por Lodo de Morte e revestida com cabos e fios de Energia. Para ser usado, deve ser conectado à coluna vertebral, em um procedimento que exige uma ação completa e causa profunda dor e agonia, deixando o usuário atordoado por uma rodada. O medidor conta como uma vestimenta que fornece +2 em Fortitude. Além disso, uma vez conectado ele se ilumina em cores que vão do vermelho, na base, passando por amarelo no centro até verde no topo. Essas cores indicam a saúde do usuário, sendo verde a melhor condição. Além disso, se o usuário estiver sob um efeito paranormal, o item emitirá pulsos de luz lilás. Por fim, as informações fornecidas pelo item concedem um bônus de +5 em testes de Medicina feitos para auxiliar o usuário.
 
@@ -212,7 +236,7 @@ Este item grotesco é uma coluna vertebral sustentada por Lodo de Morte e revest
 
 #### [Medidor de estabilidade da Membrana](#lista-de-itens-paranormais)
 
-`OPRPG · p. 66`
+`OPRPG · p. 67`
 
 Um dispositivo complexo, composto por diversos medidores — de temperatura, campo magnético, dilatação temporal… Um agente treinado em Ocultismo pode usar o medidor para avaliar o estado da Membrana em uma área (veja a página 97), o que indica a chance de uma entidade se manifestar nela. Um ambiente com valores racionais e constantes ao longo de algumas horas dificilmente originará uma criatura ou manifestação perigosa. Porém, se as leituras apresentarem dados inexplicáveis ou com grandes variações, o lugar poderá conter uma entidade. Apesar de ser um bom indicativo, o medidor não fornece respostas definitivas, já que um ambiente com a Membrana danificada ainda pode não ter sido afetado por manifestações, assim como um lugar com a Membrana protegida por conter uma criatura poderosa vinda de outro lugar.
 
@@ -222,7 +246,7 @@ Um dispositivo complexo, composto por diversos medidores — de temperatura, cam
 
 #### [Pendrive selado](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 45`
 
 Este dispositivo está gravado com sigilos dourados de Conhecimento. Graças à proteção desses sigilos, o pen drive não pode ser invadido ou afetado por rituais, seres e efeitos de Energia. Isso mantém seus arquivos protegidos, e permite que ele seja usado para invadir outros dispositivos sem ser contaminado pela entidade. Existem outros modelos de dispositivos selados, como HDs externos e celulares.
 
@@ -232,7 +256,7 @@ Este dispositivo está gravado com sigilos dourados de Conhecimento. Graças à 
 
 #### [Pé de Morto](#lista-de-itens-paranormais)
 
-`SaH · p. 40`
+`SaH · p. 45`
 
 Estas botas macabras foram costuradas com a pele de cadáveres amaldiçoados pela Morte. Com essa matéria grotesca, a bota mantém os passos do usuário leves e quase inaudíveis, como se ele fosse um fantasma se aproximando sem fazer barulho. Você recebe +5 em Furtividade e, em cenas de furtividade (SaH, p. 92), qualquer ação chamativa que envolva apenas se mover (como correr ou saltar) aumenta a visibilidade em apenas +1.
 
@@ -240,9 +264,19 @@ Estas botas macabras foram costuradas com a pele de cadáveres amaldiçoados pel
 |:--:|
 | 1 |
 
+#### [Rubra](#lista-de-itens-paranormais)
+
+`AS 1 · p. 54`
+
+Esta droga paranormal tem a aparência de um pó viscoso vermelho amarronzado. Você pode gastar uma ação de movimento para esfregar uma dose de rubra em uma ferida aberta (precisa estar com pelo menos 1 ponto de dano). Se fizer isso, a droga é absorvida e você recebe +5 em testes baseados em Força, Agilidade e Vigor e 10 pontos de vida temporários. No fim da cena, os bônus terminam e, a menos que consuma outra dose de rubra, você perde 1d3 pontos de atributos físicos (role 1d6 para cada ponto perdido; 1 - 2 Força, 3 - 4 Agilidade, 5 - 6 Vigor). Os pontos retornam após dormir em uma cena de interlúdio. Sempre que usa a droga, você deve fazer um teste de Vontade (DT 15 +2 para cada vez além da primeira que tiver usado a droga). Se falhar, fica insano por 1d3 rodadas, durante as quais vai tentar atacar os seres mais próximos de você, independente de quem sejam (ou gastar suas ações se aproximando deles, caso não consiga atacá-los de onde estiver). Se falhar no teste de Vontade por 10 ou mais, sua mente é destruída pela droga. Seu personagem passa a tentar atacar de forma animalesca qualquer pessoa próxima a ele, sem esperanças de voltar ao que era, e, se estiver em um local no qual a Membrana esteja fragilizada, pode até mesmo se tornar uma criatura do Outro Lado. Agrupador Ritualístico II Amuleto Sinalizador de <Elemento> II Rubra II
+
+| Espaços |
+|:--:|
+| 1 |
+
 #### [Scanner de manifestação paranormal de (elemento)](#lista-de-itens-paranormais)
 
-`OPRPG · p. 66`
+`OPRPG · p. 67`
 
 Este item é composto por um dispositivo conectado a pequenos objetos amaldiçoados de uma entidade específica e adornado com uma série de sigilos. Ativar o scanner é uma ação padrão. Quando ativado, o scanner consome 1 PE por rodada do usuário, que sempre sabe a direção de todas as manifestações paranormais ativas (rituais, criaturas, itens amaldiçoados etc.) do elemento escolhido em alcance longo. Se o elemento principal de uma criatura for outro, mas ela tiver como complemento o elemento escolhido do scanner, também será detectada.
 

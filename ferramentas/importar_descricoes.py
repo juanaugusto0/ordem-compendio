@@ -212,7 +212,7 @@ def gravar(pagina: Path, nome: str, texto: str) -> str:
 
 def gerar_relatorio(indice: dict[str, list[dict]], entrada: Path, titulo: str) -> str:
     itens = sorted(
-        (registro[0] for nome, registros in indice.items() if not nome.startswith("_") for registro in registros),
+        (registro for nome, registros in indice.items() if not nome.startswith("_") for registro in registros),
         key=lambda d: (d["pagina"].stem, d["inicio"]),
     )
     faltando = []
@@ -241,7 +241,11 @@ def gerar_relatorio(indice: dict[str, list[dict]], entrada: Path, titulo: str) -
             if TABELA.match(linhas_pagina[i]):
                 fim = i
                 break
-        trecho = [l for l in linhas_pagina[inicio_texto:fim] if l.strip()]
+        trecho = [
+            l
+            for l in linhas_pagina[inicio_texto:fim]
+            if l.strip() and not l.strip().startswith("<!--")
+        ]
         tem = bool(trecho) and not any(TABELA.match(l) for l in trecho)
         if tem:
             prontos += 1
@@ -342,9 +346,11 @@ def principal() -> int:
             print(f"  - {erro}")
 
     if args.relatorio and not args.check:
-        RELATORIO.parent.mkdir(parents=True, exist_ok=True)
-        RELATORIO.write_text(gerar_relatorio(indexar()), encoding="utf-8", newline="\n")
-        print(f"\nrelatorio: {RELATORIO.relative_to(RAIZ)}")
+        args.relatorio.parent.mkdir(parents=True, exist_ok=True)
+        args.relatorio.write_text(
+            gerar_relatorio(indexar(args.paginas), args.arquivo, args.titulo), encoding="utf-8", newline="\n"
+        )
+        print(f"\nrelatorio: {args.relatorio.resolve().relative_to(RAIZ)}")
 
     print()
     print(f"{len(aplicados)} item(ns) {'validado(s)' if args.check else 'gravado(s)'}, "

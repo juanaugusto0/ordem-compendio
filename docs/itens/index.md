@@ -13,6 +13,7 @@ fosse um livro só, e a etiqueta de cada item diz de onde ele veio.
 | [Equipamento geral](equipamento-geral.md) | Acessórios, explosivos, itens operacionais e medicamentos |
 | [Itens paranormais](itens-paranormais.md) | Equipamento ligado ao Outro Lado, sem maldição |
 | [Itens amaldiçoados](itens-amaldicoados.md) | Maldições e itens amaldiçoados especiais |
+| [Veículos](veiculos.md) | Veículos de viagem e operacionais, com regalias |
 
 ## Fontes
 

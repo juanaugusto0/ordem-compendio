@@ -53,7 +53,7 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | [Maça](#maca) | I | 2d4 | x2 | — | I | 1 |
 | [Montante](#montante) | I | 2d6 | 19 | — | C | 2 |
 | [Motosserra](#motosserra) | I | 3d6 | x2 | — | C | 2 |
-| [Picareta](#picareta) | I | 1d6 | x4 | — | P | 1 |
+| [Picareta](#picareta) | 0 | 1d6 | x4 | — | P | 1 |
 | [Machado Tático](#machado-tatico) | II | 1d8 | x3 | Curto | C | 1 |
 
 ### Armas táticas — à distância {#lista-armas-taticas-a-distancia}
@@ -69,11 +69,11 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | [Submetralhadora](#submetralhadora) | I | 2d6 | 19/x3 | Curto | B | 1 |
 | [Espingarda de cano duplo](#espingarda-de-cano-duplo) | II | 4d6 | x3 | Curto | B | 2 |
 | [Fuzil de Assalto](#fuzil-de-assalto) | II | 2d10 | 19/x3 | Médio | B | 2 |
-| [Granadas Portátil](#granadas-portatil) | II | — | — | — | — | 1 |
+| [Lançador de Granadas Portátil](#lancador-de-granadas-portatil) | II | — | — | — | — | 1 |
 | [Lançador de Granadas](#lancador-de-granadas) | II | — | — | Longo | — | 2 |
 | [Pistola Taser](#pistola-taser) | II | 2d6 | x3 | Curto | E | 1 |
 | [Fuzil de Precisão](#fuzil-de-precisao) | III | 2d10 | 19/x3 | Longo | B | 2 |
-| [Marksman Rifle](#marksman-rifle) | III | 2d10 | 19/x3 | Médio | B | 3 |
+| [Designated Marksman Rifle](#designated-marksman-rifle) | III | 2d10 | 19/x3 | Médio | B | 3 |
 
 ### Armas pesadas — à distância {#lista-armas-pesadas-a-distancia}
 
@@ -83,6 +83,10 @@ As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de req
 | [Bazuca](#bazuca) | III | 10d8 | x2 | Médio | I | 2 |
 | [Lança-chamas](#lanca-chamas) | III | 6d6 | x2 | Curto | Fogo | 2 |
 | [Lança-nitrogênio](#lanca-nitrogenio) | III | 6d6 | x2 | Curto | Frio | 2 |
+| [Foice da Morte (O Obituário)](#foice-da-morte-o-obituario) | IV | — | — | — | C | 2 |
+| [Escopeta de energia (O Cataclísma)](#escopeta-de-energia-o-cataclisma) | IV | 5d8 | 17/x3 | Curto | E | 2 |
+| [Espada de conhecimento (A gnose)](#espada-de-conhecimento-a-gnose) | IV | — | — | — | C | 2 |
+| [Motosserra de sangue (A açogueira)](#motosserra-de-sangue-a-acogueira) | IV | — | — | — | C | 2 |
 
 ### Munições {#lista-municoes}
 
@@ -196,7 +200,7 @@ Esta arma da antiguidade exige uma ação de movimento para ser recarregada a ca
 
 #### [Estilingue](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Originalmente usado para caçar passarinhos, estilingues evoluíram em formato e composição. Ao contrário de outras armas de disparo, permite que você aplique seu valor de Força às rolagens de dano. Um estilingue dispara bolinhas que podem ser reaproveitadas e, na falta destas, você pode usar pedrinhas como munição; um pacote de bolinhas dura uma missão inteira, tem categoria 0 e ocupa o mesmo espaço do estilingue. Um estilingue também pode lançar granadas; fazer isso permite arremessar uma granada em alcance longo.
 
@@ -206,7 +210,7 @@ Originalmente usado para caçar passarinhos, estilingues evoluíram em formato e
 
 #### [Pregador pneumático](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Outra ferramenta que pode ser empregada como arma em uma situação extrema, um pregador pneumático é um aparelho semelhante a uma pistola que dispara pregos sob pressão. Embora seja um dispositivo mecânico, ele conta como uma arma de fogo para seus poderes que afetam armas deste tipo. Um pregador armazena 300 pregos em rolo, o suficiente para durar uma missão inteira.
 
@@ -248,7 +252,7 @@ A arma de fogo mais comum, e uma das mais confiáveis.
 
 #### [Revólver compacto](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Uma arma de baixo calibre, projetada para ser facilmente escondida no corpo. Se for treinado em Crime, você consegue carregar uma dessas armas sem que ela ocupe um espaço.
 
@@ -282,7 +286,7 @@ Um pedaço de corrente grossa pode ser usado como uma arma bastante efetiva. A c
 
 #### [Gancho de carne](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Usado para pendurar carne em frigoríficos, este gancho metálico pode servir como arma. Também pode ser amarrado a um pedaço de corda ou corrente; isso aumenta seu alcance para 4,5m e o transforma em um item de espaço 2.
 
@@ -324,7 +328,7 @@ Um machado grande e pesado, usado no corte de árvores largas.
 
 #### [Bastão policial](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Essencialmente um bastão com uma guarda lateral, esta é a arma branca de uso padrão da maioria das forças policiais. Além de desferir golpes contundentes, pode ser usada para aparar ataques; quando usa a ação especial esquiva com um bastão policial, o bônus que você recebe na Defesa aumenta em +1. Um bastão policial é uma arma ágil.
 
@@ -344,7 +348,7 @@ Uma arma medieval, como uma espada longa dos cavaleiros europeus ou uma cimitarr
 
 #### [Faca tática](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Uma faca balanceada para contra-ataques rápidos e bloqueios. Se usada na ação especial contra-ataque, fornece +2 no teste de ataque para contra-atacar. Se usada na ação especial bloqueio, você pode gastar 2 PE e sacrificar a faca tática para aumentar a RD do bloqueio em +20. A faca tática é uma arma ágil e pode ser arremessada.
 
@@ -448,7 +452,7 @@ Uma ferramenta capaz de causar ferimentos profundos; sempre que rolar um 6 em um
 
 #### [Picareta](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Essencialmente uma ferramenta de mineração e demolição, uma picareta pode ser empregada em combate na falta de armas apropriadas.
 
@@ -528,7 +532,7 @@ Uma versão de calibre superior da tradicional pistola. Sua potência e recuo im
 
 #### [Shuriken](#lista-de-armas)
 
-`SaH · p. 38`
+`SaH · p. 37`
 
 Pequenos projéteis metálicos em forma de estrelas ou dardos, usados por artistas marciais (e fãs de ninjas). Se for veterano em Pontaria, uma vez por rodada, quando ataca com uma shuriken, você poderá gastar 1 PE para fazer um ataque adicional de shuriken contra o mesmo alvo. Uma única shuriken representa um "pacote" suficiente para duas cenas (ou 10 shurikens, se estiver usando a regra opcional de contagem de munição).
 
@@ -568,7 +572,7 @@ A arma de fogo padrão da maioria dos exércitos modernos. É uma arma automáti
 |:--:|:--:|:--:|:--:|:--:|
 | 2d10 | 19/x3 | Médio | B | 2 |
 
-#### [Granadas Portátil](#lista-de-armas)
+#### [Lançador de Granadas Portátil](#lista-de-armas)
 
 `AS 9 · p. 47`
 
@@ -620,7 +624,7 @@ Esta arma de fogo de uso militar é projetada para disparos longos e precisos. S
 |:--:|:--:|:--:|:--:|:--:|
 | 2d10 | 19/x3 | Longo | B | 2 |
 
-#### [Marksman Rifle](#lista-de-armas)
+#### [Designated Marksman Rifle](#lista-de-armas)
 
 `AS 9 · p. 43`
 
@@ -683,6 +687,48 @@ O lança-nitrogênio usa combustível (OPRPG, p. 59) como munição, assim como 
 | Dano | Crítico | Alcance | Tipo | Espaços |
 |:--:|:--:|:--:|:--:|:--:|
 | 6d6 | x2 | Curto | Frio | 2 |
+
+#### [Motosserra de sangue (A açogueira)](#lista-de-armas)
+
+`HB · p. 33`
+
+Essa motosserra inteiramente feita de carne, veias, órgãos e sangue de aparência grotesca e nojenta é uma arma de tortura e carnificina que causou mais dor do que qualquer outro objeto da história da humanidade, ao longo de gerações ela foi usada em um culto que tentava manifestar a besta do apocalipse, juntando centenas de toneladas de carne e restos humanos em uma pilha, e cada gota de sangue, cada célula e cada segundo de dor que constituia essa pilha, é obra da açogueira
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| — | — | — | C | 2 |
+
+#### [Espada de conhecimento (A gnose)](#lista-de-armas)
+
+`HB · p. 33`
+
+<!-- item homebrew categoria IV; descricao pendente (cole em descricoes/itens.md) -->
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| — | — | — | C | 2 |
+
+#### [Escopeta de energia (O Cataclísma)](#lista-de-armas)
+
+`HB · p. 33`
+
+Essa escopeta translúcida feita de um plasma caótico é o resultado de um único soldado que durante a primeira guerra mundial perdeu sua sanidade por completo, ele passou dias e dias consecutivos rindo e matando tudo e todos que via, após tanta destruição e caos a escopeta se transformou, tremendo incontrolavelmente enquanto emana um brilho ofuscante, cada tiro dessa escopeta gera um resultado destruidor ou caótico, e há lendas que dizem que o portador dessa arma entrou em uma porta e nunca mais voltou... Essa escopeta tem alcance curto e causa 5d8 de dano de energia, ela possui crítico 17/x3, não usa munições e possui as seguintes habilidades EBAAAAA!: Quando você erra um ataque com o Cataclísma, ele dispara confetis ao inves de um tiro, isso restaura 1PE de quem o disparou e essa habilidade funciona apenas em cenas de combate KAABOOOM!: Quando você aperta o gatilho com mais força que o normal, o Cataclisma dispara uma explosão de energia ao invés de um tiro, todos os seres em um cone de 6m devem fazer um teste de reflexos, em caso de fracasso recebem 8d8 pontos de dano de energia, em caso de sucesso recebem apenas metade
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| 5d8 | 17/x3 | Curto | E | 2 |
+
+#### [Foice da Morte (O Obituário)](#lista-de-armas)
+
+`HB · p. 33`
+
+Essa foice feita de ossos podres com uma lâmina totalmente negrac quarta-feira, 11 de fevereiro de 2026 15:38
+
+Expandindo o outro lado Página 33
+
+| Dano | Crítico | Alcance | Tipo | Espaços |
+|:--:|:--:|:--:|:--:|:--:|
+| — | — | — | C | 2 |
 
 ## Munições
 
@@ -790,38 +836,66 @@ Ao escolher seu equipamento no início de uma missão, você pode requisitar arm
 
 #### [Certeira](#modificacoes-de-armas)
 
++2 em testes de ataque.
+
 #### [Cruel](#modificacoes-de-armas)
+
++2 em rolagens de dano.
 
 #### [Discreta](#modificacoes-de-armas)
 
++5 em testes para ser ocultada e reduz o espaço em –1.
+
 #### [Perigosa](#modificacoes-de-armas)
 
++2 em margem de ameaça.
+
 #### [Tática](#modificacoes-de-armas)
+
+Pode sacar como ação livre.
 
 ### Armas de fogo
 
 #### [Alongada](#modificacoes-de-armas)
 
++2 em testes de ataque.
+
 #### [Calibre Grosso](#modificacoes-de-armas)
 
+Aumenta o dano em mais um dado do mesmo tipo.
+
 #### [Compensador](#modificacoes-de-armas)
+
+Anula penalidade por rajadas.
 
 #### [Discreta](#modificacoes-de-armas)
 
 #### [Ferrolho Automático](#modificacoes-de-armas)
 
+A arma se torna automática.
+
 #### [Mira Laser](#modificacoes-de-armas)
+
++2 em margem de ameaça
 
 #### [Mira Telescópica](#modificacoes-de-armas)
 
+Aumenta alcance da arma e da habilidade Ataque Furtivo.
+
 #### [Silenciador](#modificacoes-de-armas)
+
+Reduz em –5 a penalidade em Furtividade para se esconder após atacar.
 
 #### [Tática](#modificacoes-de-armas)
 
 #### [Visão de Calor](#modificacoes-de-armas)
 
+Ignora camuflagem.
+
 ### Munições
 
 #### [Dum Dum](#modificacoes-de-armas)
+
++1 em multiplicador de crítico
 
 #### [Explosiva](#modificacoes-de-armas)
