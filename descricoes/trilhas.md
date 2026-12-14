@@ -1,7 +1,6 @@
 # Descrições das trilhas
 
-Cole o texto de cada trilha e de cada habilidade abaixo do título corresponde.
-O formato é o mesmo de `descricoes/itens.md`; deixe em branco o que ainda não colou.
+Cole o texto de cada trilha sob o `##` e o de cada habilidade sob o `###`.
 
 ```text
 python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descricoes/trilhas.md --check
@@ -75,6 +74,66 @@ A categoria da arma favorita passa a ser reduzida em III, ela recebe +2 na marge
 
 ### Inquebrável
 
+## Agente Secreto
+
+### Carteirada
+
+### O Sorriso
+
+### Método Investigativo
+
+### Multifacetado
+
+## Caçador
+
+### Rastrear o Paranormal
+
+### Estudar Fraquezas
+
+### Atacar das Sombras
+
+### Estudar a Presa
+
+## Monstruoso
+
+### Ser Amaldiçoado
+
+### Ser Macabro
+
+### Ser Assustador
+
+### Ser Aterrorizante
+
+## Incursor
+
+### CQB
+
+### Entrada Explosiva
+
+### Proteger Reféns
+
+### Alvo-prioritário
+
+## Monstruoso (variante) @combatente
+
+### Ser Experimentado
+
+### Ser Testado
+
+### Ser Expurgado
+
+### Ser Apavorante
+
+## Combatente Performático
+
+### Ensaio @combatente
+
+### Frase de Efeito @combatente
+
+### Mosh Pit @combatente
+
+### Rítmo Contagiante @combatente
+
 # Especialista
 
 ## Atirador de Elite
@@ -127,6 +186,76 @@ A categoria da arma favorita passa a ser reduzida em III, ela recebe +2 na marge
 
 ### Preparado para Tudo
 
+## Bibliotecário
+
+### Conhecimento Prático
+
+### Leitor Contumaz
+
+### Rato de Biblioteca
+
+### A Força do Saber
+
+## Perseverante
+
+### Soluções Improvisadas
+
+### Fuga Obstinada
+
+### Determinação Inquestionável
+
+### Só Mais um Passo
+
+## Muambeiro
+
+### Mascate
+
+### Fabricação Própria
+
+### Laboratório de Campo
+
+### Achado Conveniente
+
+## Granadeiro Blaster
+
+### Meus Bebês
+
+### O Calor do Momento
+
+### Fogo Amigo
+
+### Memória Muscular
+
+## Piloto de Drone
+
+### Companheiro Drone
+
+### Protetor dos Drones
+
+### Ás dos Drones
+
+### Mestre dos Drones
+
+## Monstruoso (variante) @especialista
+
+### Ser Escarificado @especialista
+
+### Ser Perfurado @especialista
+
+### Ser Rasgado @especialista
+
+### Ser Mutiliado @especialista
+
+## Especialista Performático
+
+### Ensaio @especialista
+
+### Frase de Efeito @especialista
+
+### Mosh Pit @especialista
+
+### Rítmo Contagiante @especialista
+
 # Ocultista
 
 ## Conduíte
@@ -178,3 +307,73 @@ A categoria da arma favorita passa a ser reduzida em III, ela recebe +2 na marge
 ### Conjuração Marcial
 
 ### Lâmina do Medo
+
+## Exorcista
+
+### Revelação do Mal
+
+### Poder da Fé
+
+### Parareligiosidade
+
+### Chagas da Resistência
+
+## Possuído
+
+### Poder Não Desejado
+
+### As Sombras Dentro de Mim
+
+### Ele Me Ensina
+
+### Tornamo-nos Um
+
+## Parapsicólogo
+
+### Terapia
+
+### Palavras-chave
+
+### Reprogramação Mental
+
+### A Sanidade Está Lá Fora
+
+## Maledictólogo
+
+### Identificação Macabra
+
+### Compreensão de Maldições
+
+### Reproduzir Maldição
+
+### Maldição Suprema
+
+## Criptologista do Oculto
+
+### Método Intuitivo
+
+### Caligrafia Eficiente
+
+### Decifrar à Distância
+
+### Selo Supremo
+
+## Monstruoso (variante) @ocultista
+
+### Ser Escarificado @ocultista
+
+### Ser Perfurado @ocultista
+
+### Ser Rasgado @ocultista
+
+### Ser Mutiliado @ocultista
+
+## Ocultista Performático
+
+### Ensaio @ocultista
+
+### Frase de Efeito @ocultista
+
+### Mosh Pit @ocultista
+
+### Rítmo Contagiante @ocultista

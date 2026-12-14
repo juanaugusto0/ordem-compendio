@@ -5,6 +5,8 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-13 | Trilhas expandidas para todas as fontes: 35 fichas nas três classes, cobrindo SaH (9), AS 01, AS 03, AS 04, AS 05, AS 07 e AS 09. Performático aparece nas três classes (trilha geral) e Monstruoso nas três versões. |
+| 2026-12-13 | Importador passou a aceitar `Nome @pagina` para nomes repetidos entre classes. |
 | 2026-12-13 | Criada a página de origens (página única): 26 origens com quadro 2d20, perícias treinadas e poder. |
 | 2026-12-13 | Descrições de Acadêmico, Agente de Saúde e dos poderes Saber é Poder e Técnica Medicinal adicionadas. |
 | 2026-12-13 | Trilhas do OPRPG estruturadas em uma página por classe: 15 trilhas e 60 habilidades, com quadro de NEX no topo e as habilidades fora do índice lateral. |

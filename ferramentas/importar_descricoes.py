@@ -293,7 +293,13 @@ def principal() -> int:
             continue
         vistos[identificador] = linha
 
-        registros = indice.get(identificador, [])
+        nome_base = nome.rsplit("@", 1)[0].strip() if "@" in nome else nome
+        registros = indice.get(chave(nome_base), [])
+        if registros and len(registros) > 1 and "@" in nome:
+            alvo = nome.rsplit("@", 1)[1].strip().lower()
+            filtrados = [r for r in registros if r["pagina"].stem == alvo]
+            if filtrados:
+                registros = filtrados
         if not registros:
             sugestao = sugerir(identificador, indice)
             erros.append(
@@ -308,7 +314,9 @@ def principal() -> int:
                 registros = especificos
         if len(registros) > 1:
             locais = ", ".join(f"{r['pagina'].stem}:{r['inicio'] + 1}" for r in registros)
-            erros.append(f'linha {linha}: "{nome}" existe em mais de um lugar ({locais})')
+            paginas = ", ".join(sorted({r["pagina"].stem for r in registros}))
+            erros.append(f'linha {linha}: "{nome}" existe em mais de um lugar ({locais}); '
+                         f'use "{nome} @pagina" com uma destas: {paginas}')
             continue
 
         if not entrada["texto"].strip():
@@ -323,7 +331,8 @@ def principal() -> int:
         if args.check:
             aplicados.append((nome, "ok"))
         else:
-            aplicados.append((nome, gravar(registros[0]["pagina"], registros[0]["nome"], entrada["texto"])))
+            limpo = nome.rsplit("@", 1)[0].strip() if "@" in nome else nome
+            aplicados.append((limpo, gravar(registros[0]["pagina"], registros[0]["nome"], entrada["texto"])))
 
     for nome, acao in aplicados:
         print(f"  {acao:<11} {nome}")

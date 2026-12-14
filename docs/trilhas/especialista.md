@@ -1,18 +1,25 @@
 # Especialista
 
-As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX 10%, 40%, 65% e 99%.
+Todas as trilhas de especialista, de todas as fontes, com as habilidades de cada NEX.
 
-`OPRPG · pp. 30-31`
+Fontes: `AS 3`, `AS 4`, `AS 7`, `AS 9`, `OPRPG`, `SaH`
 
 ## Lista de trilhas {#lista-de-trilhas}
 
-| Trilha | NEX 10% | NEX 40% | NEX 65% | NEX 99% |
-|:--|:--|:--|:--|:--|
-| [Atirador de Elite](#atirador-de-elite) | Mira de Elite | Disparo Letal | Disparo Impactante | Atirar para Matar |
-| [Infiltrador](#infiltrador) | Ataque Furtivo | Gatuno | Assassinar | Sombra Fugaz |
-| [Médico de Campo](#medico-de-campo) | Paramédico | Equipe de Trauma | Resgate | Reanimação |
-| [Negociador](#negociador) | Eloquência | Discurso Motivador | Eu Conheço um Cara | Truque de Mestre |
-| [Técnico](#tecnico) | Inventário Otimizado | Remendão | Improvisar | Preparado para Tudo |
+| Trilha | Fonte | NEX 10% | NEX 40% | NEX 65% | NEX 99% |
+|:--|:--:|:--|:--|:--|:--|
+| [Atirador de Elite](#atirador-de-elite) | OPRPG | Mira de Elite | Disparo Letal | Disparo Impactante | Atirar para Matar |
+| [Infiltrador](#infiltrador) | OPRPG | Ataque Furtivo | Gatuno | Assassinar | Sombra Fugaz |
+| [Médico de Campo](#medico-de-campo) | OPRPG | Paramédico | Equipe de Trauma | Resgate | Reanimação |
+| [Negociador](#negociador) | OPRPG | Eloquência | Discurso Motivador | Eu Conheço um Cara | Truque de Mestre |
+| [Técnico](#tecnico) | OPRPG | Inventário Otimizado | Remendão | Improvisar | Preparado para Tudo |
+| [Bibliotecário](#bibliotecario) | SaH | Conhecimento Prático | Leitor Contumaz | Rato de Biblioteca | A Força do Saber |
+| [Perseverante](#perseverante) | SaH | Soluções Improvisadas | Fuga Obstinada | Determinação Inquestionável | Só Mais um Passo |
+| [Muambeiro](#muambeiro) | SaH | Mascate | Fabricação Própria | Laboratório de Campo | Achado Conveniente |
+| [Granadeiro Blaster](#granadeiro-blaster) | AS 4 | Meus Bebês | O Calor do Momento | Fogo Amigo | Memória Muscular |
+| [Piloto de Drone](#piloto-de-drone) | AS 9 | Companheiro Drone | Protetor dos Drones | Ás dos Drones | Mestre dos Drones |
+| [Monstruoso (variante)](#monstruoso-variante) | AS 7 | Ser Escarificado | Ser Perfurado | Ser Rasgado | Ser Mutiliado |
+| [Especialista Performático](#especialista-performatico) | AS 3 | Ensaio | Frase de Efeito | Mosh Pit | Rítmo Contagiante |
 
 ## [Atirador de Elite](#lista-de-trilhas)
 
@@ -71,9 +78,6 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 ## [Médico de Campo](#lista-de-trilhas)
 
 `OPRPG · p. 31`
-
-!!! warning "Especial"
-    Requer treinamento em Medicina e um kit de medicina em mãos para usar as habilidades desta trilha.
 
 | NEX | Habilidade |
 |:--:|:--|
@@ -151,3 +155,198 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 <h4 id="preparado-para-tudo"><a href="#tecnico">Preparado para Tudo</a></h4>
 
 `OPRPG · p. 31`
+
+## [Bibliotecário](#lista-de-trilhas)
+
+`SaH · p. 23`
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Conhecimento Prático](#conhecimento-pratico) |
+| 40% | [Leitor Contumaz](#leitor-contumaz) |
+| 65% | [Rato de Biblioteca](#rato-de-biblioteca) |
+| 99% | [A Força do Saber](#a-forca-do-saber) |
+
+<h4 id="conhecimento-pratico"><a href="#bibliotecario">Conhecimento Prático</a></h4>
+
+`SaH · p. 23`
+
+<h4 id="leitor-contumaz"><a href="#bibliotecario">Leitor Contumaz</a></h4>
+
+`SaH · p. 23`
+
+<h4 id="rato-de-biblioteca"><a href="#bibliotecario">Rato de Biblioteca</a></h4>
+
+`SaH · p. 23`
+
+<h4 id="a-forca-do-saber"><a href="#bibliotecario">A Força do Saber</a></h4>
+
+`SaH · p. 23`
+
+## [Perseverante](#lista-de-trilhas)
+
+`SaH · p. 24`
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Soluções Improvisadas](#solucoes-improvisadas) |
+| 40% | [Fuga Obstinada](#fuga-obstinada) |
+| 65% | [Determinação Inquestionável](#determinacao-inquestionavel) |
+| 99% | [Só Mais um Passo](#so-mais-um-passo) |
+
+<h4 id="solucoes-improvisadas"><a href="#perseverante">Soluções Improvisadas</a></h4>
+
+`SaH · p. 24`
+
+<h4 id="fuga-obstinada"><a href="#perseverante">Fuga Obstinada</a></h4>
+
+`SaH · p. 24`
+
+<h4 id="determinacao-inquestionavel"><a href="#perseverante">Determinação Inquestionável</a></h4>
+
+`SaH · p. 24`
+
+<h4 id="so-mais-um-passo"><a href="#perseverante">Só Mais um Passo</a></h4>
+
+`SaH · p. 24`
+
+## [Muambeiro](#lista-de-trilhas)
+
+`SaH · p. 25`
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Mascate](#mascate) |
+| 40% | [Fabricação Própria](#fabricacao-propria) |
+| 65% | [Laboratório de Campo](#laboratorio-de-campo) |
+| 99% | [Achado Conveniente](#achado-conveniente) |
+
+<h4 id="mascate"><a href="#muambeiro">Mascate</a></h4>
+
+`SaH · p. 25`
+
+<h4 id="fabricacao-propria"><a href="#muambeiro">Fabricação Própria</a></h4>
+
+`SaH · p. 25`
+
+<h4 id="laboratorio-de-campo"><a href="#muambeiro">Laboratório de Campo</a></h4>
+
+`SaH · p. 25`
+
+<h4 id="achado-conveniente"><a href="#muambeiro">Achado Conveniente</a></h4>
+
+`SaH · p. 25`
+
+## [Granadeiro Blaster](#lista-de-trilhas)
+
+`AS 4 · p. 68`
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Meus Bebês](#meus-bebes) |
+| 40% | [O Calor do Momento](#o-calor-do-momento) |
+| 65% | [Fogo Amigo](#fogo-amigo) |
+| 99% | [Memória Muscular](#memoria-muscular) |
+
+<h4 id="meus-bebes"><a href="#granadeiro-blaster">Meus Bebês</a></h4>
+
+`AS 4 · p. 68`
+
+<h4 id="o-calor-do-momento"><a href="#granadeiro-blaster">O Calor do Momento</a></h4>
+
+`AS 4 · p. 68`
+
+<h4 id="fogo-amigo"><a href="#granadeiro-blaster">Fogo Amigo</a></h4>
+
+`AS 4 · p. 68`
+
+<h4 id="memoria-muscular"><a href="#granadeiro-blaster">Memória Muscular</a></h4>
+
+`AS 4 · p. 68`
+
+## [Piloto de Drone](#lista-de-trilhas)
+
+`AS 9 · p. 41`
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Companheiro Drone](#companheiro-drone) |
+| 40% | [Protetor dos Drones](#protetor-dos-drones) |
+| 65% | [Ás dos Drones](#as-dos-drones) |
+| 99% | [Mestre dos Drones](#mestre-dos-drones) |
+
+<h4 id="companheiro-drone"><a href="#piloto-de-drone">Companheiro Drone</a></h4>
+
+`AS 9 · p. 41`
+
+<h4 id="protetor-dos-drones"><a href="#piloto-de-drone">Protetor dos Drones</a></h4>
+
+`AS 9 · p. 41`
+
+<h4 id="as-dos-drones"><a href="#piloto-de-drone">Ás dos Drones</a></h4>
+
+`AS 9 · p. 41`
+
+<h4 id="mestre-dos-drones"><a href="#piloto-de-drone">Mestre dos Drones</a></h4>
+
+`AS 9 · p. 41`
+
+## [Monstruoso (variante)](#lista-de-trilhas)
+
+`AS 7 · p. 81`
+
+!!! warning "Variante"
+    Esta é a versão de especialista. O Monstruoso também existe para [combatente](combatente.md) e [ocultista](ocultista.md); a base da trilha está em SaH, p. 17.
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Ser Escarificado](#ser-escarificado) |
+| 40% | [Ser Perfurado](#ser-perfurado) |
+| 65% | [Ser Rasgado](#ser-rasgado) |
+| 99% | [Ser Mutiliado](#ser-mutiliado) |
+
+<h4 id="ser-escarificado"><a href="#monstruoso-variante">Ser Escarificado</a></h4>
+
+`AS 7 · p. 81`
+
+<h4 id="ser-perfurado"><a href="#monstruoso-variante">Ser Perfurado</a></h4>
+
+`AS 7 · p. 81`
+
+<h4 id="ser-rasgado"><a href="#monstruoso-variante">Ser Rasgado</a></h4>
+
+`AS 7 · p. 81`
+
+<h4 id="ser-mutiliado"><a href="#monstruoso-variante">Ser Mutiliado</a></h4>
+
+`AS 7 · p. 81`
+
+## [Especialista Performático](#lista-de-trilhas)
+
+`AS 3 · p. 118`
+
+!!! info "Trilha geral"
+    Regra opcional do AS 3: a mesma trilha serve para as três classes, mudando o nome. Também existe como [Combatente Performático](combatente.md) e [Ocultista Performático](ocultista.md).
+
+| NEX | Habilidade |
+|:--:|:--|
+| 10% | [Ensaio](#ensaio) |
+| 40% | [Frase de Efeito](#frase-de-efeito) |
+| 65% | [Mosh Pit](#mosh-pit) |
+| 99% | [Rítmo Contagiante](#ritmo-contagiante) |
+
+<h4 id="ensaio"><a href="#especialista-performatico">Ensaio</a></h4>
+
+`AS 3 · p. 118`
+
+<h4 id="frase-de-efeito"><a href="#especialista-performatico">Frase de Efeito</a></h4>
+
+`AS 3 · p. 118`
+
+<h4 id="mosh-pit"><a href="#especialista-performatico">Mosh Pit</a></h4>
+
+`AS 3 · p. 118`
+
+<h4 id="ritmo-contagiante"><a href="#especialista-performatico">Rítmo Contagiante</a></h4>
+
+`AS 3 · p. 118`
