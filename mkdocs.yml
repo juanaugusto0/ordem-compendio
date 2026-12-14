@@ -2,6 +2,45 @@ site_name: Compendio da Mesa
 docs_dir: docs
 site_dir: site
 
+nav:
+  - Compêndio da Mesa: index.md
+  - Modificações: modificacoes.md
+  - Origens: origens.md
+  - Criaturas:
+      - Criaturas: criaturas/index.md
+  - Itens:
+      - Itens: itens/index.md
+      - Armas: itens/armas.md
+      - Equipamento geral: itens/equipamento-geral.md
+      - Itens amaldiçoados: itens/itens-amaldicoados.md
+      - Itens paranormais: itens/itens-paranormais.md
+      - Proteções: itens/protecoes.md
+      - Veículos: itens/veiculos.md
+  - Poderes:
+      - Poderes: poderes/index.md
+  - Progressão:
+      - Progressão: progressao/index.md
+      - Combatente: progressao/combatente.md
+      - Especialista: progressao/especialista.md
+      - Progressão de NEX: progressao/nex.md
+      - Ocultista: progressao/ocultista.md
+      - Sobrevivente: progressao/sobrevivente.md
+  - Referências:
+      - Referências: referencias/index.md
+      - Cobertura origens: referencias/cobertura-origens.md
+      - Cobertura trilhas: referencias/cobertura-trilhas.md
+      - Cobertura: referencias/cobertura.md
+      - Modelos de formatação: referencias/modelos.md
+  - Regras:
+      - Regras: regras/index.md
+  - Rituais:
+      - Rituais: rituais/index.md
+  - Trilhas:
+      - Trilhas: trilhas/index.md
+      - Combatente: trilhas/combatente.md
+      - Especialista: trilhas/especialista.md
+      - Ocultista: trilhas/ocultista.md
+
 theme:
   name: material
   language: pt
