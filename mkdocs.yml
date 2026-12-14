@@ -36,6 +36,7 @@ nav:
       - Cobertura classes: referencias/cobertura-classes.md
       - Cobertura origens: referencias/cobertura-origens.md
       - Cobertura trilhas: referencias/cobertura-trilhas.md
+      - Cobertura poderes: referencias/cobertura-poderes.md
       - Cobertura: referencias/cobertura.md
       - Modelos de formatação: referencias/modelos.md
   - Regras:

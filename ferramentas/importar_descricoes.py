@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import difflib
+import html
 import re
 import sys
 import unicodedata
@@ -28,7 +29,7 @@ RELATORIO = RAIZ / "docs" / "referencias" / "cobertura.md"
 
 CABECALHO = re.compile(r"^(?P<nivel>#{2,4}) \[(?P<nome>[^\]]+)\]\(#[^)]*\)\s*$")
 # Titulo em HTML: usado nas habilidades de trilha para nao poluir o indice lateral.
-CABECALHO_HTML = re.compile(r'^<h4 id="(?P<id>[^"]+)"><a href="#[^"]*">(?P<nome>[^<]+)</a></h4>\s*$')
+CABECALHO_HTML = re.compile(r'^<h4 id="(?P<id>[^"]+)"><a href="#[^"]*">(?P<nome>.+?)</a></h4>\s*$')
 HTML_NO_TEXTO = re.compile(r"^<h[1-6][ >]", re.I)
 
 
@@ -38,7 +39,7 @@ def titulo_do_bloco(linha: str) -> tuple[int, str] | None:
         return len(achado.group("nivel")), achado.group("nome")
     achado = CABECALHO_HTML.match(linha)
     if achado:
-        return 4, achado.group("nome")
+        return 4, html.unescape(achado.group("nome"))
     return None
 FONTE = re.compile(r"^`[^`]+`\s*$")
 CATEGORIA = re.compile(r"^### Categoria (?P<cat>0|I{1,3}V?)\s*$")

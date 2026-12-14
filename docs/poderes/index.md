@@ -20,6 +20,9 @@ São 218 poderes: 120 de classe, 51 gerais, 44 paranormais e 3 de sacrifício.
 - **Poderes paranormais** ficam separados por elemento — Conhecimento, Energia, Morte, Sangue e Transmissão — com os poderes sem elemento no fim.
 - **Poderes de sacrifício** são os poderes do Hexatombe, do `AS 3`.
 
+Cada página traz a lista de poderes no topo, com nome clicável, pré-requisitos e fonte, e
+o bloco de cada poder logo abaixo, com a etiqueta de fonte e o texto transcrito do livro.
+
 [Sobrevivente](../progressao/sobrevivente.md) não tem lista de poderes de classe: suas habilidades vêm dos estágios e das trilhas.
 
 O material de casa (`HB`) não tem poderes novos: ele altera oito poderes do livro base (Tanque de Guerra e Tiro Certeiro, de combatente; Mãos Rápidas, Balística Avançada e Ninja Urbano, de especialista; Criar Selo, Improvisar Componentes e Tatuagem Ritualística, de ocultista). As alterações ficam registradas na fonte de cada um deles quando os homebrews forem preenchidos.
