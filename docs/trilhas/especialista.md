@@ -123,7 +123,7 @@ Você pode gastar uma ação de movimento e 3 PE para analisar um alvo em alcanc
 
 `OPRPG · p. 30`
 
-Quando faz um teste de Furtividade após atacar ou fazer outra ação chamativa, você pode gastar 3 PE para não sofrer a penalidade de –OOO no teste.
+Quando faz um teste de Furtividade após atacar ou fazer outra ação chamativa, você pode gastar 3 PE para não sofrer a penalidade de –5OO no teste.
 
 ## [Médico de Campo](#lista-de-trilhas)
 

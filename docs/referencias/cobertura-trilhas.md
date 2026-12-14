@@ -1,4 +1,4 @@
-Cobertura das descrições
+Cobertura das trilhas
 
 Gerado por `ferramentas/importar_descricoes.py`. Não edite à mão.
 
