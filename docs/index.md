@@ -8,9 +8,10 @@ usar, com a fonte e a página de cada item.
 | Seção | Conteúdo |
 |:--|:--|
 | [Itens](itens/index.md) | Armas, proteções, equipamento geral, itens paranormais e amaldiçoados |
+| [Origens](origens.md) | As 26 origens, com perícias treinadas e poder |
+| [Trilhas](trilhas/index.md) | As 15 trilhas de combatente, especialista e ocultista |
 | [Rituais](rituais/index.md) | Rituais por elemento e círculo |
 | [Poderes](poderes/index.md) | Poderes de classe, paranormais e de trilha |
-| [Trilhas](trilhas/index.md) | Trilhas de agente |
 | [Criaturas](criaturas/index.md) | Criaturas e ameaças |
 | [Regras](regras/index.md) | Regras da casa e opcionais |
 

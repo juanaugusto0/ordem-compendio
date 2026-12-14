@@ -59,9 +59,19 @@ python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descr
 python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descricoes/trilhas.md
 ```
 
-Nas trilhas, o título da habilidade é escrito em HTML (`<h4 id="...">`) de
-propósito: assim as habilidades aparecem na página mas não entram no índice
-lateral, que fica só com as cinco trilhas.
+## Descrições das origens
+
+A página de origens é única (`docs/origens.md`), com 26 origens e 26 poderes.
+O arquivo `descricoes/origens.md` já traz as 52 seções:
+
+```powershell
+python ferramentas/importar_descricoes.py --paginas docs --arquivo descricoes/origens.md --check
+python ferramentas/importar_descricoes.py --paginas docs --arquivo descricoes/origens.md
+```
+
+Nas trilhas e nas origens, o título do poder é escrito em HTML
+(`<h4 id="...">`) de propósito: assim ele aparece na página mas não entra no
+índice lateral.
 
 ## Regras do importador (vale para qualquer seção)
 

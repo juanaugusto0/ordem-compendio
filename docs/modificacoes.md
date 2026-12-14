@@ -5,6 +5,8 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-13 | Criada a página de origens (página única): 26 origens com quadro 2d20, perícias treinadas e poder. |
+| 2026-12-13 | Descrições de Acadêmico, Agente de Saúde e dos poderes Saber é Poder e Técnica Medicinal adicionadas. |
 | 2026-12-13 | Trilhas do OPRPG estruturadas em uma página por classe: 15 trilhas e 60 habilidades, com quadro de NEX no topo e as habilidades fora do índice lateral. |
 | 2026-12-13 | Criado `descricoes/trilhas.md` e o importador passou a aceitar qualquer seção (`--paginas` e `--arquivo`). |
 | 2026-12-13 | Criado `descricoes/itens.md` e o importador `ferramentas/importar_descricoes.py`, que leva cada descrição para o item certo e valida nome, texto e estrutura. |
