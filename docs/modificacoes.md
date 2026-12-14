@@ -5,6 +5,7 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-14 | Nova seção Progressão: página da progressão de NEX (tabela NEX × Nível × Limite de PE e regra opcional NEX & Experiência) e as quatro classes em páginas separadas (Combatente, Especialista, Ocultista e Sobrevivente), com características iniciais e progressão. |
 | 2026-12-14 | Página de trilhas atualizada: índice com as 35 trilhas e 140 habilidades (era "cinco trilhas" e 15 do OPRPG), links para cada trilha e nota das 21 alterações da mesa. |
 | 2026-12-14 | Relatório de cobertura ganhou exceção para blocos sem texto no livro: a trilha Maledictólogo aparece como "sem texto no livro" e não conta como pendência (196 de 196 cobertos). |
 | 2026-12-14 | Trilha Maledictólogo preenchida (4 habilidades do AS 1): completado o texto de Compreensão de Maldições. Normalizado o artefato de extração –O para –5 em três textos de trilha. A trilha não tem parágrafo de apresentação no livro. |

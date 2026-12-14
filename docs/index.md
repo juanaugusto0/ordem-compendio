@@ -7,6 +7,7 @@ usar, com a fonte e a página de cada item.
 
 | Seção | Conteúdo |
 |:--|:--|
+| [Progressão](progressao/index.md) | Progressão de NEX e as quatro classes: Combatente, Especialista, Ocultista e Sobrevivente |
 | [Itens](itens/index.md) | Armas, proteções, equipamento geral, itens paranormais e amaldiçoados |
 | [Origens](origens.md) | As 57 origens de todos os livros, com perícias treinadas e poder |
 | [Trilhas](trilhas/index.md) | As 35 trilhas de combatente, especialista e ocultista |
