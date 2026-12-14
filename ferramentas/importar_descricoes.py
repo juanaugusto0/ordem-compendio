@@ -45,6 +45,13 @@ CATEGORIA = re.compile(r"^### Categoria (?P<cat>0|I{1,3}V?)\s*$")
 TITULO = re.compile(r"^#{1,6} ")
 TABELA = re.compile(r"^\|")
 
+# Blocos que, por natureza do material, nao tem texto de descricao e por isso nao
+# contam como pendencia. Chave: (pagina sem extensao, nome do bloco em chave()).
+# Ex.: a trilha Maledictologo comeca direto no NEX no AS 1, sem paragrafo de apresentacao.
+SEM_DESCRICAO_NO_LIVRO: set[tuple[str, str]] = {
+    ("ocultista", "maledictologo"),
+}
+
 
 def sem_acento(texto: str) -> str:
     decomposto = unicodedata.normalize("NFKD", texto)
@@ -216,6 +223,7 @@ def gerar_relatorio(indice: dict[str, list[dict]], entrada: Path, titulo: str) -
         key=lambda d: (d["pagina"].stem, d["inicio"]),
     )
     faltando = []
+    sem_texto_livro = []
     linhas = [
         titulo,
         "",
@@ -247,17 +255,30 @@ def gerar_relatorio(indice: dict[str, list[dict]], entrada: Path, titulo: str) -
             if l.strip() and not l.strip().startswith("<!--")
         ]
         tem = bool(trecho) and not any(TABELA.match(l) for l in trecho)
+        excecao = (item["pagina"].stem, chave(item["nome"])) in SEM_DESCRICAO_NO_LIVRO
         if tem:
             prontos += 1
+        elif excecao:
+            sem_texto_livro.append(item["nome"])
         else:
             faltando.append(item["nome"])
         if pagina_atual != item["pagina"].stem:
             pagina_atual = item["pagina"].stem
             titulo = f"## {pagina_atual}"
             tabela.extend(["", titulo, "", "| Item | Categoria | Descrição |", "|:--|:--:|:--:|"])
-        tabela.append(f"| {item['nome']} | {item['categoria'] or '—'} | {'sim' if tem else 'falta'} |")
+        if tem:
+            estado = "sim"
+        elif excecao:
+            estado = "sem texto no livro"
+        else:
+            estado = "falta"
+        tabela.append(f"| {item['nome']} | {item['categoria'] or '—'} | {estado} |")
 
-    linhas.append(f"**{prontos} de {total} itens com descrição.**")
+    if sem_texto_livro:
+        linhas.append(f"**{prontos + len(sem_texto_livro)} de {total} itens cobertos** "
+                      f"({prontos} com descrição + {len(sem_texto_livro)} sem texto no livro).")
+    else:
+        linhas.append(f"**{prontos} de {total} itens com descrição.**")
     linhas.append("")
     if faltando:
         linhas.append(f"Faltam {len(faltando)}.")
@@ -324,6 +345,8 @@ def principal() -> int:
             continue
 
         if not entrada["texto"].strip():
+            if any((r["pagina"].stem, chave(r["nome"])) in SEM_DESCRICAO_NO_LIVRO for r in registros):
+                continue  # sem texto por natureza do material: nao conta como pendencia
             vazios += 1
             continue
         problemas = validar_texto(nome, entrada["texto"])

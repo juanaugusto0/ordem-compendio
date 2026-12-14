@@ -8,9 +8,9 @@ Preencha as descrições em `descricoes/trilhas.md` e rode:
 python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descricoes/trilhas.md --relatorio CAMINHO
 ```
 
-**195 de 196 itens com descrição.**
+**196 de 196 itens cobertos** (195 com descrição + 1 sem texto no livro).
 
-Faltam 1.
+Nenhum item pendente.
 
 ## combatente
 
@@ -202,7 +202,7 @@ Faltam 1.
 | Palavras-chave | — | sim |
 | Reprogramação Mental | — | sim |
 | A Sanidade Está Lá Fora | — | sim |
-| Maledictólogo | — | falta |
+| Maledictólogo | — | sem texto no livro |
 | Identificação Macabra | — | sim |
 | Compreensão de Maldições | — | sim |
 | Reproduzir Maldição | — | sim |

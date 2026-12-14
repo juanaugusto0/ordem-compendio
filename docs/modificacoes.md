@@ -5,6 +5,7 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-14 | Relatório de cobertura ganhou exceção para blocos sem texto no livro: a trilha Maledictólogo aparece como "sem texto no livro" e não conta como pendência (196 de 196 cobertos). |
 | 2026-12-14 | Trilha Maledictólogo preenchida (4 habilidades do AS 1): completado o texto de Compreensão de Maldições. Normalizado o artefato de extração –O para –5 em três textos de trilha. A trilha não tem parágrafo de apresentação no livro. |
 | 2026-12-14 | Descrições importadas do texto dos livros: itens passam a 256 de 259 (faltam Espada de conhecimento, e Corda/Mochila militar na seção Aprimoramentos), trilhas a 195 de 196 (falta o bloco de trilha do Maledictólogo). |
 | 2026-12-14 | Página de origens ampliada: 20 origens de Sobrevivendo ao Horror e 11 dos Arquivos Secretos 4, 5, 6, 7 e 9, com perícias treinadas e poderes (114 de 114 descrições). |
