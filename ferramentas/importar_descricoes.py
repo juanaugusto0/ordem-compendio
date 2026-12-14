@@ -211,7 +211,12 @@ def gerar_relatorio(indice: dict[str, list[dict]]) -> str:
     for item in itens:
         linhas_pagina = ler_pagina(item["pagina"])
         fim, _ = faixa_do_bloco(linhas_pagina, item["inicio"])
-        trecho = [l for l in linhas_pagina[item["fonte"] + 1 : fim] if l.strip()]
+        inicio_texto = item["fonte"] + 1
+        for i in range(inicio_texto, fim):
+            if TABELA.match(linhas_pagina[i]):
+                fim = i
+                break
+        trecho = [l for l in linhas_pagina[inicio_texto:fim] if l.strip()]
         tem = bool(trecho) and not any(TABELA.match(l) for l in trecho)
         if tem:
             prontos += 1
@@ -293,7 +298,7 @@ def principal() -> int:
 
     if args.relatorio and not args.check:
         RELATORIO.parent.mkdir(parents=True, exist_ok=True)
-        RELATORIO.write_text(gerar_relatorio(indice), encoding="utf-8", newline="\n")
+        RELATORIO.write_text(gerar_relatorio(indexar()), encoding="utf-8", newline="\n")
         print(f"\nrelatorio: {RELATORIO.relative_to(RAIZ)}")
 
     print()

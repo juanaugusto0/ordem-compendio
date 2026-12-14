@@ -8,216 +8,216 @@ Preencha as descrições em `descricoes/itens.md` e rode:
 python ferramentas/importar_descricoes.py --relatorio
 ```
 
-**0 de 185 itens com descrição.**
+**185 de 185 itens com descrição.**
 
-Faltam 185.
+Nenhum item pendente.
 
 ## armas
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Bastão | 0 | falta |
-| Cajado | 0 | falta |
-| Faca | 0 | falta |
-| Lança | 0 | falta |
-| Machete | 0 | falta |
-| Martelo | 0 | falta |
-| Punhal | 0 | falta |
-| Arco | 0 | falta |
-| Besta | 0 | falta |
-| Estilingue | 0 | falta |
-| Pregador pneumático | 0 | falta |
-| Fuzil de Caça | I | falta |
-| Pistola | I | falta |
-| Revólver | I | falta |
-| Revólver compacto | I | falta |
-| Baioneta | 0 | falta |
-| Corrente | 0 | falta |
-| Gancho de carne | 0 | falta |
-| Machadinha | 0 | falta |
-| Nunchaku | 0 | falta |
-| Acha | I | falta |
-| Bastão policial | I | falta |
-| Espada | I | falta |
-| Faca tática | I | falta |
-| Florete | I | falta |
-| Gadanho | I | falta |
-| Garra do Harpia | I | falta |
-| Katana | I | falta |
-| Machado | I | falta |
-| Marreta | I | falta |
-| Maça | I | falta |
-| Montante | I | falta |
-| Motosserra | I | falta |
-| Picareta | I | falta |
-| Machado Tático | II | falta |
-| Arco Composto | I | falta |
-| Balestra | I | falta |
-| Espingarda | I | falta |
-| Espingarda Serrada | I | falta |
-| Pistola pesada | I | falta |
-| Shuriken | I | falta |
-| Submetralhadora | I | falta |
-| Espingarda de cano duplo | II | falta |
-| Fuzil de Assalto | II | falta |
-| Granadas Portátil | II | falta |
-| Lançador de Granadas | II | falta |
-| Pistola Taser | II | falta |
-| Fuzil de Precisão | III | falta |
-| Marksman Rifle | III | falta |
-| Metralhadora | II | falta |
-| Bazuca | III | falta |
-| Lança-chamas | III | falta |
-| Lança-nitrogênio | III | falta |
-| Balas curtas | 0 | falta |
-| Flechas | 0 | falta |
-| Balas longas | I | falta |
-| Cartuchos | I | falta |
-| Combustível | I | falta |
-| Dardos condutores | I | falta |
-| Foguete | I | falta |
+| Bastão | 0 | sim |
+| Cajado | 0 | sim |
+| Faca | 0 | sim |
+| Lança | 0 | sim |
+| Machete | 0 | sim |
+| Martelo | 0 | sim |
+| Punhal | 0 | sim |
+| Arco | 0 | sim |
+| Besta | 0 | sim |
+| Estilingue | 0 | sim |
+| Pregador pneumático | 0 | sim |
+| Fuzil de Caça | I | sim |
+| Pistola | I | sim |
+| Revólver | I | sim |
+| Revólver compacto | I | sim |
+| Baioneta | 0 | sim |
+| Corrente | 0 | sim |
+| Gancho de carne | 0 | sim |
+| Machadinha | 0 | sim |
+| Nunchaku | 0 | sim |
+| Acha | I | sim |
+| Bastão policial | I | sim |
+| Espada | I | sim |
+| Faca tática | I | sim |
+| Florete | I | sim |
+| Gadanho | I | sim |
+| Garra do Harpia | I | sim |
+| Katana | I | sim |
+| Machado | I | sim |
+| Marreta | I | sim |
+| Maça | I | sim |
+| Montante | I | sim |
+| Motosserra | I | sim |
+| Picareta | I | sim |
+| Machado Tático | II | sim |
+| Arco Composto | I | sim |
+| Balestra | I | sim |
+| Espingarda | I | sim |
+| Espingarda Serrada | I | sim |
+| Pistola pesada | I | sim |
+| Shuriken | I | sim |
+| Submetralhadora | I | sim |
+| Espingarda de cano duplo | II | sim |
+| Fuzil de Assalto | II | sim |
+| Granadas Portátil | II | sim |
+| Lançador de Granadas | II | sim |
+| Pistola Taser | II | sim |
+| Fuzil de Precisão | III | sim |
+| Marksman Rifle | III | sim |
+| Metralhadora | II | sim |
+| Bazuca | III | sim |
+| Lança-chamas | III | sim |
+| Lança-nitrogênio | III | sim |
+| Balas curtas | 0 | sim |
+| Flechas | 0 | sim |
+| Balas longas | I | sim |
+| Cartuchos | I | sim |
+| Combustível | I | sim |
+| Dardos condutores | I | sim |
+| Foguete | I | sim |
 
 ## equipamento-geral
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Amuleto sagrado | 0 | falta |
-| Celular | 0 | falta |
-| Chave de fenda universal | 0 | falta |
-| Chaves | 0 | falta |
-| Câmera Filmadora | 0 | falta |
-| Kit de perícia | 0 | falta |
-| Notebook | 0 | falta |
-| Documentos falsos | I | falta |
-| Manual operacional | I | falta |
-| Utensílio | I | falta |
-| Vestimenta | I | falta |
-| Galão vermelho | 0 | falta |
-| Granada de atordoamento | 0 | falta |
-| Granada de fumaça | 0 | falta |
-| Dinamite | I | falta |
-| Explosivo plástico | I | falta |
-| Granada de fragmentação | I | falta |
-| Granada de Gás Lacrimogêneo | I | falta |
-| Granada de gás sonífero | I | falta |
-| Granada de PEM | I | falta |
-| Granada incendiária | I | falta |
-| Mina antipessoal | I | falta |
-| Alarme de movimento | 0 | falta |
-| Algemas | 0 | falta |
-| Arpéu | 0 | falta |
-| Binóculos | 0 | falta |
-| Corda | 0 | falta |
-| Equipamento de sobrevivência | 0 | falta |
-| Estrepes (saco) | 0 | falta |
-| Isqueiro | 0 | falta |
-| Máscara de gás | 0 | falta |
-| Pistola sinalizadora | 0 | falta |
-| Pá | 0 | falta |
-| Pé de cabra | 0 | falta |
-| Soqueira | 0 | falta |
-| Óculos escuros | 0 | falta |
-| Aplicador de Adrenalina | I | falta |
-| Aplicador de medicamentos | I | falta |
-| Aríete Portátil | I | falta |
-| Bandoleira | I | falta |
-| Bloqueador de sinal | I | falta |
-| Boroscópio Articulado | I | falta |
-| Braçadeira reforçada | I | falta |
-| Cicatrizante | I | falta |
-| Coldre saque rápido | I | falta |
-| Cão adestrado | I | falta |
-| Equipamento de escuta | I | falta |
-| Faixa de pregos | I | falta |
-| Lanterna tática | I | falta |
-| Mochila militar | I | falta |
-| Paraquedas | I | falta |
-| Pistola de dardos | I | falta |
-| Spray de pimenta | I | falta |
-| Taser | I | falta |
-| Traje de mergulho | I | falta |
-| Traje hazmat | I | falta |
-| Óculos de visão noturna | I | falta |
-| Óculos de visão térmica | I | falta |
-| Alimento energético | II | falta |
-| Traje espacial | II | falta |
-| Drone de Combate Tático | III | falta |
-| Anti-inflamatório | I | falta |
-| Antibiótico | I | falta |
-| Antiemético | I | falta |
-| Antihistamínico | I | falta |
-| Antitérmico | I | falta |
-| Antídoto | I | falta |
-| Broncodilatador | I | falta |
-| Coagulante | I | falta |
-| Paçoca | 0 | falta |
-| Bloody Mary Batizada | II | falta |
+| Amuleto sagrado | 0 | sim |
+| Celular | 0 | sim |
+| Chave de fenda universal | 0 | sim |
+| Chaves | 0 | sim |
+| Câmera Filmadora | 0 | sim |
+| Kit de perícia | 0 | sim |
+| Notebook | 0 | sim |
+| Documentos falsos | I | sim |
+| Manual operacional | I | sim |
+| Utensílio | I | sim |
+| Vestimenta | I | sim |
+| Galão vermelho | 0 | sim |
+| Granada de atordoamento | 0 | sim |
+| Granada de fumaça | 0 | sim |
+| Dinamite | I | sim |
+| Explosivo plástico | I | sim |
+| Granada de fragmentação | I | sim |
+| Granada de Gás Lacrimogêneo | I | sim |
+| Granada de gás sonífero | I | sim |
+| Granada de PEM | I | sim |
+| Granada incendiária | I | sim |
+| Mina antipessoal | I | sim |
+| Alarme de movimento | 0 | sim |
+| Algemas | 0 | sim |
+| Arpéu | 0 | sim |
+| Binóculos | 0 | sim |
+| Corda | 0 | sim |
+| Equipamento de sobrevivência | 0 | sim |
+| Estrepes (saco) | 0 | sim |
+| Isqueiro | 0 | sim |
+| Máscara de gás | 0 | sim |
+| Pistola sinalizadora | 0 | sim |
+| Pá | 0 | sim |
+| Pé de cabra | 0 | sim |
+| Soqueira | 0 | sim |
+| Óculos escuros | 0 | sim |
+| Aplicador de Adrenalina | I | sim |
+| Aplicador de medicamentos | I | sim |
+| Aríete Portátil | I | sim |
+| Bandoleira | I | sim |
+| Bloqueador de sinal | I | sim |
+| Boroscópio Articulado | I | sim |
+| Braçadeira reforçada | I | sim |
+| Cicatrizante | I | sim |
+| Coldre saque rápido | I | sim |
+| Cão adestrado | I | sim |
+| Equipamento de escuta | I | sim |
+| Faixa de pregos | I | sim |
+| Lanterna tática | I | sim |
+| Mochila militar | I | sim |
+| Paraquedas | I | sim |
+| Pistola de dardos | I | sim |
+| Spray de pimenta | I | sim |
+| Taser | I | sim |
+| Traje de mergulho | I | sim |
+| Traje hazmat | I | sim |
+| Óculos de visão noturna | I | sim |
+| Óculos de visão térmica | I | sim |
+| Alimento energético | II | sim |
+| Traje espacial | II | sim |
+| Drone de Combate Tático | III | sim |
+| Anti-inflamatório | I | sim |
+| Antibiótico | I | sim |
+| Antiemético | I | sim |
+| Antihistamínico | I | sim |
+| Antitérmico | I | sim |
+| Antídoto | I | sim |
+| Broncodilatador | I | sim |
+| Coagulante | I | sim |
+| Paçoca | 0 | sim |
+| Bloody Mary Batizada | II | sim |
 
 ## itens-amaldicoados
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Antielemento | — | falta |
-| Ritualística | — | falta |
-| Senciente | — | falta |
-| Empuxo | — | falta |
-| Energética | — | falta |
-| Vibrante | — | falta |
-| Consumidora | — | falta |
-| Erosiva | — | falta |
-| Repulsora | — | falta |
-| Lancinante | — | falta |
-| Predadora | — | falta |
-| Sanguinária | — | falta |
-| Cajado da Cruz de Sangue | — | falta |
-| Camiseta Psikolera | — | falta |
-| Coração Pulsante | — | falta |
-| Coroa de Espinhos | — | falta |
-| Dupla Obsessiva | — | falta |
-| Frasco de Vitalidade | — | falta |
-| Larva da Fúria | — | falta |
-| Punhos Enraivecidos | — | falta |
-| Pérola de Sangue | — | falta |
-| Seringa de Transfiguração | — | falta |
-| Terço Maculado | — | falta |
-| Granada Ctrl+C Ctrl+V | — | falta |
-| Skate Caótico | — | falta |
-| Tênis Lépidos | — | falta |
-| Faixas da Vidência | — | falta |
-| Joias da Mente | — | falta |
+| Antielemento | — | sim |
+| Ritualística | — | sim |
+| Senciente | — | sim |
+| Empuxo | — | sim |
+| Energética | — | sim |
+| Vibrante | — | sim |
+| Consumidora | — | sim |
+| Erosiva | — | sim |
+| Repulsora | — | sim |
+| Lancinante | — | sim |
+| Predadora | — | sim |
+| Sanguinária | — | sim |
+| Cajado da Cruz de Sangue | — | sim |
+| Camiseta Psikolera | — | sim |
+| Coração Pulsante | — | sim |
+| Coroa de Espinhos | — | sim |
+| Dupla Obsessiva | — | sim |
+| Frasco de Vitalidade | — | sim |
+| Larva da Fúria | — | sim |
+| Punhos Enraivecidos | — | sim |
+| Pérola de Sangue | — | sim |
+| Seringa de Transfiguração | — | sim |
+| Terço Maculado | — | sim |
+| Granada Ctrl+C Ctrl+V | — | sim |
+| Skate Caótico | — | sim |
+| Tênis Lépidos | — | sim |
+| Faixas da Vidência | — | sim |
+| Joias da Mente | — | sim |
 
 ## itens-paranormais
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Componentes ritualísticos de (elemento) | 0 | falta |
-| Carranca Caçadora | I | falta |
-| Catalisadores ritualísticos: Ampliador | I | falta |
-| Catalisadores ritualísticos: Perturbador | I | falta |
-| Catalisadores ritualísticos: Potencializador | I | falta |
-| Catalisadores ritualísticos: Prolongador | I | falta |
-| Dourado | I | falta |
-| Pé de Coelho | I | falta |
-| Valete da Salvação | I | falta |
-| Amarras de (elemento) | II | falta |
-| Câmera de aura paranormal | II | falta |
-| Emissor de pulsos paranormais | II | falta |
-| Escuta de ruídos paranormais | II | falta |
-| Ligação Direta Infernal | II | falta |
-| Medidor de Condição Vertebral | II | falta |
-| Medidor de estabilidade da Membrana | II | falta |
-| Pendrive selado | II | falta |
-| Pé de Morto | II | falta |
-| Scanner de manifestação paranormal de (elemento) | II | falta |
-| Crânio Dominador | III | falta |
-| Gaiola do Corvo | IV | falta |
+| Componentes ritualísticos de (elemento) | 0 | sim |
+| Carranca Caçadora | I | sim |
+| Catalisadores ritualísticos: Ampliador | I | sim |
+| Catalisadores ritualísticos: Perturbador | I | sim |
+| Catalisadores ritualísticos: Potencializador | I | sim |
+| Catalisadores ritualísticos: Prolongador | I | sim |
+| Dourado | I | sim |
+| Pé de Coelho | I | sim |
+| Valete da Salvação | I | sim |
+| Amarras de (elemento) | II | sim |
+| Câmera de aura paranormal | II | sim |
+| Emissor de pulsos paranormais | II | sim |
+| Escuta de ruídos paranormais | II | sim |
+| Ligação Direta Infernal | II | sim |
+| Medidor de Condição Vertebral | II | sim |
+| Medidor de estabilidade da Membrana | II | sim |
+| Pendrive selado | II | sim |
+| Pé de Morto | II | sim |
+| Scanner de manifestação paranormal de (elemento) | II | sim |
+| Crânio Dominador | III | sim |
+| Gaiola do Corvo | IV | sim |
 
 ## protecoes
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Proteção leve | — | falta |
-| Capacete Tático | — | falta |
-| Proteção pesada | — | falta |
-| Escudo | — | falta |
-| Escudo Balístico LED | — | falta |
+| Proteção leve | — | sim |
+| Capacete Tático | — | sim |
+| Proteção pesada | — | sim |
+| Escudo | — | sim |
+| Escudo Balístico LED | — | sim |
