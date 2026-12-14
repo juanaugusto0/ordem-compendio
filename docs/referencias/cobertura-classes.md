@@ -8,50 +8,50 @@ Preencha as descrições em `descricoes/classes.md` e rode:
 python ferramentas/importar_descricoes.py --paginas docs/progressao --arquivo descricoes/classes.md --relatorio CAMINHO
 ```
 
-**0 de 24 itens com descrição.**
+**24 de 24 itens com descrição.**
 
-Faltam 24.
+Nenhum item pendente.
 
 ## combatente
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Ataque Especial | — | falta |
-| Habilidade de Trilha | — | falta |
-| Poder de Combatente | — | falta |
-| Aumento de Atributo | — | falta |
-| Grau de Treinamento | — | falta |
-| Versatilidade | — | falta |
+| Ataque Especial | — | sim |
+| Habilidade de Trilha | — | sim |
+| Poder de Combatente | — | sim |
+| Aumento de Atributo | — | sim |
+| Grau de Treinamento | — | sim |
+| Versatilidade | — | sim |
 
 ## especialista
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Habilidade de Trilha | — | falta |
-| Eclético | — | falta |
-| Perito | — | falta |
-| Poder de Especialista | — | falta |
-| Engenhosidade | — | falta |
-| Aumento de Atributo | — | falta |
-| Grau de Treinamento | — | falta |
-| Versatilidade | — | falta |
+| Habilidade de Trilha | — | sim |
+| Eclético | — | sim |
+| Perito | — | sim |
+| Poder de Especialista | — | sim |
+| Engenhosidade | — | sim |
+| Aumento de Atributo | — | sim |
+| Grau de Treinamento | — | sim |
+| Versatilidade | — | sim |
 
 ## ocultista
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Escolhido pelo Outro Lado | — | falta |
-| Habilidade de Trilha | — | falta |
-| Poder de Ocultista | — | falta |
-| Aumento de Atributo | — | falta |
-| Grau de Treinamento | — | falta |
-| Versatilidade | — | falta |
+| Escolhido pelo Outro Lado | — | sim |
+| Habilidade de Trilha | — | sim |
+| Poder de Ocultista | — | sim |
+| Aumento de Atributo | — | sim |
+| Grau de Treinamento | — | sim |
+| Versatilidade | — | sim |
 
 ## sobrevivente
 
 | Item | Categoria | Descrição |
 |:--|:--:|:--:|
-| Empenho | — | falta |
-| Trilha | — | falta |
-| Aumento de Atributo | — | falta |
-| Cicatrizado | — | falta |
+| Empenho | — | sim |
+| Trilha | — | sim |
+| Aumento de Atributo | — | sim |
+| Cicatrizado | — | sim |

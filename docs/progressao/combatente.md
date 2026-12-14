@@ -49,34 +49,34 @@ PE é o máximo de pontos de esforço gastos por turno (OPRPG, p. 23).
 
 `OPRPG · p. 24`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Quando faz um ataque, você pode gastar 2 PE para receber +5 no teste de ataque ou na rolagem de dano. Conforme avança de NEX, você pode gastar +1 PE para receber mais bônus de +5 (veja a Tabela 1.3). Você pode aplicar cada bônus de +5 em ataque ou dano. Por exemplo, em NEX 55%, você pode gastar 4 PE para receber +5 no teste de ataque e +10 na rolagem de dano.
 
 <h4 id="habilidade-de-trilha"><a href="#combatente">Habilidade de Trilha</a></h4>
 
 `OPRPG · p. 24`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 10% você escolhe uma das trilhas de combatente e recebe o primeiro poder da trilha escolhida. Você recebe um novo poder da trilha escolhida em NEX 40%, 65% e 99%. Veja a descrição das trilhas nas páginas 26 e 27.
 
 <h4 id="poder-de-combatente"><a href="#combatente">Poder de Combatente</a></h4>
 
 `OPRPG · p. 24`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 15%, você recebe um poder de combatente à sua escolha. Você recebe um novo poder de combatente em NEX 30% e a cada 15% de NEX subsequentes, conforme indicado na tabela. Veja a lista de poderes a seguir.
 
 <h4 id="aumento-de-atributo"><a href="#combatente">Aumento de Atributo</a></h4>
 
 `OPRPG · p. 26`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 20%, e novamente em NEX 50%, 80% e 95%, aumente um atributo a sua escolha em +1. Você não pode aumentar um atributo além de 5 desta forma.
 
 <h4 id="grau-de-treinamento"><a href="#combatente">Grau de Treinamento</a></h4>
 
 `OPRPG · p. 26`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 35%, e novamente em NEX 70%, escolha um número de perícias treinadas igual a 2 + Int. Seu grau de treinamento nessas perícias aumenta em um (de treinado para veterano ou de veterano para expert).
 
 <h4 id="versatilidade"><a href="#combatente">Versatilidade</a></h4>
 
 `OPRPG · p. 26`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 50%, escolha entre receber um poder de combatente ou o primeiro poder de uma trilha de combatente que não a sua.

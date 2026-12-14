@@ -49,34 +49,34 @@ PE é o máximo de pontos de esforço gastos por turno (OPRPG, p. 23).
 
 `OPRPG · p. 32`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Você teve uma experiência paranormal e foi marcado pelo Outro Lado, absorvendo o conhecimento e poder necessários para realizar rituais. Você pode lançar rituais de 1º círculo. À medida que aumenta seu NEX, pode lançar rituais de círculos maiores (2º círculo em NEX 25%, 3º círculo em NEX 55% e 4º círculo em NEX 85%). Você começa com três rituais de 1º círculo. Sempre que avança de NEX, aprende um ritual de qualquer círculo que possa lançar. Esses rituais não contam no seu limite de rituais conhecidos. Veja o Capítulo 5 para as regras de rituais.
 
 <h4 id="habilidade-de-trilha"><a href="#ocultista">Habilidade de Trilha</a></h4>
 
 `OPRPG · p. 33`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 10% você escolhe uma das trilhas de ocultista disponíveis e recebe o primeiro poder da trilha escolhida. Você recebe um novo poder da trilha escolhida respectivamente em NEX 40%, 65% e 99%. Veja a descrição das trilhas nas páginas 34 e 35.
 
 <h4 id="poder-de-ocultista"><a href="#ocultista">Poder de Ocultista</a></h4>
 
 `OPRPG · p. 33`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 15%, você recebe um poder de ocultista à sua escolha. Você recebe um novo poder de ocultista em NEX 30% e a cada 15% de NEX subsequentes, conforme indicado na tabela. Veja a lista de poderes a seguir.
 
 <h4 id="aumento-de-atributo"><a href="#ocultista">Aumento de Atributo</a></h4>
 
 `OPRPG · p. 34`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 20%, e novamente em NEX 50%, 80% e 95%, aumente um atributo a sua escolha em +1. Você não pode aumentar um atributo além de 5 desta forma.
 
 <h4 id="grau-de-treinamento"><a href="#ocultista">Grau de Treinamento</a></h4>
 
 `OPRPG · p. 34`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 35%, e novamente em NEX 70%, escolha um número de perícias treinadas igual a 3 + Int. Seu grau de treinamento nessas perícias aumenta em um (de treinado para veterano ou de veterano para expert).
 
 <h4 id="versatilidade"><a href="#ocultista">Versatilidade</a></h4>
 
 `OPRPG · p. 34`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Em NEX 50%, escolha entre receber um poder de ocultista ou o primeiro poder de uma trilha de ocultista que não a sua.

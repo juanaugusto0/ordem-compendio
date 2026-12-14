@@ -5,6 +5,8 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-14 | Descrições das habilidades de classe adicionadas (24 de 24) nas páginas de Combatente, Especialista, Ocultista e Sobrevivente. |
+| 2026-12-14 | Preenchidas as descrições das 24 habilidades de classe com o texto dos livros: Combatente, Especialista e Ocultista (OPRPG) e Sobrevivente (SaH). Cobertura das classes em 24 de 24. |
 | 2026-12-14 | Páginas das classes ganharam a seção 'Habilidades de classe' (blocos vazios para o texto de cada habilidade) e criado `descricoes/classes.md` + cobertura das classes. |
 | 2026-12-14 | Menu de navegação fixado no `mkdocs.yml`, mantendo a ordem e os nomes acentuados (Progressão, Referências). |
 | 2026-12-14 | Nova seção Progressão: página da progressão de NEX (tabela NEX × Nível × Limite de PE e regra opcional NEX & Experiência) e as quatro classes em páginas separadas (Combatente, Especialista, Ocultista e Sobrevivente), com características iniciais e progressão. |

@@ -46,22 +46,22 @@ tinha) e passa a subir de NEX.
 
 `SaH · p. 31`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+Você pode não ter treinamento especial, mas compensa com dedicação e esforço. Quando faz um teste de perícia, você pode gastar 1 PE para receber +2 nesse teste.
 
 <h4 id="trilha"><a href="#sobrevivente">Trilha</a></h4>
 
 `SaH · p. 31`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+No 2º estágio, você escolhe uma das trilhas de sobrevivente (durão, esperto ou esotérico) e recebe o primeiro poder da trilha escolhida. No 4º estágio, você recebe o segundo (e último) poder dela.
 
 <h4 id="aumento-de-atributo"><a href="#sobrevivente">Aumento de Atributo</a></h4>
 
 `SaH · p. 31`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+No 3º estágio, aumente um atributo a sua escolha em +1. Você não pode aumentar um atributo desta forma além de 3. Note que, se você aumentar Vigor, aumentará seus PV; se aumentar Presença, aumentará seus PE, e, se aumentar Intelecto, ganhará uma nova perícia treinada.
 
 <h4 id="cicatrizado"><a href="#sobrevivente">Cicatrizado</a></h4>
 
 `SaH · p. 31`
 
-<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+No 5º estágio, você já viu — e sobreviveu — a sua cota de horrores. Isso deixou marcas em seu corpo e sua mente, mas também o deixou mais forte. Escolha um tipo de perigo paranormal que seu personagem já enfrentou, de um elemento específico (Sangue, Morte…). Você possui algum trauma em relação a esse perigo e sofre –O em testes de resistência contra ele. Contudo, uma vez por sessão de jogo você pode se esforçar ao máximo para não se deixar cair ou se abater. Como uma reação, você pode sacrificar 1 PV permanentemente para ignorar um dano mental ou gasto de PE, ou pode sacrificar permanentemente 1 PE para reduzir um dano físico à metade.
