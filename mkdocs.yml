@@ -20,13 +20,14 @@ nav:
       - Poderes: poderes/index.md
   - Progressão:
       - Progressão: progressao/index.md
+      - Progressão de NEX: progressao/nex.md
       - Combatente: progressao/combatente.md
       - Especialista: progressao/especialista.md
-      - Progressão de NEX: progressao/nex.md
       - Ocultista: progressao/ocultista.md
       - Sobrevivente: progressao/sobrevivente.md
   - Referências:
       - Referências: referencias/index.md
+      - Cobertura classes: referencias/cobertura-classes.md
       - Cobertura origens: referencias/cobertura-origens.md
       - Cobertura trilhas: referencias/cobertura-trilhas.md
       - Cobertura: referencias/cobertura.md

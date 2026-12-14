@@ -39,3 +39,29 @@ Um sobrevivente pode se tornar Combatente, Especialista ou Ocultista. Na próxim
 subir de estágio, vira um personagem de **NEX 5%** da classe escolhida e recebe os benefícios
 dela; a partir daí não sobe mais estágios como sobrevivente (mantém as habilidades que já
 tinha) e passa a subir de NEX.
+
+## Habilidades de classe
+
+<h4 id="empenho"><a href="#sobrevivente">Empenho</a></h4>
+
+`SaH · p. 31`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="trilha"><a href="#sobrevivente">Trilha</a></h4>
+
+`SaH · p. 31`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="aumento-de-atributo"><a href="#sobrevivente">Aumento de Atributo</a></h4>
+
+`SaH · p. 31`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="cicatrizado"><a href="#sobrevivente">Cicatrizado</a></h4>
+
+`SaH · p. 31`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->

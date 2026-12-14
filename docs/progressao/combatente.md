@@ -42,3 +42,41 @@
 
 A coluna **Nível** só vale para a regra opcional *NEX & Experiência* (SaH, p. 98). Limite de
 PE é o máximo de pontos de esforço gastos por turno (OPRPG, p. 23).
+
+## Habilidades de classe
+
+<h4 id="ataque-especial"><a href="#combatente">Ataque Especial</a></h4>
+
+`OPRPG · p. 24`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="habilidade-de-trilha"><a href="#combatente">Habilidade de Trilha</a></h4>
+
+`OPRPG · p. 24`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="poder-de-combatente"><a href="#combatente">Poder de Combatente</a></h4>
+
+`OPRPG · p. 24`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="aumento-de-atributo"><a href="#combatente">Aumento de Atributo</a></h4>
+
+`OPRPG · p. 26`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="grau-de-treinamento"><a href="#combatente">Grau de Treinamento</a></h4>
+
+`OPRPG · p. 26`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="versatilidade"><a href="#combatente">Versatilidade</a></h4>
+
+`OPRPG · p. 26`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->

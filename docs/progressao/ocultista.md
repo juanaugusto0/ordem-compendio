@@ -42,3 +42,41 @@
 
 A coluna **Nível** só vale para a regra opcional *NEX & Experiência* (SaH, p. 98). Limite de
 PE é o máximo de pontos de esforço gastos por turno (OPRPG, p. 23).
+
+## Habilidades de classe
+
+<h4 id="escolhido-pelo-outro-lado"><a href="#ocultista">Escolhido pelo Outro Lado</a></h4>
+
+`OPRPG · p. 32`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="habilidade-de-trilha"><a href="#ocultista">Habilidade de Trilha</a></h4>
+
+`OPRPG · p. 33`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="poder-de-ocultista"><a href="#ocultista">Poder de Ocultista</a></h4>
+
+`OPRPG · p. 33`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="aumento-de-atributo"><a href="#ocultista">Aumento de Atributo</a></h4>
+
+`OPRPG · p. 34`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="grau-de-treinamento"><a href="#ocultista">Grau de Treinamento</a></h4>
+
+`OPRPG · p. 34`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
+
+<h4 id="versatilidade"><a href="#ocultista">Versatilidade</a></h4>
+
+`OPRPG · p. 34`
+
+<!-- texto da habilidade de classe: cole em descricoes/classes.md -->
