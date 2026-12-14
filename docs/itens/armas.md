@@ -1,6 +1,6 @@
 # Armas
 
-As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de requisição. Cada entrada traz a descrição original do livro e, logo abaixo, dano, crítico, alcance, tipo de dano e espaços ocupados.
+As armas estão agrupadas por tipo e, dentro de cada tipo, pela categoria de requisição. Cada entrada traz a fonte e, logo abaixo, dano, crítico, alcance, tipo de dano e espaços ocupados.
 
 ## Lista de armas
 

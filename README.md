@@ -86,13 +86,16 @@ Para publicar pelo GitHub (opcional):
    token** (atalho: <https://dash.cloudflare.com/?to=/:account/api-tokens>).
    Escolha o template **Edit Cloudflare Workers** e limite o token a esta conta.
    O valor do token so aparece uma vez, na tela de criacao.
-2. No GitHub, abra **Settings > Secrets and variables > Actions** e cadastre
-   `CLOUDFLARE_API_TOKEN` com esse token e `CLOUDFLARE_ACCOUNT_ID` com
-   `3eddf88584aa46493def4ed5c066a90e`.
-3. Troque o gatilho do workflow de `workflow_dispatch` para `push` na branch
-   `main`.
+2. No GitHub, abra **Settings > Secrets and variables > Actions > Secrets** e
+   cadastre `CLOUDFLARE_API_TOKEN` com esse token e `CLOUDFLARE_ACCOUNT_ID` com
+   `3eddf88584aa46493def4ed5c066a90e`. Precisa ser **repository secret**: o
+   workflow nao declara `environment:`, entao secret de environment nao chega
+   nele.
+3. Pronto: cada push na `main` publica. O gatilho manual (**Run workflow**)
+   continua disponivel.
 
-Enquanto os secrets nao existirem, publique com `npx wrangler deploy`.
+Sem esses secrets, o workflow falha; nesse caso publique com `npx wrangler
+deploy`.
 
 Se algum dia a conta tiver um dominio no Cloudflare, da para trocar a senha do
 Worker pelo **Cloudflare Access** (login por PIN no e-mail, um acesso por

@@ -1,6 +1,6 @@
 # Itens paranormais
 
-A Ordem não se dedica apenas a combater o Outro Lado, mas também a compreendê-lo. Diversos membros trabalham para pesquisar e até reproduzir as características dos elementos, mesclando tecnologia avançada e conhecimento ritualístico, o que às vezes resulta na fabricação de itens paranormais.
+Itens ligados ao Outro Lado, agrupados por categoria de requisição. A fonte e a página de cada um ficam logo abaixo do nome.
 
 ## Lista de itens paranormais
 

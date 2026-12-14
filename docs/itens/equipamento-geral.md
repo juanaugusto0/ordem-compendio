@@ -1,6 +1,6 @@
 # Equipamento geral
 
-Acessórios, explosivos e itens operacionais da Ordem, agrupados por tipo e por categoria de requisição, com a descrição original de cada item.
+Acessórios, explosivos, itens operacionais e medicamentos, agrupados por tipo e por categoria de requisição.
 
 ## Lista de equipamento geral
 

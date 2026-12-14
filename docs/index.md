@@ -1,5 +1,28 @@
-# Compendio da Mesa
+# Compêndio da Mesa
 
-Pagina inicial da biblioteca. Novos conteudos podem ser adicionados nas secoes
-abaixo; o Zensical monta a navegacao automaticamente a partir dos arquivos
-Markdown.
+Material de consulta da mesa de Ordem Paranormal. Tudo o que os agentes podem
+usar, com a fonte e a página de cada item.
+
+## Por onde começar
+
+| Seção | Conteúdo |
+|:--|:--|
+| [Itens](itens/index.md) | Armas, proteções, equipamento geral, itens paranormais e amaldiçoados |
+| [Rituais](rituais/index.md) | Rituais por elemento e círculo |
+| [Poderes](poderes/index.md) | Poderes de classe, paranormais e de trilha |
+| [Trilhas](trilhas/index.md) | Trilhas de agente |
+| [Criaturas](criaturas/index.md) | Criaturas e ameaças |
+| [Regras](regras/index.md) | Regras da casa e opcionais |
+
+## Como o compêndio está organizado
+
+As fontes não ficam separadas por livro: itens do livro básico, Sobrevivendo ao
+Horror, Arquivos Secretos e homebrew ficam juntos na mesma categoria. A origem
+aparece na etiqueta logo abaixo do nome, e o formato de cada tipo de item está
+em [Modelos de formatação](referencias/modelos.md).
+
+Mudanças no compêndio ficam registradas em [Modificações](modificacoes.md).
+
+!!! info "Aviso"
+    Este compêndio é uma ferramenta de consulta para os jogadores da campanha e
+    não substitui as obras originais.
