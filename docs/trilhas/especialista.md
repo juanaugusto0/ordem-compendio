@@ -25,13 +25,21 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 | 65% | [Disparo Impactante](#disparo-impactante) |
 | 99% | [Atirar para Matar](#atirar-para-matar) |
 
-### [Mira de Elite](#atirador-de-elite)
+<h4 id="mira-de-elite"><a href="#atirador-de-elite">Mira de Elite</a></h4>
 
-### [Disparo Letal](#atirador-de-elite)
+`OPRPG · p. 30`
 
-### [Disparo Impactante](#atirador-de-elite)
+<h4 id="disparo-letal"><a href="#atirador-de-elite">Disparo Letal</a></h4>
 
-### [Atirar para Matar](#atirador-de-elite)
+`OPRPG · p. 30`
+
+<h4 id="disparo-impactante"><a href="#atirador-de-elite">Disparo Impactante</a></h4>
+
+`OPRPG · p. 30`
+
+<h4 id="atirar-para-matar"><a href="#atirador-de-elite">Atirar para Matar</a></h4>
+
+`OPRPG · p. 30`
 
 ## [Infiltrador](#lista-de-trilhas)
 
@@ -44,13 +52,21 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 | 65% | [Assassinar](#assassinar) |
 | 99% | [Sombra Fugaz](#sombra-fugaz) |
 
-### [Ataque Furtivo](#infiltrador)
+<h4 id="ataque-furtivo"><a href="#infiltrador">Ataque Furtivo</a></h4>
 
-### [Gatuno](#infiltrador)
+`OPRPG · p. 30`
 
-### [Assassinar](#infiltrador)
+<h4 id="gatuno"><a href="#infiltrador">Gatuno</a></h4>
 
-### [Sombra Fugaz](#infiltrador)
+`OPRPG · p. 30`
+
+<h4 id="assassinar"><a href="#infiltrador">Assassinar</a></h4>
+
+`OPRPG · p. 30`
+
+<h4 id="sombra-fugaz"><a href="#infiltrador">Sombra Fugaz</a></h4>
+
+`OPRPG · p. 30`
 
 ## [Médico de Campo](#lista-de-trilhas)
 
@@ -66,13 +82,21 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 | 65% | [Resgate](#resgate) |
 | 99% | [Reanimação](#reanimacao) |
 
-### [Paramédico](#medico-de-campo)
+<h4 id="paramedico"><a href="#medico-de-campo">Paramédico</a></h4>
 
-### [Equipe de Trauma](#medico-de-campo)
+`OPRPG · p. 31`
 
-### [Resgate](#medico-de-campo)
+<h4 id="equipe-de-trauma"><a href="#medico-de-campo">Equipe de Trauma</a></h4>
 
-### [Reanimação](#medico-de-campo)
+`OPRPG · p. 31`
+
+<h4 id="resgate"><a href="#medico-de-campo">Resgate</a></h4>
+
+`OPRPG · p. 31`
+
+<h4 id="reanimacao"><a href="#medico-de-campo">Reanimação</a></h4>
+
+`OPRPG · p. 31`
 
 ## [Negociador](#lista-de-trilhas)
 
@@ -85,13 +109,21 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 | 65% | [Eu Conheço um Cara](#eu-conheco-um-cara) |
 | 99% | [Truque de Mestre](#truque-de-mestre) |
 
-### [Eloquência](#negociador)
+<h4 id="eloquencia"><a href="#negociador">Eloquência</a></h4>
 
-### [Discurso Motivador](#negociador)
+`OPRPG · p. 31`
 
-### [Eu Conheço um Cara](#negociador)
+<h4 id="discurso-motivador"><a href="#negociador">Discurso Motivador</a></h4>
 
-### [Truque de Mestre](#negociador)
+`OPRPG · p. 31`
+
+<h4 id="eu-conheco-um-cara"><a href="#negociador">Eu Conheço um Cara</a></h4>
+
+`OPRPG · p. 31`
+
+<h4 id="truque-de-mestre"><a href="#negociador">Truque de Mestre</a></h4>
+
+`OPRPG · p. 31`
 
 ## [Técnico](#lista-de-trilhas)
 
@@ -104,10 +136,18 @@ As cinco trilhas do especialista, com as habilidades que cada uma concede em NEX
 | 65% | [Improvisar](#improvisar) |
 | 99% | [Preparado para Tudo](#preparado-para-tudo) |
 
-### [Inventário Otimizado](#tecnico)
+<h4 id="inventario-otimizado"><a href="#tecnico">Inventário Otimizado</a></h4>
 
-### [Remendão](#tecnico)
+`OPRPG · p. 31`
 
-### [Improvisar](#tecnico)
+<h4 id="remendao"><a href="#tecnico">Remendão</a></h4>
 
-### [Preparado para Tudo](#tecnico)
+`OPRPG · p. 31`
+
+<h4 id="improvisar"><a href="#tecnico">Improvisar</a></h4>
+
+`OPRPG · p. 31`
+
+<h4 id="preparado-para-tudo"><a href="#tecnico">Preparado para Tudo</a></h4>
+
+`OPRPG · p. 31`

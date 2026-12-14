@@ -45,17 +45,34 @@ etiqueta de fonte e a tabela de dados:
 ```powershell
 python ferramentas/importar_descricoes.py --check      # so valida
 python ferramentas/importar_descricoes.py              # grava
-python ferramentas/importar_descricoes.py --relatorio  # grava + atualiza a cobertura
+python ferramentas/importar_descricoes.py --relatorio docs/referencias/cobertura.md
 ```
 
+## Descrições das trilhas
+
+Mesmo esquema, com `descricoes/trilhas.md` e as páginas de `docs/trilhas/`. O
+arquivo já vem com as 15 trilhas e as 60 habilidades como seções prontas; deixe
+em branco o que ainda não colou (o script ignora):
+
+```powershell
+python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descricoes/trilhas.md --check
+python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descricoes/trilhas.md
+```
+
+Nas trilhas, o título da habilidade é escrito em HTML (`<h4 id="...">`) de
+propósito: assim as habilidades aparecem na página mas não entram no índice
+lateral, que fica só com as cinco trilhas.
+
+## Regras do importador (vale para qualquer seção)
+
 Ele recusa nome inexistente (mostrando o nome parecido), nome repetido no
-arquivo, texto vazio, texto curto demais, titulo markdown no meio do texto e
-linha comecando com `|`. Rodar de novo substitui o que estiver na pagina, entao
-`descricoes/itens.md` e a fonte da verdade.
+arquivo, texto curto demais, titulo markdown no meio do texto, linha comecando
+com `|` e titulo HTML no meio do texto. Rodar de novo substitui o que estiver na
+pagina, entao o arquivo em `descricoes/` e a fonte da verdade.
 
 Depois de importar, valide com `zensical build --strict` (ou
 `.\.venv\Scripts\python.exe -m zensical build --strict`). O relatorio de
-cobertura fica em `docs/referencias/cobertura.md`.
+cobertura dos itens fica em `docs/referencias/cobertura.md`.
 
 ## Pre-visualizar no computador
 

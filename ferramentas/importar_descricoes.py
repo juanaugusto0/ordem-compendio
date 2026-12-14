@@ -26,7 +26,20 @@ PAGINAS = RAIZ / "docs" / "itens"
 ENTRADA_PADRAO = RAIZ / "descricoes" / "itens.md"
 RELATORIO = RAIZ / "docs" / "referencias" / "cobertura.md"
 
-CABECALHO = re.compile(r"^#### \[(?P<nome>[^\]]+)\]\(#[^)]*\)\s*$")
+CABECALHO = re.compile(r"^(?P<nivel>#{2,4}) \[(?P<nome>[^\]]+)\]\(#[^)]*\)\s*$")
+# Titulo em HTML: usado nas habilidades de trilha para nao poluir o indice lateral.
+CABECALHO_HTML = re.compile(r'^<h4 id="(?P<id>[^"]+)"><a href="#[^"]*">(?P<nome>[^<]+)</a></h4>\s*$')
+HTML_NO_TEXTO = re.compile(r"^<h[1-6][ >]", re.I)
+
+
+def titulo_do_bloco(linha: str) -> tuple[int, str] | None:
+    achado = CABECALHO.match(linha)
+    if achado:
+        return len(achado.group("nivel")), achado.group("nome")
+    achado = CABECALHO_HTML.match(linha)
+    if achado:
+        return 4, achado.group("nome")
+    return None
 FONTE = re.compile(r"^`[^`]+`\s*$")
 CATEGORIA = re.compile(r"^### Categoria (?P<cat>0|I{1,3}V?)\s*$")
 TITULO = re.compile(r"^#{1,6} ")
@@ -62,9 +75,13 @@ def ler_entradas(caminho: Path) -> list[dict]:
     atual: dict | None = None
     conteudo = remover_comentarios(caminho.read_text(encoding="utf-8").replace("\r\n", "\n"))
     for numero, linha in enumerate(conteudo.split("\n"), start=1):
-        if linha.startswith("## "):
-            atual = {"nome": linha[3:].strip(), "linha": numero, "corpo": []}
-            entradas.append(atual)
+        titulo = re.match(r"^(#{1,4})\s+(.+)$", linha)
+        if titulo:
+            if len(titulo.group(1)) == 1:
+                atual = None  # titulo de secao: so separa, nao e item
+            else:
+                atual = {"nome": titulo.group(2).strip(), "linha": numero, "corpo": []}
+                entradas.append(atual)
         elif atual is not None:
             atual["corpo"].append(linha)
     for entrada in entradas:
@@ -76,16 +93,17 @@ def faixa_do_bloco(linhas: list[str], inicio: int) -> tuple[int, int | None]:
     """Devolve (fim do bloco, indice da etiqueta de fonte)."""
     fim = len(linhas)
     for i in range(inicio + 1, len(linhas)):
-        if linhas[i].startswith("#"):
+        if linhas[i].startswith("#") or CABECALHO_HTML.match(linhas[i]):
             fim = i
             break
     fonte = next((i for i in range(inicio + 1, fim) if FONTE.match(linhas[i])), None)
     return fim, fonte
 
 
-def indexar() -> dict[str, list[dict]]:
+def indexar(pasta: Path) -> dict[str, list[dict]]:
     indice: dict[str, list[dict]] = {}
-    for pagina in sorted(PAGINAS.glob("*.md")):
+    indice["_pasta"] = pasta.resolve().relative_to(RAIZ).as_posix()
+    for pagina in sorted(pasta.glob("*.md")):
         if pagina.name == "index.md":
             continue
         linhas = ler_pagina(pagina)
@@ -95,23 +113,25 @@ def indexar() -> dict[str, list[dict]]:
             if checagem:
                 categoria = checagem.group("cat")
                 continue
-            if linha.startswith("## "):
+            titulo = titulo_do_bloco(linha)
+            if linha.startswith("## ") and not titulo:
                 categoria = ""
                 continue
-            achado = CABECALHO.match(linha)
-            if not achado:
+            if not titulo:
                 continue
+            nivel, nome_bloco = titulo
             fim, fonte = faixa_do_bloco(linhas, i)
             if fonte is None:
                 continue  # modificacoes e aprimoramentos nao sao itens
-            indice.setdefault(chave(achado.group("nome")), []).append(
+            indice.setdefault(chave(nome_bloco), []).append(
                 {
-                    "nome": achado.group("nome"),
+                    "nome": nome_bloco,
                     "pagina": pagina,
                     "inicio": i,
                     "fim": fim,
                     "fonte": fonte,
                     "categoria": categoria,
+                    "nivel": nivel,
                 }
             )
     return indice
@@ -127,6 +147,8 @@ def validar_texto(nome: str, texto: str) -> list[str]:
             problemas.append(f'linha com titulo markdown ("{linha.strip()[:40]}"); use **negrito**')
         if TABELA.match(linha.strip()):
             problemas.append(f'linha comecando com "|" ("{linha.strip()[:40]}"); o script le como tabela')
+        if HTML_NO_TEXTO.match(linha.strip()):
+            problemas.append("linha com titulo em HTML; deixe o titulo apenas no cabecalho do bloco")
     if len(texto.strip()) < 20:
         problemas.append(f"texto muito curto ({len(texto.strip())} caracteres); confira se colou tudo")
     return problemas
@@ -136,6 +158,8 @@ def sugerir(identificador: str, indice: dict[str, list[dict]]) -> str:
     palavras = {p for p in identificador.split() if len(p) >= 3}
     candidatos = []
     for chave_item in indice:
+        if chave_item.startswith("_"):
+            continue
         palavras_item = {p for p in chave_item.split() if len(p) >= 3}
         proporcao = difflib.SequenceMatcher(None, identificador, chave_item).ratio()
         if proporcao >= 0.7 or (palavras & palavras_item):
@@ -151,8 +175,8 @@ def localizar(linhas: list[str], nome: str) -> tuple[int, int, int] | None:
     """
     alvo = chave(nome)
     for i, linha in enumerate(linhas):
-        achado = CABECALHO.match(linha)
-        if not achado or chave(achado.group("nome")) != alvo:
+        titulo = titulo_do_bloco(linha)
+        if not titulo or chave(titulo[1]) != alvo:
             continue
         fim, fonte = faixa_do_bloco(linhas, i)
         if fonte is None:
@@ -186,21 +210,22 @@ def gravar(pagina: Path, nome: str, texto: str) -> str:
     return acao
 
 
-def gerar_relatorio(indice: dict[str, list[dict]]) -> str:
+def gerar_relatorio(indice: dict[str, list[dict]], entrada: Path, titulo: str) -> str:
     itens = sorted(
-        (registro[0] for registro in indice.values()),
+        (registro[0] for nome, registros in indice.items() if not nome.startswith("_") for registro in registros),
         key=lambda d: (d["pagina"].stem, d["inicio"]),
     )
     faltando = []
     linhas = [
-        "# Cobertura das descrições",
+        titulo,
         "",
         "Gerado por `ferramentas/importar_descricoes.py`. Não edite à mão.",
         "",
-        "Preencha as descrições em `descricoes/itens.md` e rode:",
+        f"Preencha as descrições em `{entrada.resolve().relative_to(RAIZ).as_posix()}` e rode:",
         "",
         "```text",
-        "python ferramentas/importar_descricoes.py --relatorio",
+        "python ferramentas/importar_descricoes.py "
+        f"--paginas {indice['_pasta']} --arquivo {entrada.resolve().relative_to(RAIZ).as_posix()} --relatorio CAMINHO",
         "```",
         "",
     ]
@@ -239,18 +264,21 @@ def gerar_relatorio(indice: dict[str, list[dict]]) -> str:
 
 
 def principal() -> int:
-    parser = argparse.ArgumentParser(description="Importa as descricoes dos itens.")
+    parser = argparse.ArgumentParser(description="Importa descricoes para as paginas do compendio.")
     parser.add_argument("--arquivo", type=Path, default=ENTRADA_PADRAO, help="arquivo de entrada")
+    parser.add_argument("--paginas", type=Path, default=PAGINAS, help="pasta com as paginas alvo")
     parser.add_argument("--check", action="store_true", help="valida sem gravar")
-    parser.add_argument("--relatorio", action="store_true", help="grava docs/referencias/cobertura.md")
+    parser.add_argument("--relatorio", type=Path, default=None, help="caminho do relatorio de cobertura")
+    parser.add_argument("--titulo", default="Cobertura das descrições", help="titulo do relatorio")
     args = parser.parse_args()
 
     entradas = ler_entradas(args.arquivo)
-    indice = indexar()
+    indice = indexar(args.paginas)
     if not entradas:
         raise SystemExit("nenhum item encontrado no arquivo (cada item comeca com '## Nome')")
 
     erros: list[str] = []
+    vazios = 0
     vistos: dict[str, int] = {}
     aplicados: list[tuple[str, str]] = []
 
@@ -269,15 +297,23 @@ def principal() -> int:
         if not registros:
             sugestao = sugerir(identificador, indice)
             erros.append(
-                f'linha {linha}: item "{nome}" nao existe em docs/itens/'
+                f'linha {linha}: "{nome}" nao existe em {indice["_pasta"]}/'
                 + (f" — parecido com: {sugestao}" if sugestao else "")
             )
             continue
+        if len(registros) > 1:
+            # bloco de item usa ####; notas de secao (homebrew, modificacoes) usam ###
+            especificos = [r for r in registros if r["nivel"] == 4]
+            if len(especificos) == 1:
+                registros = especificos
         if len(registros) > 1:
             locais = ", ".join(f"{r['pagina'].stem}:{r['inicio'] + 1}" for r in registros)
             erros.append(f'linha {linha}: "{nome}" existe em mais de um lugar ({locais})')
             continue
 
+        if not entrada["texto"].strip():
+            vazios += 1
+            continue
         problemas = validar_texto(nome, entrada["texto"])
         if problemas:
             for problema in problemas:
@@ -302,7 +338,8 @@ def principal() -> int:
         print(f"\nrelatorio: {RELATORIO.relative_to(RAIZ)}")
 
     print()
-    print(f"{len(aplicados)} item(ns) {'validado(s)' if args.check else 'gravado(s)'}, {len(erros)} erro(s).")
+    print(f"{len(aplicados)} item(ns) {'validado(s)' if args.check else 'gravado(s)'}, "
+          f"{vazios} em branco, {len(erros)} erro(s).")
     if not args.check:
         print("Rode: python -m zensical build --strict")
     return 1 if erros else 0

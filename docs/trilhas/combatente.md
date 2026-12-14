@@ -25,13 +25,21 @@ As cinco trilhas do combatente, com as habilidades que cada uma concede em NEX 1
 | 65% | [Técnica Sublime](#tecnica-sublime) |
 | 99% | [Máquina de Matar](#maquina-de-matar) |
 
-### [A Favorita](#aniquilador)
+<h4 id="a-favorita"><a href="#aniquilador">A Favorita</a></h4>
 
-### [Técnica Secreta](#aniquilador)
+`OPRPG · p. 26`
 
-### [Técnica Sublime](#aniquilador)
+<h4 id="tecnica-secreta"><a href="#aniquilador">Técnica Secreta</a></h4>
 
-### [Máquina de Matar](#aniquilador)
+`OPRPG · p. 26`
+
+<h4 id="tecnica-sublime"><a href="#aniquilador">Técnica Sublime</a></h4>
+
+`OPRPG · p. 26`
+
+<h4 id="maquina-de-matar"><a href="#aniquilador">Máquina de Matar</a></h4>
+
+`OPRPG · p. 26`
 
 ## [Comandante de Campo](#lista-de-trilhas)
 
@@ -44,13 +52,21 @@ As cinco trilhas do combatente, com as habilidades que cada uma concede em NEX 1
 | 65% | [Brecha na Guarda](#brecha-na-guarda) |
 | 99% | [Oficial Comandante](#oficial-comandante) |
 
-### [Inspirar Confiança](#comandante-de-campo)
+<h4 id="inspirar-confianca"><a href="#comandante-de-campo">Inspirar Confiança</a></h4>
 
-### [Estrategista](#comandante-de-campo)
+`OPRPG · p. 26`
 
-### [Brecha na Guarda](#comandante-de-campo)
+<h4 id="estrategista"><a href="#comandante-de-campo">Estrategista</a></h4>
 
-### [Oficial Comandante](#comandante-de-campo)
+`OPRPG · p. 26`
+
+<h4 id="brecha-na-guarda"><a href="#comandante-de-campo">Brecha na Guarda</a></h4>
+
+`OPRPG · p. 26`
+
+<h4 id="oficial-comandante"><a href="#comandante-de-campo">Oficial Comandante</a></h4>
+
+`OPRPG · p. 26`
 
 ## [Guerreiro](#lista-de-trilhas)
 
@@ -63,13 +79,21 @@ As cinco trilhas do combatente, com as habilidades que cada uma concede em NEX 1
 | 65% | [Força Opressora](#forca-opressora) |
 | 99% | [Potência Máxima](#potencia-maxima) |
 
-### [Técnica Letal](#guerreiro)
+<h4 id="tecnica-letal"><a href="#guerreiro">Técnica Letal</a></h4>
 
-### [Revidar](#guerreiro)
+`OPRPG · p. 27`
 
-### [Força Opressora](#guerreiro)
+<h4 id="revidar"><a href="#guerreiro">Revidar</a></h4>
 
-### [Potência Máxima](#guerreiro)
+`OPRPG · p. 27`
+
+<h4 id="forca-opressora"><a href="#guerreiro">Força Opressora</a></h4>
+
+`OPRPG · p. 27`
+
+<h4 id="potencia-maxima"><a href="#guerreiro">Potência Máxima</a></h4>
+
+`OPRPG · p. 27`
 
 ## [Operações Especiais](#lista-de-trilhas)
 
@@ -82,13 +106,21 @@ As cinco trilhas do combatente, com as habilidades que cada uma concede em NEX 1
 | 65% | [Surto de Adrenalina](#surto-de-adrenalina) |
 | 99% | [Sempre Alerta](#sempre-alerta) |
 
-### [Iniciativa Aprimorada](#operacoes-especiais)
+<h4 id="iniciativa-aprimorada"><a href="#operacoes-especiais">Iniciativa Aprimorada</a></h4>
 
-### [Ataque Extra](#operacoes-especiais)
+`OPRPG · p. 27`
 
-### [Surto de Adrenalina](#operacoes-especiais)
+<h4 id="ataque-extra"><a href="#operacoes-especiais">Ataque Extra</a></h4>
 
-### [Sempre Alerta](#operacoes-especiais)
+`OPRPG · p. 27`
+
+<h4 id="surto-de-adrenalina"><a href="#operacoes-especiais">Surto de Adrenalina</a></h4>
+
+`OPRPG · p. 27`
+
+<h4 id="sempre-alerta"><a href="#operacoes-especiais">Sempre Alerta</a></h4>
+
+`OPRPG · p. 27`
 
 ## [Tropa de Choque](#lista-de-trilhas)
 
@@ -101,10 +133,18 @@ As cinco trilhas do combatente, com as habilidades que cada uma concede em NEX 1
 | 65% | [Duro de Matar](#duro-de-matar) |
 | 99% | [Inquebrável](#inquebravel) |
 
-### [Casca Grossa](#tropa-de-choque)
+<h4 id="casca-grossa"><a href="#tropa-de-choque">Casca Grossa</a></h4>
 
-### [Cai Dentro](#tropa-de-choque)
+`OPRPG · p. 27`
 
-### [Duro de Matar](#tropa-de-choque)
+<h4 id="cai-dentro"><a href="#tropa-de-choque">Cai Dentro</a></h4>
 
-### [Inquebrável](#tropa-de-choque)
+`OPRPG · p. 27`
+
+<h4 id="duro-de-matar"><a href="#tropa-de-choque">Duro de Matar</a></h4>
+
+`OPRPG · p. 27`
+
+<h4 id="inquebravel"><a href="#tropa-de-choque">Inquebrável</a></h4>
+
+`OPRPG · p. 27`
