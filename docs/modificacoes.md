@@ -5,6 +5,9 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-13 | Criado `descricoes/itens.md` e o importador `ferramentas/importar_descricoes.py`, que leva cada descrição para o item certo e valida nome, texto e estrutura. |
+| 2026-12-13 | Adicionado o relatório de [cobertura](referencias/cobertura.md), gerado pelo importador. |
+| 2026-12-13 | Removidas as descrições das maldições que ainda estavam na página de itens amaldiçoados, no mesmo padrão das demais páginas. |
 | 2026-12-13 | Itens de todas as fontes passaram a ficar juntos nas mesmas categorias, como se fossem de um livro só; a origem de cada item continua na etiqueta abaixo do nome. |
 | 2026-12-13 | Descrições de itens amaldiçoados especiais removidas, no mesmo padrão das outras páginas de itens. |
 | 2026-12-13 | SaH integrado: 11 armas (tabela 1.4) e 36 equipamentos gerais (tabela 1.5, incluindo medicamentos), mais 9 itens paranormais. |

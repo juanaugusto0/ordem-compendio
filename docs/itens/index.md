@@ -30,11 +30,14 @@ A fonte e a página aparecem logo abaixo do nome de cada item.
 
 1. **Nome** do item no título; clicar nele volta para a lista do topo da página.
 2. **Fonte e página** na etiqueta, logo abaixo do nome.
-3. **Tabela de dados** do item: dano, crítico, alcance, tipo e espaços nas armas;
+3. **Descrição**, quando houver, entre a etiqueta e a tabela.
+4. **Tabela de dados** do item: dano, crítico, alcance, tipo e espaços nas armas;
    Defesa e espaços nas proteções; espaços nos demais tipos.
 
 ## Aviso
 
-As descrições dos itens ainda não estão no compêndio. Por enquanto só os dados de
-jogo foram registrados. Este é um material de consulta da mesa e não substitui
-as obras originais.
+As descrições são transcritas das obras usadas na mesa e entram aos poucos. O
+acompanhamento fica no relatório de
+[cobertura](../referencias/cobertura.md). Este é um material de consulta da mesa
+e não substitui as obras originais.
+

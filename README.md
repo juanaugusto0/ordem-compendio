@@ -29,6 +29,34 @@ Tudo dentro de `docs/` sera publicado e ficara acessivel a qualquer pessoa.
 Nao coloque ali material privado, PDFs de livros ou textos protegidos que nao
 tenham permissao para publicacao.
 
+## Descrições dos itens
+
+As descrições ficam em `descricoes/itens.md`, um bloco por item:
+
+```markdown
+## Garra do Harpia
+
+Texto da descrição do item.
+```
+
+O script leva cada bloco para o item de mesmo nome em `docs/itens/`, entre a
+etiqueta de fonte e a tabela de dados:
+
+```powershell
+python ferramentas/importar_descricoes.py --check      # so valida
+python ferramentas/importar_descricoes.py              # grava
+python ferramentas/importar_descricoes.py --relatorio  # grava + atualiza a cobertura
+```
+
+Ele recusa nome inexistente (mostrando o nome parecido), nome repetido no
+arquivo, texto vazio, texto curto demais, titulo markdown no meio do texto e
+linha comecando com `|`. Rodar de novo substitui o que estiver na pagina, entao
+`descricoes/itens.md` e a fonte da verdade.
+
+Depois de importar, valide com `zensical build --strict` (ou
+`.\.venv\Scripts\python.exe -m zensical build --strict`). O relatorio de
+cobertura fica em `docs/referencias/cobertura.md`.
+
 ## Pre-visualizar no computador
 
 Requer Python 3.11 ou mais recente:
