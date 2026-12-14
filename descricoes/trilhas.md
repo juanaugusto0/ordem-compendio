@@ -11,13 +11,29 @@ python ferramentas/importar_descricoes.py --paginas docs/trilhas --arquivo descr
 
 ## Aniquilador
 
+Você é treinado para abater alvos com eficiência e velocidade. Suas armas são suas melhores amigas e você cuida tão bem delas quanto de seus companheiros de equipe. Talvez até melhor.
+
 ### A Favorita
+
+Escolha uma arma para ser sua favorita, como katana ou fuzil de assalto. A categoria da arma escolhida é reduzida em I.
 
 ### Técnica Secreta
 
+A categoria da arma favorita passa a ser reduzida em II. Quando faz um ataque com ela, você pode gastar 2 PE para executar um dos efeitos abaixo como parte do ataque. Você pode adicionar mais efeitos gastando +2 PE por efeito adicional.
+
+- **Amplo.** O ataque pode atingir um alvo adicional em seu alcance e adjacente ao original (use o mesmo teste de ataque para ambos).
+- **Destruidor.** Aumenta o multiplicador de crítico da arma em +1.
+
 ### Técnica Sublime
 
+Você adiciona os seguintes efeitos à lista de sua Técnica Secreta:
+
+- **Letal.** Aumenta a margem de ameaça em +2. Você pode escolher este efeito duas vezes para aumentar a margem de ameaça em +5.
+- **Perfurante.** Ignora até 5 pontos de resistência a dano de qualquer tipo do alvo.
+
 ### Máquina de Matar
+
+A categoria da arma favorita passa a ser reduzida em III, ela recebe +2 na margem de ameaça e seu dano aumenta em um dado do mesmo tipo.
 
 ## Comandante de Campo
 
