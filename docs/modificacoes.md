@@ -5,6 +5,7 @@ correções e decisões de formatação. A entrada mais nova fica no topo.
 
 | Data | Mudança |
 |:--|:--|
+| 2026-12-17 | Descrições dos poderes importadas: 218 de 218 poderes com o texto do livro nas páginas de Combatente, Especialista, Ocultista, Gerais, Paranormais e Sacrifício. |
 | 2026-12-14 | Poderes ganharam os blocos de descrição nas seis páginas (nome clicável de volta para a lista, etiqueta de fonte e espaço para o texto), o arquivo `descricoes/poderes.md` com as 218 seções e o relatório [Cobertura dos poderes](referencias/cobertura-poderes.md). |
 | 2026-12-14 | Importador aceita nome com `<` e `>` no título em HTML do bloco (casos de `Resistir a <Elemento>`, `Acostumado a Maldição de <Elemento>` e `<Habilidade> Aprimorada`). |
 | 2026-12-14 | Nova seção Poderes: os 218 poderes dos livros em lista única, separados em Combatente (44), Especialista (37), Ocultista (39), Gerais (51), Paranormais (44, por elemento) e Sacrifício (3), com pré-requisitos e fonte/página. |
